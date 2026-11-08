@@ -1,5 +1,9 @@
 {
+  "scripts": {
+    "format": "oxfmt",
+    "format:check": "oxfmt --check"
+  },
   "devDependencies": {
-    "prettier": "^3.8.1"
+    "oxfmt": "^0.77.0"
   }
 }
