@@ -1,6 +1,8 @@
 # oddgenes
 
-A list of weird gene annotations or things that break bioinformatics assumptions
+A list of weird gene annotations and other biology that breaks the assumptions
+built into bioinformatics software: genome browsers, annotation pipelines,
+aligners, variant callers and file formats
 
 See also https://github.com/cmdcolin/oddbiology/ for more weird bio
 
@@ -125,7 +127,7 @@ differences in Ig2, Ig3 and Ig4). With two different transmembrane domains from
 exon 17, the total possible protein products could reach 38,016 isoforms"
 
 Ref https://en.wikipedia.org/wiki/DSCAM
-https://www.wikigenes.org/e/gene/e/35652.html
+https://web.archive.org/web/2023/https://www.wikigenes.org/e/gene/e/35652.html
 
 ### Translational frameshift/Ribosomal frameshift/Programmed ribosomal frameshift
 
@@ -148,7 +150,7 @@ critical — altering it is lethal to the virus. The Gag-Pol polyprotein is then
 cleaved by the viral protease (which is itself part of the polyprotein) to
 produce reverse transcriptase, integrase, and protease.
 
-https://en.wikipedia.org/wiki/Gag-pol https://en.wikipedia.org/wiki/Pol_(HIV)
+https://en.wikipedia.org/wiki/Pol_(HIV)
 
 ![Ribosomal frameshift](img/ribosomal_frameshift.jpg)
 
@@ -526,6 +528,11 @@ independently of NF1.
 
 https://pmc.ncbi.nlm.nih.gov/articles/PMC359746/
 
+GAS5 hosts a cluster of snoRNAs in its introns. Its spliced mRNA has only a
+short ORF and is degraded by nonsense-mediated decay, so the lasting products of
+the gene are the snoRNAs cut out of its introns
+https://en.wikipedia.org/wiki/GAS5
+
 ### Upstream ORFs (uORFs)
 
 Many mRNAs contain small open reading frames in their 5' UTR, upstream of the
@@ -682,6 +689,11 @@ trans to make the eri-6/7 mRNA
 
 https://pmc.ncbi.nlm.nih.gov/articles/PMC2756026/
 
+In land plant chloroplasts, exon 1 of the ribosomal protein gene rps12 sits far
+from exons 2 and 3, and trans-splicing joins the separate transcripts. Genome
+annotation tools regularly get the gene model wrong
+https://doi.org/10.1105/tpc.106.046110 https://doi.org/10.1101/094441
+
 ### Exon shared across different genes
 
 An example from drosophila, C. elegans, and rat shows a gene with a 5' exon
@@ -706,7 +718,16 @@ conserved in mouse.
 
 https://academic.oup.com/nar/article/33/3/1077/1064173 (Dyer & Rosenberg 2005)
 
-## Evolution
+The UGT1A locus has thirteen alternative first exons, four of them pseudogenes,
+each with a separate promoter and each spliced to the same four downstream
+exons. The result is nine proteins with nine gene symbols, UGT1A1 to UGT1A10,
+that share most of their sequence https://en.wikipedia.org/wiki/UGT1A1
+
+The clustered protocadherins are built the same way. In the α and γ clusters,
+each large variable exon has a separate promoter and is spliced to a shared set
+of constant exons https://en.wikipedia.org/wiki/Protocadherin
+
+## Horizontal gene transfer
 
 A possible adaptive horizontal gene transfer from bacteria to a eukaryote: the
 coffee berry borer beetle appears to have picked up a bacterial gene, and
@@ -862,7 +883,9 @@ cases of organisms editing their own genomes, reviewed in "How and when
 organisms edit their own genomes"
 https://www.nature.com/articles/s41588-025-02230-1
 
-## Microchromosomes
+## Genome size and karyotype
+
+### Microchromosomes
 
 Birds and most reptiles have a bimodal karyotype: a handful of large
 macrochromosomes plus 20-30 tiny microchromosomes. Chicken is 2n=78, roughly 10
@@ -876,7 +899,7 @@ https://www.pnas.org/doi/10.1073/pnas.2112494118
 Short-read bird assemblies long left many microchromosomes fragmented or missing
 entirely, so a "complete" genome could quietly omit a chunk of the gene catalog.
 
-## B chromosomes
+### B chromosomes
 
 Supernumerary chromosomes that some individuals of a species carry and others do
 not, known from thousands of plants, animals, and fungi. Most are
@@ -890,12 +913,93 @@ and leaves regions collapsed or duplicated.
 https://en.wikipedia.org/wiki/B_chromosome
 https://doi.org/10.1007/s00018-013-1437-7
 
-## Range of ploidy
+### Range of ploidy
 
 Wikipedia's table of ploidy levels runs from haploid (male European fire ants)
 through the familiar triploid seedless watermelons and hexaploid wheat, out to
 tetratetracontaploid — forty-four sets — in black mulberry
 https://en.wikipedia.org/wiki/Polyploidy#Types
+
+### Chromosome number
+
+The jack jumper ant Myrmecia pilosula has a single pair of chromosomes, so
+males, being haploid, have one. The Indian muntjac has the fewest of any mammal,
+2n = 6 in females and 7 in males, after repeated chromosome fusions. At the
+other end, the adder's-tongue fern Ophioglossum reticulatum is reported at up to
+n = 720, three orders of magnitude more than the ant
+https://en.wikipedia.org/wiki/List_of_organisms_by_chromosome_count
+
+### Human chromosome 2 is two ape chromosomes fused
+
+Great apes have 24 chromosome pairs and humans have 23, because human chromosome
+2 is a head-to-head fusion of two ancestral chromosomes, chimpanzee 2A and 2B.
+The fusion point at 2q13 still holds inverted telomere repeats in the middle of
+the chromosome, and the ancestral second centromere survives as a vestigial one
+at 2q21 https://en.wikipedia.org/wiki/Chromosome_2
+
+### Holocentric chromosomes
+
+C. elegans, many insects including butterflies and moths, and some plants have
+no single centromere: the kinetochore runs the whole length of the chromosome. A
+broken fragment still segregates normally, so fissions and fusions survive and
+karyotypes within a genus can vary wildly
+https://en.wikipedia.org/wiki/Holocentric_chromosome
+
+### Largest genomes
+
+Just some honorable mentions for largest genome
+
+- Polychaos dubium (formerly Amoeba dubia) - ~600-1300Gbp (unsequenced, 1968
+  back of envelope measurement, needs confirmation)
+  https://en.wikipedia.org/wiki/Polychaos_dubium (another ref
+  https://bionumbers.hms.harvard.edu/bionumber.aspx?&id=117342)
+- Dinoflagellates - up to 250Gbp (unsequenced, 1987 book referenced in this
+  paper, needs confirmation, has weird chromosome "rod-like" structures)
+  https://www.nature.com/articles/s41588-021-00841-y
+- Tmesipteris oblanceolata (fork fern) - ~160Gbp (unsequenced)
+  https://www.nature.com/articles/d41586-024-01567-7
+- Paris japonica (Japanese woodland herb) - ~149Gbp (unsequenced)
+  https://en.wikipedia.org/wiki/Paris_japonica
+- Tmesipteris obliqua (fern) - ~147Gbp (unsequenced) -
+  https://en.wikipedia.org/wiki/Tmesipteris_obliqua
+- South American lungfishes (Lepidosiren paradoxa) - ~91Gbp (sequenced)
+  https://www.nature.com/articles/s41586-024-07830-1
+- European mistletoe - ~90Gbp (sequenced)
+  https://www.darwintreeoflife.org/news_item/2022-the-year-we-built-the-biggest-genome-in-britain-and-ireland/
+- Antarctic krill - ~48Gbp (sequenced)
+  https://www.cell.com/cell/pdf/S0092-8674(23)00107-1.pdf
+- Neoceratodus forsteri (Australian lungfish) - ~43Gbp (sequenced)
+  https://www.smithsonianmag.com/smart-news/australian-lungfish-has-biggest-genome-ever-sequenced-180976837/
+  https://www.ncbi.nlm.nih.gov/genome/?term=Neoceratodus+forsteri
+- Ambystoma mexicanum (axolotl) - ~32Gbp (sequenced)
+  https://en.wikipedia.org/wiki/Axolotl
+  https://www.ncbi.nlm.nih.gov/genome/?term=axolotl
+- Allium ursinum (wild garlic) - ~30Gbp https://en.wikipedia.org/wiki/Onion_Test
+
+Inspired by twitter thread
+https://twitter.com/PetrovADmitri/status/1506824610360168455
+
+Also see http://www.genomesize.com/statistics.php?stats=entire#stats_top
+
+See also the plant C-value database, which is a measurement you will sometimes
+see instead of base pair length https://cvalues.science.kew.org/ ("C-value is
+the amount, in picograms, of DNA contained within a haploid nucleus")
+
+### Smallest genomes
+
+On the other end of the scale, some obligate endosymbionts have extremely
+reduced genomes:
+
+- Nasuia deltocephalinicola — ~112 kb, the smallest known cellular genome
+  https://academic.oup.com/gbe/article/5/9/1675/555845
+- Carsonella ruddii — ~160 kb
+  https://www.science.org/doi/10.1126/science.1134196
+- Mycoplasma genitalium — ~580 kb, used as the basis for "minimal genome"
+  studies https://www.science.org/doi/10.1126/science.270.5235.397
+
+Meanwhile, some giant viruses have genomes larger than these bacteria —
+Pandoraviruses reach ~2.5 Mb, blurring the line between viruses and cellular
+life https://www.science.org/doi/10.1126/science.1239181
 
 ## DNA modifications
 
@@ -936,19 +1040,6 @@ non-linear order.
 Al-Balool et al. (2011) validated several cases of PTES in human genes that are
 evolutionarily conserved, including _MAN1A2_, _PHC3_, _TLE4_, and _CDK13_:
 https://genome.cshlp.org/content/21/11/1788.short
-
-### Lowly expressed RNA has large effects
-
-The lncRNA VELUCT nearly escaped a lung cancer screen because its expression is
-so low that it is "below the detection limit in total RNA from NCI-H460 cells by
-RT-qPCR as well as RNA-Seq", however this study confirms it as a factor in
-experiments (2025 note: this article has basically no citations, unclear whether
-it actually is impactful)
-
-https://www.ncbi.nlm.nih.gov/pubmed/28160600?dopt=Abstract
-
-Note that X inactivation relies on relatively lowly expressed RNA also
-https://twitter.com/mitchguttman/status/1454256452990734336
 
 ### X chromosome inactivation
 
@@ -1038,6 +1129,14 @@ http://phenomena.nationalgeographic.com/2013/01/01/how-a-quarter-of-the-cow-geno
 
 Source http://www.pnas.org/content/110/3/1012.full
 
+### A transposon in an intron made the peppered moth black
+
+The industrial melanism that turned British peppered moths black during the
+Industrial Revolution traces to a single transposable element inserted into the
+first intron of the cortex gene. The insertion raises cortex expression and
+leaves the protein sequence unchanged
+https://www.nature.com/articles/nature17951
+
 ### LINE1 important for embryonic development
 
 The host normally silences LINE1 elements, but LINE1 transcription turns out to
@@ -1106,6 +1205,15 @@ rearrange.
 
 https://en.wikipedia.org/wiki/V(D)J_recombination
 https://www.ncbi.nlm.nih.gov/books/NBK27140/
+
+### Class switch recombination
+
+After VDJ recombination, an activated B cell edits its genome again to change
+antibody class from IgM to IgG, IgA or IgE. It cuts at repetitive "switch"
+regions upstream of each constant-region gene and deletes everything in between,
+so a B cell making IgE has permanently lost its IgM constant region and every
+other one that sat in front of it
+https://en.wikipedia.org/wiki/Immunoglobulin_class_switching
 
 ### MHC region
 
@@ -1236,10 +1344,6 @@ sequences responsible for increasing mRNA accumulation are redundant and
 dispersed throughout the UBQ10 intron"
 http://www.plantcell.org/content/early/2017/04/03/tpc.17.00020.full.pdf+html
 
-The peppered moth's industrial melanism allele is a transposon insertion in an
-intron of the cortex gene https://www.nature.com/articles/nature17951 (may not
-be strictly IME, I'm personally not sure)
-
 ### Genomic imprinting
 
 Imprinted genes are expressed from only one parental allele. In humans, ~100-200
@@ -1262,7 +1366,7 @@ human genes are bidirectionally paired."
 promoter region allows them to be co-regulated and thus co-expressed"
 
 See also 'divergently paired genes'
-https://academic.oup.com/gpb/article/23/4/qzaf058/8174973?login=false&utm_source=etoc&utm_campaign=gpb&utm_medium=email&nbd_source=campaigner&nbd=45398946253
+https://academic.oup.com/gpb/article/23/4/qzaf058/8174973
 
 ## Sex chromosomes
 
@@ -1277,230 +1381,102 @@ beta satellite arrays. The measurement that does separate the two is depth
 across the male-specific region: 0.48x the autosomal mean for XY against 0.015x
 for XX.
 
-Reads mapped to chrY are not evidence of a Y chromosome. NA12878 is a
-karyotypically XX female sequenced to ~35x in the 1000 Genomes 30x collection,
-aligned against an analysis-set GRCh38 that already hard-masks PAR on chrY.
-
-Pick the wrong window and she is still indistinguishable from an XY sample. Give
-both samples a reference that keeps chrY PAR and their PAR1 depth lands on top
-of itself at one copy; inside a beta satellite array both pile up past 100x the
-autosomal mean. Only sequence unique to a real Y pulls them apart.
-
 ![Per-base chrY depth in three windows, XX vs XY](img/chry_windows.png)
 
-Three separate things put reads on chrY in an XX sample, and panels A and B of
-the composite figure further down show where each of them sits.
-
 **The pseudoautosomal regions are the same sequence twice.** PAR1 and PAR2 sit
-on both chrX and chrY, and in hg38 they are not merely similar, they are
-byte-identical — 2,771,479 bp of PAR1 and 329,513 bp of PAR2 compared, zero
-mismatching bases.
+on both chrX and chrY, and in hg38 they are byte-identical — 2,771,479 bp of
+PAR1 and 329,513 bp of PAR2, zero mismatching bases. Remap NA12878's PAR1 reads
+to an hg38 that keeps both copies and bwa-mem splits them evenly between chrX
+and chrY, 99.93% at MAPQ 0. Analysis-set references hard-mask PAR on chrY to
+dodge this; a pipeline pointed at a plain `hg38.fa` gets no such protection.
 
-```bash
-samtools faidx hg38.fa chrX:10001-2781479 | tail -n+2 | tr -d '\n' > parX
-samtools faidx hg38.fa chrY:10001-2781479 | tail -n+2 | tr -d '\n' > parY
-cmp parX parY   # identical
-```
-
-No aligner can split that. Pulling NA12878's PAR1 reads back out and remapping
-them to an hg38 that keeps both copies, bwa-mem puts 286,511 on chrX and 284,437
-on chrY and gives 99.93% of them MAPQ 0. The XY sample splits the same way,
-362,977 and 361,699 with 99.92% at MAPQ 0. Half of either sample's PAR reads
-land on chrY at full single-copy depth, so in PAR the two are the same picture.
-
-Analysis-set references dodge this by hard-masking PAR on chrY. Uppercase the
-UCSC hg38 chrY, N out chrY:10,001-2,781,479 and chrY:56,887,903-57,217,415, and
-you reproduce the 1000 Genomes chrY byte for byte (md5
-`ce3e31103314a704255f3cd90369ecce`). A pipeline pointed at a plain `hg38.fa`
-gets no such protection.
-
-**The X-transposed region is ~99% identical to Xq21.** Mapping hg38 chrY back
-onto chrX in 1 kb windows finds it as a single block, chrY:3,050,000-6,234,000
-against chrX around 89.4 Mb, left by a human-specific transposition of Xq21 to
-Yp11.2. Masking PAR does nothing here.
+**The X-transposed region is ~99% identical to Xq21**, left by a human-specific
+transposition to Yp11.2, and masking PAR does nothing for it.
 
 **Satellite arrays collect strays from the whole genome.** 90% of NA12878's chrY
-reads (797,492 of 884,578) sit in two blocks — chrY:10.0-12.5 Mb around the
-centromere and chrY:56.67-56.89 Mb just proximal to PAR2 — both beta satellite
-and `(ATTCC)n` arrays. The mates of those reads point at acrocentric satellite
-contigs such as `chr14_GL000225v1_random` and `chrUn_GL000216v2`. A MAPQ filter
-does not clean this up, because the array the reads came from is not in the
-reference at all and bwa scores the surviving copy confidently: 96% of her
-`MAPQ >= 30` chrY reads are in these same two blocks.
+reads sit in two satellite blocks whose mates point at acrocentric satellite
+contigs. The arrays the reads came from are not in GRCh38, so bwa scores the
+surviving copy confidently and a MAPQ filter keeps them.
 
-What separates XX from XY is depth across the male-specific region, not the
-presence of chrY reads. Outside the satellite blocks NA12889 (XY) holds 0.48x
-the autosomal mean flat across the whole MSY, while NA12878 sits at 0.015x, and
-0.0014x once low-quality alignments are dropped. Artifact coverage is spiky and
-local; a real Y is a continuous single-copy plateau.
+Artifact coverage is spiky and local; a real Y is a continuous single-copy
+plateau. The commands, coordinates and per-region counts are in
+[docs/chrY.md](docs/chrY.md).
 
 https://academic.oup.com/gigascience/article/8/7/giz074/5530326
 
 https://lh3.github.io/2017/11/13/which-human-reference-genome-to-use
 
-### A mother's chrY reads look like her daughter's, not her son's
+### Percent identity between chrY read sets measures coverage, not relatedness
 
-NA12878 has sons, and the Platinum Pedigree Consortium released DRAGEN
-alignments of all of CEPH pedigree 1463 against GRCh38 and T2T-CHM13v2, so one
-pipeline covers the whole family. A boy inherits his Y from his father, so
-NA12878 and her sons share no Y sequence at all: her chrY reads are artifacts
-and theirs are a real chromosome. Comparing the two read sets measures how
-convincingly an artifact impersonates a Y — and kinship contributes nothing to
-the answer.
+A boy inherits his Y from his father, so NA12878 and her sons share no Y
+sequence at all. Yet her chrY reads match her son NA12882's at 99.84% across
+chrY:13-20 Mb. Compared the same way, she matches an unrelated man's Y at
+99.83%, and two men who really do share a Y match at 99.999%.
 
-![chrY read depth for an XX mother, her XX daughter, her XY son and an unrelated XY man](img/chry_family.png)
-
-Three blocks hold 88% of NA12878's 156,293 chrY reads: the X-transposed region
-(28,298 reads), the centromeric satellite at 10.0-12.5 Mb (61,572), and the 220
-kb satellite block just proximal to PAR2 (48,351). Her sons pile into the same
-three blocks, on top of a Y. Depth divided by the autosomal mean:
-
-| region                     | NA12878 mother | NA12879 daughter | NA12882 son | NA12886 son | NA12889 father-in-law |
-| -------------------------- | -------------- | ---------------- | ----------- | ----------- | --------------------- |
-| X-transposed region        | 0.037          | 0.032            | 0.462       | 0.471       | 0.459                 |
-| MSY, unique sequence       | 0.0039         | 0.0031           | 0.487       | 0.497       | 0.491                 |
-| centromeric satellite      | 0.081          | 0.073            | 0.721       | 0.739       | 0.716                 |
-| satellite proximal to PAR2 | 1.14           | 0.96             | 37.5        | 38.6        | 37.4                  |
-
-NA12889 is NA12877's father, so he is no blood relation to NA12878 but carries
-the very Y her sons inherited — a useful pair of properties. Her own father
-NA12891 carries an unrelated Y and sits at 0.353x across the MSY, low enough for
-an aged cell line to raise the question of mosaic loss of Y, and still two
-orders of magnitude above the XX floor.
-
-Correlating 10 kb window profiles across chrY erases the family tree. Against
-NA12878, Pearson r runs 0.25 for her son NA12882, 0.25 for her son NA12886, 0.24
-for her husband NA12877 and 0.25 for NA12889 — and 0.99 for her daughter
-NA12879. Sex fixes the profile; relatedness does not move it.
-
-![Window-by-window comparison of the XX mother against XX and XY relatives, and X-allele sharing](img/chry_similarity.png)
-
-The alleles say where her reads came from. Inside the X-transposed region her
-chrY reads disagree with the chrY reference at 1,003 positions covered at least
-3x, and another XX individual — her daughter — carries 97.7% of those same
-alleles. Her sons carry 21.6% and 18.3%, NA12889 15.2%, and her father NA12891
-39.0%. Those positions are largely fixed X-versus-Y differences, so a son's real
-Y lacks them while any second X reproduces them — and the spread across the four
-men, 15% to 39%, is itself a warning that a shared-allele percentage moves with
-whichever man you compare against.
-
-Read for read the sequences are still nearly the same. Her chrY reads mismatch
-the chrY reference at 0.95% of aligned bases in the X-transposed region and
-0.91% across the MSY; her son's mismatch at 0.41% in both. One base in a hundred
-separates an X-derived read from a Y-derived one, which is why no per-read
-quality filter removes hers.
-
-https://github.com/Platinum-Pedigree-Consortium/Platinum-Pedigree-Datasets
-
-### "My Y matches my son's Y 99.9%" is what an XX sample gives
-
-A percent-identity figure between two chrY read sets carries almost no
-information, because every comparison of that kind starts at 99.8%. Take
-chrY:13-20 Mb, call a consensus base wherever a sample has reads, and score
-every pair over the same 546,417 positions the XX sample covers:
-
-| comparison                                                 | % identical | differing positions |
-| ---------------------------------------------------------- | ----------- | ------------------- |
-| NA12882 and his grandfather NA12889 — genuinely the same Y | 99.9989%    | 6                   |
-| NA12882 and NA12891 — two unrelated Ys                     | 99.9864%    | 72                  |
-| NA12878 (XX) and her son NA12882                           | 99.8375%    | 887                 |
-| NA12878 (XX) and NA12891, an unrelated Y                   | 99.8317%    | 893                 |
-
-Two people who really do share a Y differ at six positions. NA12878 differs from
-her son at 887 — and from an unrelated man's Y at 893, which is the same number.
-Her chrY reads are no closer to her son's Y than to a stranger's, and they are
-148 times further from it than a genuinely shared Y would be.
+| comparison                                   | % identical | differing positions |
+| -------------------------------------------- | ----------- | ------------------- |
+| NA12882 and his grandfather NA12889 — same Y | 99.9989%    | 6                   |
+| NA12882 and NA12891 — two unrelated Ys       | 99.9864%    | 72                  |
+| NA12878 (XX) and her son NA12882             | 99.8375%    | 887                 |
+| NA12878 (XX) and NA12891, an unrelated Y     | 99.8317%    | 893                 |
 
 ![Where an XX sample's chrY reads come from, and why her 99.8% match to her son's Y means nothing](img/chry_composite.png)
 
-Panel B of that figure puts her track directly under her son's, which is the
-comparison the claim is about. The inheritance is the part people find least
-intuitive: a Y descends father to son, so her son is her closest relative in the
-comparison and shares none of his Y with her, while his grandfather is two
-generations further away and shares all of it. Panels C to E say what a percent
-match measures once you know that, and the box at the foot names the four
-mistakes.
+A percent identity can only be computed where both samples have reads, and
+NA12878 has reads at 7.8% of the window, mostly in X-homologous sequence where
+any two people match. The 92% she has no reads for is the evidence, and it never
+enters the calculation. Which sample defines the site list matters as much: of
+the positions where her chrY reads disagree with the reference in the
+X-transposed region, her son carries 21.6%; of the positions where his do, she
+carries 96.2%.
 
-Conditioning is what inflates the number. NA12878 has at least one read at
-546,490 of the 7,000,000 positions in that window — 7.8% — and a percent
-identity can only be computed where both samples have data, so the 92% of the Y
-she has no reads for never enters the calculation. Her missing coverage is the
-entire signal, and the statistic discards it by construction.
+The figure "humans and chimpanzees are 98.8% identical" is computed the same
+way: it counts substitutions only in sequence that aligns. Any percent identity
+is a statement about the positions someone chose to compare.
 
-Which sample defines the site list matters just as much. Among positions where
-her chrY reads disagree with the reference in the X-transposed region, her son
-shares 21.6%. Turn it around, start from the positions where _his_ reads
-disagree, and she shares 96.2% of those. Same two samples, same reads, same
-region, a 4.5-fold swing from the direction of the comparison alone.
+Data from the Platinum Pedigree Consortium's DRAGEN alignments of CEPH pedigree
+1463 https://github.com/Platinum-Pedigree-Consortium/Platinum-Pedigree-Datasets.
+The figure and every number in it are reproducible from
+[scripts/chry_composite](scripts/chry_composite), and
+[docs/chrY.md](docs/chrY.md) has the full family comparison.
 
-Depth is what separates a real Y from an artifact, and it separates them
-cleanly. Across unique MSY sequence NA12878 sits at 0.0039x the autosomal mean
-and her daughter at 0.0031x, while the XY samples land between 0.353x and 0.497x
-— one copy of a haploid chromosome, flat, with nothing in the hundred-fold gap
-between the two groups. A 47,XXY sample would sit with the men at 0.5x, and at
-30x sequencing that is roughly 15x of coverage on the Y, which no analysis could
-miss.
+### A complete Y takes chrY reads away from an XX sample
 
-Fetal microchimerism does not reach that floor. At a typical 1 in 10^5 cells,
-Y-bearing DNA would contribute on the order of ten reads across 7 Mb of MSY at
-30x, against the ~6,600 artifact reads the same window already holds in an XX
-sample — a few hundred to one against, which is why the assay for microchimerism
-is ddPCR against Y-specific loci rather than WGS. NA12878 bore four sons before
-her cell line was drawn and her chrY profile is indistinguishable from her
-daughter's.
-
-Everything in this entry is reproducible from `scripts/chry_composite`:
-`make_inputs.sh` pulls the chrY slices out of the public BAMs and builds the
-window tables, `analysis.py` prints the counts the panels quote, and
-`chry_composite.R` draws the figure from the small tables committed alongside
-it.
-
-The failure mode generalises past chromosomes. "Humans and chimpanzees are 98.8%
-identical" is the same construction: the figure counts substitutions in the
-sequence that aligns, and everything that could not be aligned — indels,
-segmental duplications, lineage-specific gene families — sits outside the
-denominator. Add indels and the divergence roughly quadruples, and on the Y
-specifically the two species are not comparable at all, with large parts of each
-male-specific region having no counterpart in the other. Any percent identity is
-a statement about the positions someone chose to compare, and the interesting
-biology usually lives in the positions they could not.
-
-https://www.nature.com/articles/nature08700
-
-### A complete Y moves more chrY reads than a different person does
-
-Swapping the reference changes NA12878's chrY read count by more than swapping
-her for a man changes anything else. bwa-mem against the 1000 Genomes GRCh38
-analysis set gives her 884,578 chrY reads; DRAGEN against the alt-masked
-GRCh38DH graph gives 156,293; the same DRAGEN pipeline against T2T-CHM13v2 gives
-71,519. Her son NA12882 goes the other way, 4,941,948 on GRCh38 against
-5,906,736 on CHM13, because a complete Y is 5 Mb longer than one with a gap in
-it. The female-to-male ratio falls from 14% to 3.2% to 1.2%.
+Through the same DRAGEN pipeline, NA12878 has 156,293 chrY reads on GRCh38 and
+71,519 on T2T-CHM13v2, while her son goes up from 4.9M to 5.9M. GRCh38 spells 30
+Mb of Yq12 as N, so satellite reads from elsewhere stack onto whatever short
+stub of array the reference does contain. CHM13 assembles those arrays in full,
+and no window on its chrY makes her look male.
 
 ![chrY depth for NA12878, an XX sample, on GRCh38 and on T2T-CHM13v2](img/chry_reference.png)
 
-T2T removes the artifact by supplying the sequence the reads actually came from.
-GRCh38 spells 30 Mb of Yq12 as N and has no beta satellite array long enough to
-hold the reads that belong there, so they stack onto whatever short stub of
-array the reference does contain — the 1.14x spike proximal to PAR2. CHM13v2
-assembles those arrays in full, and her depth across the 38 Mb of Yq12 satellite
-settles at 0.0027x the autosomal mean against her son's 0.368x. In euchromatic
-MSY she sits at 0.0079x against his 0.5125x. No window on the T2T chrY makes her
-look male.
-
-The pseudoautosomal regions get worse, not better, under a real reference. Both
-GRCh38 and the DRAGEN CHM13 reference hard-mask PAR on chrY, so the question
-only arises once a reference keeps both copies. Take NA12878's 564,633 chrX PAR1
-reads and map them to hg38 chrX+chrY: 282,259 land on chrX and 279,165 on chrY,
-and fewer than 0.02% clear MAPQ 30, because the two copies are byte-identical
-and the aligner reports the coin flip honestly. Map the same reads to
-chrX_MATERNAL + chrY_PATERNAL from the HG002 v1.2 diploid assembly, where both
-PARs are real, unmasked and genuinely different haplotypes: 267,848 go to chrX
-and 293,756 to chrY, but now 17.5% and 18.9% clear MAPQ 30. A finished reference
-does not resolve where a female's PAR reads belong; it just makes the aligner
-confident about half of them.
+A complete reference does not settle the PARs. Given a diploid assembly where
+chrX and chrY PAR are real, different haplotypes, an aligner still splits an XX
+sample's PAR reads about evenly between X and Y, and is now confident about a
+fifth of them. Details in [docs/chrY.md](docs/chrY.md).
 
 https://github.com/marbl/HG002
+
+### Karyotype, SRY and chrY reads can disagree
+
+Most 46,XX males carry SRY on an X, moved there by an aberrant crossover in the
+father's meiosis. Their reads cover SRY and some of Yp but nothing of the rest
+of the male-specific region, so a classifier built on MSY depth calls them XX. A
+46,XY female with Swyer syndrome has a whole Y at full depth with SRY deleted or
+mutated, so the same classifier calls her XY.
+
+https://en.wikipedia.org/wiki/XX_male_syndrome
+https://en.wikipedia.org/wiki/Swyer_syndrome
+
+### Sex chromosome systems that are not XY
+
+The Transcaucasian mole vole Ellobius lutescens has no Y chromosome and no SRY.
+Both sexes are XO, so something other than an SRY-bearing Y determines sex
+https://en.wikipedia.org/wiki/Ellobius_lutescens
+
+The platypus has ten sex chromosomes, five X and five Y, which pair up into a
+single chain at meiosis and share genes with the bird Z rather than the mammal X
+https://doi.org/10.1038/nature03021
 
 ## Chromosomal abnormalities
 
@@ -1653,10 +1629,57 @@ Reference sequences
  | 1098333
 ```
 
-There is a proposal to make commas illegal in FASTA names, since the SAM/BAM
-supplementary alignment tag (SA) is itself comma separated
+The SAM specification now forbids commas, backslashes, quotes and brackets in
+reference names. Commas clash with the supplementary alignment tag (SA), which
+is itself comma separated. For names with colons, the specification recommends
+wrapping the name in curly braces in a region string, as in
+`{HLA-A*01:01:01:01}:1-100` https://samtools.github.io/hts-specs/SAMv1.pdf
 
-## Humongous chromosomes
+### Lowercase means repeat
+
+UCSC and Ensembl reference FASTA files are soft-masked: bases that RepeatMasker
+and Tandem Repeats Finder flag are written in lowercase, about half the human
+genome. A tool that uppercases its input discards the repeat annotation without
+a warning, and a tool that treats lowercase as masked skips those bases
+https://genome.ucsc.edu/FAQ/FAQdownloads.html
+
+### The `*` allele in VCF
+
+An ALT allele of `*` is not a base and not a variant of its own. It means "on
+this haplotype, this position does not exist, because a deletion recorded
+earlier in the file removed it". It appears in multi-sample VCFs when one
+sample's deletion spans another sample's SNP.
+
+Sample A is heterozygous for a 3 bp deletion of chr1:101-103, and sample B is
+heterozygous for a G>T SNP at chr1:102, inside that deletion:
+
+```
+#CHROM  POS  REF   ALT   FORMAT  A    B
+chr1    100  ACGT  A     GT      0/1  0/0
+chr1    102  G     T,*   GT      0/2  0/1
+```
+
+Read sample A's `0/2` at position 102 as: one copy of chromosome 1 has the
+reference G here, and on the other copy position 102 is gone, deleted by the
+variant at position 100. Before `*` existed, A's genotype at 102 had to be
+written `0/0`, which claims two copies of G, or `./.`, which throws away the
+fact that one copy was confidently called.
+
+The deletion is described once, at position 100. The `*` at 102 points back at
+it, so a tool that counts every ALT allele as a variant counts sample A's
+deletion twice, and an allele frequency computed for `*` repeats the deletion's.
+A parser that expects ALT to be bases fails on it, and an annotation tool has no
+consequence to report for it. Split the multiallelic record with
+`bcftools norm -m-` and the `*` becomes a separate record, `chr1 102 G *`, which
+looks like a variant and is not one.
+
+`<*>`, with angle brackets, is a different allele: a symbolic allele meaning
+"any alternate allele not listed", which gVCF records use to hold the likelihood
+of the reference against everything else. GATK writes it as `<NON_REF>`.
+
+https://samtools.github.io/hts-specs/VCFv4.3.pdf
+
+### Humongous chromosomes
 
 Chromosomes keep outgrowing the formats built to hold them. Wheat chromosomes
 average 806Mbp, past the 2^29-1 (~536Mbp) ceiling that the BAI/TBI binning
@@ -1671,67 +1694,43 @@ https://github.com/samtools/hts-specs/issues/655)
 Bonus: I made a web tool to visualize BAI files and show how the binning index
 works https://cmdcolin.github.io/bam_index_visualizer/
 
-## Largest genomes
+### Humongous CIGAR strings
 
-Just some honorable mentions for largest genome
+BAM holds the number of CIGAR operations in 16 bits, so an alignment with more
+than 65,535 of them, which ultra-long reads can reach, cannot store its CIGAR in
+the CIGAR field. Instead the record holds a placeholder CIGAR of the form `kSmN`
+(k = read length, m = reference span) and the real one goes in a `CG:B,I` tag. A
+tool that ignores `CG` sees every such read as entirely soft-clipped. CRAM
+stores alignments as a list of differences from the reference, so it needs no
+such workaround.
 
-- Polychaos dubium (formerly Amoeba dubia) - ~600-1300Gbp (unsequenced, 1968
-  back of envelope measurement, needs confirmation)
-  https://en.wikipedia.org/wiki/Polychaos_dubium (another ref
-  https://bionumbers.hms.harvard.edu/bionumber.aspx?&id=117342)
-- Dinoflagellates - up to 250Gbp (unsequenced, 1987 book referenced in this
-  paper, needs confirmation, has weird chromosome "rod-like" structures)
-  https://www.nature.com/articles/s41588-021-00841-y
-- Tmesipteris oblanceolata (fork fern) - ~160Gb (unsequenced)
-  https://www.nature.com/articles/d41586-024-01567-7
-- Paris japonica (Japanese woodland herb) - ~149Gbp (unsequenced)
-  https://en.wikipedia.org/wiki/Paris_japonica
-- Tmesipteris obliqua (fern) - ~147Gbp (unsequenced) -
-  https://en.wikipedia.org/wiki/Tmesipteris_obliqua
-- South American lungfishes (Lepidosiren paradoxa) - ~91Gbp (sequenced)
-  https://www.nature.com/articles/s41586-024-07830-1
-- European mistletoe - ~90Gbp (sequenced)
-  https://www.darwintreeoflife.org/news_item/2022-the-year-we-built-the-biggest-genome-in-britain-and-ireland/
-- Antarctic krill - ~48Gbp (sequenced)
-  https://www.cell.com/cell/pdf/S0092-8674(23)00107-1.pdf
-- Neoceratodus forsteri (Australian lungfish) - ~43Gbp (sequenced)
-  https://www.smithsonianmag.com/smart-news/australian-lungfish-has-biggest-genome-ever-sequenced-180976837/
-  https://www.ncbi.nlm.nih.gov/genome/?term=Neoceratodus+forsteri
-- Ambystoma mexicanum (axolotl) - ~32Gbp (sequenced)
-  https://en.wikipedia.org/wiki/Axolotl
-  https://www.ncbi.nlm.nih.gov/genome/?term=axolotl
-- Allium ursinum (wild garlic) - ~30Gbp https://en.wikipedia.org/wiki/Onion_Test
+https://samtools.github.io/hts-specs/SAMv1.pdf
 
-Inspired by twitter thread
-https://twitter.com/PetrovADmitri/status/1506824610360168455
+## Reference genome quirks
 
-Also see http://www.genomesize.com/statistics.php?stats=entire#stats_top
+### GRCh38 has false duplications
 
-See also the plant C-value database, which is a measurement you will sometimes
-see instead of base pair length https://cvalues.science.kew.org/ ("C-value is
-the amount, in picograms, of DNA contained within a haploid nucleus")
+GRCh38 contains about 1.2 Mbp of falsely duplicated sequence, including regions
+on chr21. Reads from a real single-copy gene split between the true copy and the
+false one, both get MAPQ 0, and variant callers skip the gene; medically
+relevant genes such as KCNE1 and U2AF1 are affected. T2T-CHM13 fixes this, and
+for GRCh38 the FixItFelix reference masks the false copies while keeping the
+coordinates
 
-## Smallest genomes
+https://doi.org/10.1126/science.abl3533
+https://doi.org/10.1186/s13059-023-02863-7
 
-On the other end of the scale, some obligate endosymbionts have extremely
-reduced genomes:
+### The mitochondrial reference keeps an N for numbering
 
-- Nasuia deltocephalinicola — ~112 kb, the smallest known cellular genome
-  https://academic.oup.com/gbe/article/5/9/1675/555845
-- Carsonella ruddii — ~160 kb
-  https://www.science.org/doi/10.1126/science.1134196
-- Mycoplasma genitalium — ~580 kb, used as the basis for "minimal genome"
-  studies https://www.science.org/doi/10.1126/science.270.5235.397
+The revised Cambridge Reference Sequence (rCRS) for human mtDNA corrected an
+extra base in the 1981 original, but deleting it would have shifted every
+position after it, so the rCRS keeps an `N` at position 3107 as a placeholder
+https://doi.org/10.1038/13779
 
-Meanwhile, some giant viruses have genomes larger than these bacteria —
-Pandoraviruses reach ~2.5 Mb, blurring the line between viruses and cellular
-life https://www.science.org/doi/10.1126/science.1239181
-
-## Humongous CIGAR strings
-
-The CG tag stores CIGAR strings longer than 64k operations, since BAM holds
-n_cigar_op in 16 bits. This concerns BAM only — CRAM stores the same information
-differently, via reference based compression.
+UCSC hg19 did not use the rCRS at all. Its chrM is an older sequence, NC_001807,
+16,571 bp against the rCRS's 16,569, so mitochondrial coordinates and variants
+differ between hg19 and GRCh37/b37 even though their nuclear chromosomes match.
+hg38 switched chrM to the rCRS https://www.ncbi.nlm.nih.gov/nuccore/NC_012920
 
 ## Interesting gene names
 
@@ -1774,7 +1773,8 @@ Some highlights from earlier work
 - Beethoven (btv) - http://www.uniprot.org/uniprot/Q0E8P6
 - Superman+kryptonite - https://en.wikipedia.org/wiki/Superman_(gene)
 - Supervillin (SVIL) - https://www.uniprot.org/uniprot/O95425
-- Wishful thinking (wit) - https://www.wikigenes.org/e/gene/e/44096.html
+- Wishful thinking (wit) -
+  https://web.archive.org/web/2023/https://www.wikigenes.org/e/gene/e/44096.html
 - Doublesex (dsx) - "The gene is expressed in both male and female flies and is
   subject to alternative splicing, producing the protein isoforms dsx_f in
   females and the longer dsx_m in males."
@@ -1800,7 +1800,8 @@ Some highlights from earlier work
   https://twitter.com/EpgntxEinstein/status/1057359656220348417)
 - Jerky (jrk) - "A deficit in the Jerky protein in mice causes recurrent
   seizures" https://www.genecards.org/cgi-bin/carddisp.pl?gene=JRK
-- Hippo (Hpo) - https://www.wikigenes.org/e/gene/e/37247.html
+- Hippo (Hpo) -
+  https://web.archive.org/web/2023/https://www.wikigenes.org/e/gene/e/37247.html
 - Dishevelled (Dsh) - https://en.wikipedia.org/wiki/Dishevelled
 - Glass bottom boat (gbb) - "fruit fly larvae with a faulty glass bottom boat
   gene are transparent"
@@ -1812,18 +1813,16 @@ Some highlights from earlier work
 - Straightjacket (stj) - http://flybase.org/reports/FBgn0261041.html
 - Huluwa http://science.sciencemag.org/content/362/6417/eaat1045 ref
   https://twitter.com/zhouwanding/status/1065960714978897921
-- frameshifts or pseudogene? - check sequence -
-  https://www.ncbi.nlm.nih.gov/gene/?term=24562233%5Buid%5D
-- Bad response to refrigeration (brr)
-  https://twitter.com/hitenmadhani/status/1149471071675924481?s=20
+- Bad response to refrigeration (BRR2) - a yeast cold-sensitive mutant whose
+  gene turned out to encode a core spliceosomal RNA helicase
+  https://www.yeastgenome.org/locus/BRR2
 - Mindbomb (mib1) - https://www.sdbonline.org/sites/fly/hjmuller/mindbomb1.htm
 - β'COP http://flybase.org/reports/FBgn0025724.html
   (https://twitter.com/DarrenObbard/status/1260613447198412800)
 - King-tubby https://www.uniprot.org/uniprot/B0XFQ9 see also tubby
   https://www.uniprot.org/uniprot/P50586
 - fucK https://www.uniprot.org/uniprot/?query=fuck&sort=score
-- scarecrow
-  https://academic.oup.com/g3journal/article/15/5/jkaf055/8071394?login=false&utm_source=etoc&utm_campaign=g3journal&utm_medium=email
+- scarecrow https://academic.oup.com/g3journal/article/15/5/jkaf055/8071394
 - Halloween genes (spook, disembodied, phantom, shadow, shade)
   https://en.wikipedia.org/wiki/Halloween_genes
 - VANDAL21
@@ -1852,7 +1851,7 @@ Some highlights from earlier work
 - Always early (aly) - http://flybase.org/reports/FBgn0004372.html
 - Lonely guy (LOG) - https://onlinelibrary.wiley.com/doi/full/10.1111/pbi.13783
 - PKZILLA (very large gene) -
-  https://www-science-org.libproxy.berkeley.edu/doi/10.1126/science.ado3290
+  https://www.science.org/doi/10.1126/science.ado3290
 - Dachshund (dac) "plays a role in leg development" (in flies)
   https://en.wikipedia.org/wiki/Dachshund_(gene)
 - Blanks ("Loss of Blanks causes complete male sterility")
@@ -1879,6 +1878,17 @@ Some highlights from earlier work
 - Hang (hangover) - https://www.alliancegenome.org/gene/FB:FBgn0026575
 - pickpocket (ppk) - https://flybase.org/reports/FBgn0020258.html
 
+### Genes renamed because of Excel
+
+Excel converts gene symbols such as SEPT1, MARCH1 and DEC1 into dates when it
+opens a file, and a 2016 survey found converted symbols in about a fifth of
+papers with supplementary gene lists. In 2020 HGNC renamed the genes instead:
+SEPT1 is now SEPTIN1 and MARCH1 is MARCHF1, so older datasets and newer ones use
+different symbols for the same genes
+
+https://doi.org/10.1186/s13059-016-1044-7
+https://doi.org/10.1038/s41588-020-0669-3
+
 ### Allele names
 
 Sometimes it is not the gene, but the allele that is named
@@ -1904,7 +1914,7 @@ transgenerational effects
 https://en.wikipedia.org/wiki/Maternal_to_zygotic_transition
 
 Interesting PDB entries, from the molstar repo
-https://github.com/molstar/molstar/blob/master/docs/docs/misc/interesting-pdb-entries.md
+https://molstar.org/docs/v5/misc/interesting-pdb-entries/
 
 Great illustrations of interesting biology, including information about gene
 names https://twitter.com/vividbiology
