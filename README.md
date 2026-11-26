@@ -274,8 +274,9 @@ splice-disrupting events in genetic disease.
 
 ![Cryptic exons, poison exons, exitrons, intron retention and wobble splicing on the same three-exon gene](img/splicing_outcomes.svg)
 
-This section and the four after it are variations on one gene: which splice
-sites get used, and whether the result survives nonsense-mediated decay (NMD)
+The figure draws the splicing patterns from this section and the next four on
+the same three-exon gene. A premature stop codon (PTC) sends a transcript to
+nonsense-mediated decay (NMD)
 
 When two cryptic sites flanking a stretch of intron fire together, that stretch
 is included as a cryptic exon, usually carrying a premature termination codon
@@ -954,9 +955,8 @@ https://en.wikipedia.org/wiki/Holocentric_chromosome
 
 ![Genome sizes from 112 kb to about 1 Tb on a log scale](img/genome_sizes.png)
 
-Made with
-[scripts/genome_sizes/genome_sizes.R](scripts/genome_sizes/genome_sizes.R) from
-the two lists below, with human and E. coli added for scale
+[scripts/genome_sizes/genome_sizes.R](scripts/genome_sizes/genome_sizes.R) draws
+the plot from the two lists below, plus human and E. coli for scale
 
 Just some honorable mentions for largest genome
 
@@ -985,8 +985,8 @@ Just some honorable mentions for largest genome
 - Ambystoma mexicanum (axolotl) - ~32Gbp (sequenced)
   https://en.wikipedia.org/wiki/Axolotl
   https://www.ncbi.nlm.nih.gov/genome/?term=axolotl
-- Allium ursinum (wild garlic) - ~30Gbp (unsequenced, only low-coverage repeat
-  analysis https://doi.org/10.3390/ijms20030733)
+- Allium ursinum (wild garlic) - ~30Gbp (unsequenced, a low-coverage survey of
+  its repeats is at https://doi.org/10.3390/ijms20030733)
   https://en.wikipedia.org/wiki/Onion_Test
 
 Inspired by twitter thread

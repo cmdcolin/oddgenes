@@ -50,8 +50,7 @@ p <- ggplot(genomes, aes(x = bp, y = name, colour = status)) +
   scale_x_log10(breaks = 10^(5:12), labels = label_bp) +
   scale_colour_manual(values = STATUS_COLOURS, name = NULL) +
   labs(x = "Genome size (log scale)", y = NULL,
-       title = "Genome sizes span seven orders of magnitude",
-       subtitle = "The largest are mostly unsequenced, and the smallest are endosymbionts") +
+       title = "The largest and smallest known genomes") +
   theme_minimal(base_size = 13) +
   theme(plot.background = element_rect(fill = SURFACE, colour = NA),
         panel.background = element_rect(fill = SURFACE, colour = NA),
