@@ -110,7 +110,7 @@ pA <- ggplot() +
             aes(x = lx, y = -0.25, label = label, hjust = lh), size = 3.2, colour = INK2) +
   scale_x_continuous(limits = c(0, CHRY), expand = c(0.005, 0)) +
   scale_y_continuous(limits = c(-0.5, 1.05), breaks = c(0, 0.5, 1), labels = c("0.01", "0.5", "100")) +
-  labs(title = "A · chrY and the regions that attract reads",
+  labs(title = "A · chrY regions with reads in XX samples",
        subtitle = "PAR masked here · XTR ~99% like Xq21 · Yq12 is 30 Mb of N",
        y = "Y depth / autosomal depth", x = NULL) +
   base_theme +
@@ -152,7 +152,7 @@ pC <- ggplot(d, aes(diff, who, colour = fill)) +
   scale_colour_identity() +
   scale_x_log10(limits = c(4.4, 20000), breaks = c(10, 100, 1000),
                 labels = c("10", "100", "1,000"), expand = c(0, 0)) +
-  labs(title = "C · the same matches, counted as differences",
+  labs(title = "C · differing positions for each pair",
        subtitle = "over the 546,417 positions the mother covers",
        x = "differing positions (log scale)", y = NULL) +
   base_theme + theme(axis.text.y = element_text(size = 9, colour = INK2))
@@ -165,8 +165,8 @@ pD <- ggplot(e, aes(pct, who, colour = fill)) +
   geom_text(aes(label = sprintf("%.1f%%", pct)), hjust = -0.15, size = 3.4, colour = INK2) +
   scale_colour_identity() +
   scale_x_continuous(limits = c(0, 138), breaks = c(0, 50, 100), expand = c(0, 0)) +
-  labs(title = "D · the coverage it was computed on",
-       subtitle = "% of the same 7 Mb with any read",
+  labs(title = "D · coverage of chrY:13-20 Mb",
+       subtitle = "% of positions with any read; C uses only these",
        x = NULL, y = NULL) +
   base_theme + theme(axis.text.y = element_text(size = 9, colour = INK2))
 
@@ -182,8 +182,8 @@ pE <- ggplot(g, aes(depth, sample, colour = karyo)) +
   geom_jitter(height = 0.18, size = 0.25, alpha = 0.25) +
   stat_summary(fun = median, geom = "point", size = 2.6, shape = 18) +
   geom_vline(xintercept = 0.5, linetype = "22", colour = AXISC, linewidth = 0.4) +
-  annotate("text", x = Inf, y = 7.8, label = "one Y present", hjust = 1, size = 3.4, colour = INK2) +
-  annotate("text", x = 0.00105, y = 7.8, label = "mapping artifact only", hjust = 0, size = 3.4, colour = INK2) +
+  annotate("text", x = Inf, y = 7.8, label = "one Y", hjust = 1, size = 3.4, colour = INK2) +
+  annotate("text", x = 0.00105, y = 7.8, label = "no Y", hjust = 0, size = 3.4, colour = INK2) +
   scale_colour_manual(values = c(XX = FEMALE, XY = MALE)) +
   scale_x_log10(breaks = c(0.001, 0.01, 0.1, 0.5, 1), labels = c("0.001","0.01","0.1","0.5","1"),
                 expand = expansion(mult = c(0.02, 0.06))) +
@@ -193,8 +193,8 @@ pE <- ggplot(g, aes(depth, sample, colour = karyo)) +
                               NA12877 = "XY  NA12877 father", NA12889 = "XY  NA12889 paternal grandfather",
                               NA12891 = "XY  NA12891 maternal grandfather")) +
   coord_cartesian(clip = "off") +
-  labs(title = "E · what does separate them: Y-specific depth",
-       subtitle = "10 kb windows with no chrX counterpart · diamond = median",
+  labs(title = "E · depth in chrY windows with no chrX counterpart",
+       subtitle = "10 kb windows · diamond = median",
        x = "Y depth / autosomal depth", y = NULL) + base_theme
 
 left  <- pA / pB + plot_layout(heights = c(0.58, 2.55))
@@ -205,10 +205,10 @@ right <- pC / pD / pE + plot_layout(heights = c(1.2, 0.62, 2.3))
 errtxt <- data.frame(
   y = c(4, 3, 2, 1),
   n = c("1", "2", "3", "4"),
-  t = c("Computed only where the mother has reads — 7.8% of the Y. The 92% with no coverage IS the evidence, and the statistic discards it.",
-        "No control. An unrelated man's Y scores 99.832% against the mother, the son's 99.837%: the positions both cover are X-homologous sequence, where any two people match.",
-        "99.8% is not a high score. The paternal grandfather and grandson share a Y and differ at just 6 positions — errors or de novo mutations. Mother and son differ at 887.",
-        "Depth is the measurement with power: a Y/autosomal depth ratio of 0.004 means no Y, 0.5 means one copy, and nothing lands in the hundred-fold gap between."))
+  t = c("Identity is computed only where the mother has reads, 7.8% of the window. The 92% without reads, which shows she has no Y, is left out.",
+        "An unrelated man's Y scores 99.832% against the mother and her son's 99.837%, because the positions both cover are X-homologous, where any two people match.",
+        "The paternal grandfather and grandson have the same Y and differ at 6 positions, from errors or de novo mutations. Mother and son differ at 887.",
+        "Depth separates the groups: a Y/autosomal depth ratio of 0.004 means no Y, 0.5 means one copy, and no sample falls in the hundred-fold gap."))
 
 pErr <- ggplot(errtxt) +
   annotate("rect", xmin = 0, xmax = 10, ymin = 0.4, ymax = 4.6, fill = "#f4efe6", colour = "#e0d6c2", linewidth = 0.4) +
@@ -216,7 +216,7 @@ pErr <- ggplot(errtxt) +
   geom_text(aes(x = 0.42, y = y, label = t), hjust = 0, size = 3.9, colour = INK) +
   scale_x_continuous(limits = c(0, 10), expand = c(0, 0)) +
   scale_y_continuous(limits = c(0.3, 5.35), expand = c(0, 0)) +
-  labs(title = "The four mistakes") +
+  labs(title = "Reading the 99.8% figure") +
   theme_void(base_size = 12) +
   theme(plot.background = element_rect(fill = SURFACE, colour = NA),
         plot.title = element_text(colour = INK, size = 12.5, hjust = 0, margin = margin(0, 0, 4, 4)),
@@ -226,7 +226,7 @@ top <- (wrap_elements(full = left) | wrap_elements(full = right)) +
   plot_layout(widths = c(1, 1.18))
 fig <- (top / pErr) + plot_layout(heights = c(1, 0.26)) +
   plot_annotation(
-    title = "chrY reads in XX samples: where they come from, and why \"99.9% identical\" measures nothing",
+    title = "Sources of chrY reads in XX samples, and their 99.8% identity to a son's Y",
     subtitle = "CEPH pedigree 1463 · Platinum Pedigree DRAGEN v4.2.4 on GRCh38 · depth ratios from 10 kb windows over a 5 Mb chr20 baseline",
     theme = theme(plot.title = element_text(size = 12, colour = INK),
                   plot.subtitle = element_text(size = 8, colour = MUTED),

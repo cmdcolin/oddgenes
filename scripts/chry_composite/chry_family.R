@@ -112,7 +112,7 @@ scatter <- ggplot(pairs, aes(pmax(mother, FLOOR), pmax(other, FLOOR), colour = c
   scale_x_log10(breaks = c(0.01, 0.1, 1), labels = c("0.01", "0.1", "1")) +
   scale_y_log10(breaks = c(0.01, 0.1, 1, 10, 100), labels = c("0.01", "0.1", "1", "10", "100")) +
   facet_wrap(~label, nrow = 1) +
-  labs(title = "Every 10 kb window of chrY: NA12878 (XX, mother) against three relatives",
+  labs(title = "Depth in each 10 kb chrY window, NA12878 (XX, mother) against three relatives",
        x = "NA12878 depth ÷ autosomal mean", y = "relative's depth ÷ autosomal mean") +
   guides(colour = guide_legend(override.aes = list(size = 3, alpha = 1))) +
   base_theme +
@@ -133,7 +133,7 @@ bars <- ggplot(sharing, aes(label, pct, fill = colour)) +
   geom_text(aes(label = sprintf("%.1f%%", pct)), vjust = -0.5, size = 4.4, colour = INK2) +
   scale_fill_identity() +
   scale_y_continuous(limits = c(0, 108), breaks = c(0, 50, 100), expand = expansion(0)) +
-  labs(title = "Of the 1,003 non-reference alleles in NA12878's chrY reads (X-transposed region), the share each relative has",
+  labs(title = "Share of the 1,003 non-reference alleles in NA12878's chrY reads (X-transposed region) found in each relative",
        x = NULL, y = "% of her alleles") +
   base_theme +
   theme(axis.text.x = element_text(colour = INK2, size = 10.5))
