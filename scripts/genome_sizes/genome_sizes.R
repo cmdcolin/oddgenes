@@ -26,6 +26,7 @@ European mistletoe                    | 9.0e10  | NA      | NA      | sequenced
 Antarctic krill                       | 4.8e10  | NA      | NA      | sequenced
 Australian lungfish                   | 4.3e10  | NA      | NA      | sequenced
 Axolotl                               | 3.2e10  | NA      | NA      | sequenced
+Wild garlic                           | 3.0e10  | NA      | NA      | not sequenced
 Human                                 | 3.1e9   | NA      | NA      | for scale
 E. coli                               | 4.6e6   | NA      | NA      | for scale
 Pandoravirus                          | 2.5e6   | NA      | NA      | sequenced

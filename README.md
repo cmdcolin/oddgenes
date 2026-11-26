@@ -985,7 +985,9 @@ Just some honorable mentions for largest genome
 - Ambystoma mexicanum (axolotl) - ~32Gbp (sequenced)
   https://en.wikipedia.org/wiki/Axolotl
   https://www.ncbi.nlm.nih.gov/genome/?term=axolotl
-- Allium ursinum (wild garlic) - ~30Gbp https://en.wikipedia.org/wiki/Onion_Test
+- Allium ursinum (wild garlic) - ~30Gbp (unsequenced, only low-coverage repeat
+  analysis https://doi.org/10.3390/ijms20030733)
+  https://en.wikipedia.org/wiki/Onion_Test
 
 Inspired by twitter thread
 https://twitter.com/PetrovADmitri/status/1506824610360168455
