@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="270" viewBox="0 24 720 270" font-family="Noto Sans, Helvetica, Arial, sans-serif">
+<rect y="24" width="720" height="270" fill="#fcfcfb"/>
+<rect x="230" y="110" width="46" height="40" fill="#fcfcfb" stroke="#7d7c77" stroke-width="1"/>
+<text x="253.0" y="136" font-size="18" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-family="DejaVu Sans Mono, Menlo, monospace">A</text>
+<text x="253.0" y="174" font-size="13" fill="#eb6834" text-anchor="middle" font-weight="normal">1</text>
+<rect x="276" y="110" width="46" height="40" fill="#fcfcfb" stroke="#7d7c77" stroke-width="1"/>
+<text x="299.0" y="136" font-size="18" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-family="DejaVu Sans Mono, Menlo, monospace">C</text>
+<text x="299.0" y="174" font-size="13" fill="#eb6834" text-anchor="middle" font-weight="normal">2</text>
+<rect x="322" y="110" width="46" height="40" fill="#f2a600" fill-opacity="0.35" stroke="#7d7c77" stroke-width="1"/>
+<text x="345.0" y="136" font-size="18" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-family="DejaVu Sans Mono, Menlo, monospace">G</text>
+<text x="345.0" y="174" font-size="13" fill="#eb6834" text-anchor="middle" font-weight="normal">3</text>
+<rect x="368" y="110" width="46" height="40" fill="#f2a600" fill-opacity="0.35" stroke="#7d7c77" stroke-width="1"/>
+<text x="391.0" y="136" font-size="18" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-family="DejaVu Sans Mono, Menlo, monospace">T</text>
+<text x="391.0" y="174" font-size="13" fill="#eb6834" text-anchor="middle" font-weight="normal">4</text>
+<rect x="414" y="110" width="46" height="40" fill="#f2a600" fill-opacity="0.35" stroke="#7d7c77" stroke-width="1"/>
+<text x="437.0" y="136" font-size="18" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-family="DejaVu Sans Mono, Menlo, monospace">T</text>
+<text x="437.0" y="174" font-size="13" fill="#eb6834" text-anchor="middle" font-weight="normal">5</text>
+<rect x="460" y="110" width="46" height="40" fill="#f2a600" fill-opacity="0.35" stroke="#7d7c77" stroke-width="1"/>
+<text x="483.0" y="136" font-size="18" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-family="DejaVu Sans Mono, Menlo, monospace">G</text>
+<text x="483.0" y="174" font-size="13" fill="#eb6834" text-anchor="middle" font-weight="normal">6</text>
+<rect x="506" y="110" width="46" height="40" fill="#fcfcfb" stroke="#7d7c77" stroke-width="1"/>
+<text x="529.0" y="136" font-size="18" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-family="DejaVu Sans Mono, Menlo, monospace">C</text>
+<text x="529.0" y="174" font-size="13" fill="#eb6834" text-anchor="middle" font-weight="normal">7</text>
+<rect x="552" y="110" width="46" height="40" fill="#fcfcfb" stroke="#7d7c77" stroke-width="1"/>
+<text x="575.0" y="136" font-size="18" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-family="DejaVu Sans Mono, Menlo, monospace">A</text>
+<text x="575.0" y="174" font-size="13" fill="#eb6834" text-anchor="middle" font-weight="normal">8</text>
+<rect x="598" y="110" width="46" height="40" fill="#fcfcfb" stroke="#7d7c77" stroke-width="1"/>
+<text x="621.0" y="136" font-size="18" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-family="DejaVu Sans Mono, Menlo, monospace">A</text>
+<text x="621.0" y="174" font-size="13" fill="#eb6834" text-anchor="middle" font-weight="normal">9</text>
+<rect x="644" y="110" width="46" height="40" fill="#fcfcfb" stroke="#7d7c77" stroke-width="1"/>
+<text x="667.0" y="136" font-size="18" fill="#0b0b0b" text-anchor="middle" font-weight="normal" font-family="DejaVu Sans Mono, Menlo, monospace">T</text>
+<text x="667.0" y="174" font-size="13" fill="#eb6834" text-anchor="middle" font-weight="normal">10</text>
+<line x1="230" y1="102" x2="230" y2="110" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="230" y="96" font-size="13" fill="#2a78d6" text-anchor="middle" font-weight="normal">0</text>
+<line x1="276" y1="102" x2="276" y2="110" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="276" y="96" font-size="13" fill="#2a78d6" text-anchor="middle" font-weight="normal">1</text>
+<line x1="322" y1="102" x2="322" y2="110" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="322" y="96" font-size="13" fill="#2a78d6" text-anchor="middle" font-weight="normal">2</text>
+<line x1="368" y1="102" x2="368" y2="110" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="368" y="96" font-size="13" fill="#2a78d6" text-anchor="middle" font-weight="normal">3</text>
+<line x1="414" y1="102" x2="414" y2="110" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="414" y="96" font-size="13" fill="#2a78d6" text-anchor="middle" font-weight="normal">4</text>
+<line x1="460" y1="102" x2="460" y2="110" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="460" y="96" font-size="13" fill="#2a78d6" text-anchor="middle" font-weight="normal">5</text>
+<line x1="506" y1="102" x2="506" y2="110" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="506" y="96" font-size="13" fill="#2a78d6" text-anchor="middle" font-weight="normal">6</text>
+<line x1="552" y1="102" x2="552" y2="110" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="552" y="96" font-size="13" fill="#2a78d6" text-anchor="middle" font-weight="normal">7</text>
+<line x1="598" y1="102" x2="598" y2="110" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="598" y="96" font-size="13" fill="#2a78d6" text-anchor="middle" font-weight="normal">8</text>
+<line x1="644" y1="102" x2="644" y2="110" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="644" y="96" font-size="13" fill="#2a78d6" text-anchor="middle" font-weight="normal">9</text>
+<line x1="690" y1="102" x2="690" y2="110" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="690" y="96" font-size="13" fill="#2a78d6" text-anchor="middle" font-weight="normal">10</text>
+<path d="M322 78 V70 H506 V78" fill="none" stroke="#2a78d6" stroke-width="1.8"/>
+<text x="414.0" y="62" font-size="13" fill="#2a78d6" text-anchor="middle" font-weight="normal" font-family="DejaVu Sans Mono, Menlo, monospace">BED  chr1  2  6</text>
+<path d="M345.0 184 V192 H483.0 V184" fill="none" stroke="#eb6834" stroke-width="1.8"/>
+<text x="414.0" y="212" font-size="13" fill="#eb6834" text-anchor="middle" font-weight="normal" font-family="DejaVu Sans Mono, Menlo, monospace">GFF  chr1  3  6</text>
+<text x="16" y="96" font-size="14" fill="#2a78d6" text-anchor="start" font-weight="600">0-based, half-open</text>
+<text x="16" y="113" font-size="12" fill="#898781" text-anchor="start" font-weight="normal">counts the gaps between bases</text>
+<text x="16" y="174" font-size="14" fill="#eb6834" text-anchor="start" font-weight="600">1-based, closed</text>
+<text x="16" y="191" font-size="12" fill="#898781" text-anchor="start" font-weight="normal">counts the bases themselves</text>
+<text x="16" y="254" font-size="12.5" fill="#2a78d6" text-anchor="start" font-weight="normal">BED, BAM, BCF, htslib, Python</text>
+<text x="300" y="254" font-size="12.5" fill="#2a78d6" text-anchor="start" font-weight="normal" font-family="DejaVu Sans Mono, Menlo, monospace">seq[2:6]</text>
+<text x="420" y="254" font-size="12.5" fill="#52514e" text-anchor="start" font-weight="normal">length = 6 − 2</text>
+<text x="16" y="278" font-size="12.5" fill="#eb6834" text-anchor="start" font-weight="normal">GFF, GTF, SAM, VCF, R, samtools</text>
+<text x="300" y="278" font-size="12.5" fill="#eb6834" text-anchor="start" font-weight="normal" font-family="DejaVu Sans Mono, Menlo, monospace">chr1:3-6</text>
+<text x="420" y="278" font-size="12.5" fill="#52514e" text-anchor="start" font-weight="normal">length = 6 − 3 + 1</text>
+</svg>

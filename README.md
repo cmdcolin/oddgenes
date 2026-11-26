@@ -272,6 +272,11 @@ disrupting the normal site or a shift in splicing factor levels activates them.
 Deep intronic variants are a major source and account for a large fraction of
 splice-disrupting events in genetic disease.
 
+![Cryptic exons, poison exons, exitrons, intron retention and wobble splicing on the same three-exon gene](img/splicing_outcomes.svg)
+
+This section and the four after it are variations on one gene: which splice
+sites get used, and whether the result survives nonsense-mediated decay (NMD)
+
 When two cryptic sites flanking a stretch of intron fire together, that stretch
 is included as a cryptic exon, usually carrying a premature termination codon
 that sends the transcript to nonsense-mediated decay. The degradation is what
@@ -947,6 +952,12 @@ https://en.wikipedia.org/wiki/Holocentric_chromosome
 
 ### Largest genomes
 
+![Genome sizes from 112 kb to about 1 Tb on a log scale](img/genome_sizes.png)
+
+Made with
+[scripts/genome_sizes/genome_sizes.R](scripts/genome_sizes/genome_sizes.R) from
+the two lists below, with human and E. coli added for scale
+
 Just some honorable mentions for largest genome
 
 - Polychaos dubium (formerly Amoeba dubia) - ~600-1300Gbp (unsequenced, 1968
@@ -1538,6 +1549,8 @@ and they also disagree about whether the end coordinate belongs to the feature.
 - 0-based, half-open: BED, BAM, BCF, 2bit, and the htslib/pysam APIs
 - 1-based, closed: GFF3, GTF, SAM, VCF, wig, and the locstrings people type into
   genome browsers
+
+![The same four bases as BED 2-6 and as GFF 3-6](img/coordinates.svg)
 
 The same feature is `chr1 100 200` in BED and `chr1 101 200` in GFF. Half-open
 arithmetic is the nicer one to compute with — length is just end - start, and

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="990" height="528" viewBox="0 0 990 528" font-family="Noto Sans, Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#fcfcfb"/>
+<text x="16" y="70" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="600" xml:space="preserve">Normal splicing</text>
+<text x="16" y="87" font-size="12" fill="#898781" text-anchor="start" font-weight="normal" xml:space="preserve">every intron removed</text>
+<rect x="210" y="61" width="80" height="22" rx="2" fill="#2a78d6" />
+<rect x="470" y="61" width="120" height="22" rx="2" fill="#2a78d6" />
+<rect x="680" y="61" width="80" height="22" rx="2" fill="#2a78d6" />
+<line x1="290" y1="72" x2="470" y2="72" stroke="#7d7c77" stroke-width="1.5"/>
+<line x1="590" y1="72" x2="680" y2="72" stroke="#7d7c77" stroke-width="1.5"/>
+<path d="M590 61 Q635.0 19 680 61" fill="none" stroke="#52514e" stroke-width="1.4"/>
+<path d="M290 61 Q380.0 19 470 61" fill="none" stroke="#52514e" stroke-width="1.4"/>
+<text x="790" y="76.0" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal" xml:space="preserve">full-length protein</text>
+<text x="16" y="150" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="600" xml:space="preserve">Cryptic exon</text>
+<text x="16" y="167" font-size="12" fill="#898781" text-anchor="start" font-weight="normal" xml:space="preserve">intronic sites activated</text>
+<rect x="210" y="141" width="80" height="22" rx="2" fill="#2a78d6" />
+<rect x="470" y="141" width="120" height="22" rx="2" fill="#2a78d6" />
+<rect x="680" y="141" width="80" height="22" rx="2" fill="#2a78d6" />
+<line x1="290" y1="152" x2="470" y2="152" stroke="#7d7c77" stroke-width="1.5"/>
+<line x1="590" y1="152" x2="680" y2="152" stroke="#7d7c77" stroke-width="1.5"/>
+<path d="M590 141 Q635.0 99 680 141" fill="none" stroke="#52514e" stroke-width="1.4"/>
+<rect x="360" y="141" width="40" height="22" rx="2" fill="#eb6834" />
+<line x1="388" y1="138" x2="388" y2="166" stroke="#d0312d" stroke-width="3"/>
+<path d="M290 141 Q325.0 107 360 141" fill="none" stroke="#eb6834" stroke-width="1.4"/>
+<path d="M400 141 Q435.0 107 470 141" fill="none" stroke="#eb6834" stroke-width="1.4"/>
+<text x="790" y="147.5" font-size="12" fill="#d0312d" text-anchor="start" font-weight="normal" xml:space="preserve">PTC → NMD</text>
+<text x="790" y="164.5" font-size="12" fill="#898781" text-anchor="start" font-weight="normal" xml:space="preserve">e.g. STMN2 without TDP-43</text>
+<text x="16" y="230" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="600" xml:space="preserve">Poison exon</text>
+<text x="16" y="247" font-size="12" fill="#898781" text-anchor="start" font-weight="normal" xml:space="preserve">conserved, regulated</text>
+<rect x="210" y="221" width="80" height="22" rx="2" fill="#2a78d6" />
+<rect x="470" y="221" width="120" height="22" rx="2" fill="#2a78d6" />
+<rect x="680" y="221" width="80" height="22" rx="2" fill="#2a78d6" />
+<line x1="290" y1="232" x2="470" y2="232" stroke="#7d7c77" stroke-width="1.5"/>
+<line x1="590" y1="232" x2="680" y2="232" stroke="#7d7c77" stroke-width="1.5"/>
+<path d="M590 221 Q635.0 179 680 221" fill="none" stroke="#52514e" stroke-width="1.4"/>
+<rect x="360" y="221" width="40" height="22" rx="2" fill="#6a4ce2" />
+<line x1="388" y1="218" x2="388" y2="246" stroke="#d0312d" stroke-width="3"/>
+<path d="M290 221 Q325.0 187 360 221" fill="none" stroke="#6a4ce2" stroke-width="1.4"/>
+<path d="M400 221 Q435.0 187 470 221" fill="none" stroke="#6a4ce2" stroke-width="1.4"/>
+<path d="M290 243 Q380.0 273 470 243" fill="none" stroke="#52514e" stroke-width="1.4" stroke-dasharray="4 3"/>
+<text x="790" y="227.5" font-size="12" fill="#d0312d" text-anchor="start" font-weight="normal" xml:space="preserve">included: PTC → NMD</text>
+<text x="790" y="244.5" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal" xml:space="preserve">skipped (dashed): protein</text>
+<text x="16" y="326" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="600" xml:space="preserve">Exitron</text>
+<text x="16" y="343" font-size="12" fill="#898781" text-anchor="start" font-weight="normal" xml:space="preserve">intron hidden in an exon</text>
+<rect x="210" y="317" width="80" height="22" rx="2" fill="#2a78d6" />
+<rect x="470" y="317" width="120" height="22" rx="2" fill="#2a78d6" />
+<rect x="680" y="317" width="80" height="22" rx="2" fill="#2a78d6" />
+<line x1="290" y1="328" x2="470" y2="328" stroke="#7d7c77" stroke-width="1.5"/>
+<line x1="590" y1="328" x2="680" y2="328" stroke="#7d7c77" stroke-width="1.5"/>
+<path d="M590 317 Q635.0 275 680 317" fill="none" stroke="#52514e" stroke-width="1.4"/>
+<path d="M290 317 Q380.0 275 470 317" fill="none" stroke="#52514e" stroke-width="1.4"/>
+<rect x="505" y="317" width="50" height="22" fill="#fcfcfb" fill-opacity="0.55"/>
+<path d="M505 317 Q530.0 291 555 317" fill="none" stroke="#eb6834" stroke-width="1.4"/>
+<text x="790" y="323.5" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal" xml:space="preserve">spliced out: shorter protein</text>
+<text x="790" y="340.5" font-size="12" fill="#898781" text-anchor="start" font-weight="normal" xml:space="preserve">or frameshift</text>
+<text x="16" y="406" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="600" xml:space="preserve">Intron retention</text>
+<text x="16" y="423" font-size="12" fill="#898781" text-anchor="start" font-weight="normal" xml:space="preserve">intron left in the mRNA</text>
+<rect x="210" y="397" width="80" height="22" rx="2" fill="#2a78d6" />
+<rect x="470" y="397" width="120" height="22" rx="2" fill="#2a78d6" />
+<rect x="680" y="397" width="80" height="22" rx="2" fill="#2a78d6" />
+<line x1="290" y1="408" x2="470" y2="408" stroke="#7d7c77" stroke-width="1.5"/>
+<rect x="590" y="397" width="90" height="22" rx="2" fill="#2a78d6" fill-opacity="0.35"/>
+<path d="M290 397 Q380.0 355 470 397" fill="none" stroke="#52514e" stroke-width="1.4"/>
+<text x="790" y="412.0" font-size="12" fill="#d0312d" text-anchor="start" font-weight="normal" xml:space="preserve">often → NMD</text>
+<text x="16" y="486" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="600" xml:space="preserve">Wobble splicing</text>
+<text x="16" y="503" font-size="12" fill="#898781" text-anchor="start" font-weight="normal" xml:space="preserve">NAGNAG acceptor</text>
+<rect x="210" y="477" width="80" height="22" rx="2" fill="#2a78d6" />
+<rect x="470" y="477" width="120" height="22" rx="2" fill="#2a78d6" />
+<rect x="680" y="477" width="80" height="22" rx="2" fill="#2a78d6" />
+<line x1="290" y1="488" x2="470" y2="488" stroke="#7d7c77" stroke-width="1.5"/>
+<line x1="590" y1="488" x2="680" y2="488" stroke="#7d7c77" stroke-width="1.5"/>
+<path d="M590 477 Q635.0 435 680 477" fill="none" stroke="#52514e" stroke-width="1.4"/>
+<path d="M290 477 Q380.0 435 470 477" fill="none" stroke="#52514e" stroke-width="1.4"/>
+<path d="M290 477 Q376.0 453 462 477" fill="none" stroke="#eb6834" stroke-width="1.4"/>
+<line x1="462" y1="477" x2="462" y2="499" stroke="#eb6834" stroke-width="2"/>
+<text x="790" y="483.5" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal" xml:space="preserve">…cagCAG|exon</text>
+<text x="790" y="500.5" font-size="12" fill="#eb6834" text-anchor="start" font-weight="normal" xml:space="preserve">…cag|CAGexon  (+3 nt, +1 aa)</text>
+<rect x="210" y="20" width="14" height="12" rx="2" fill="#2a78d6"/>
+<text x="230" y="30" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal" xml:space="preserve">exon</text>
+<rect x="270.4" y="20" width="14" height="12" rx="2" fill="#eb6834"/>
+<text x="290.4" y="30" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal" xml:space="preserve">cryptic / alternative site</text>
+<rect x="476.0" y="20" width="14" height="12" rx="2" fill="#6a4ce2"/>
+<text x="496.0" y="30" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal" xml:space="preserve">poison exon</text>
+<rect x="582.6" y="20" width="14" height="12" rx="2" fill="#d0312d"/>
+<text x="602.6" y="30" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal" xml:space="preserve">premature stop codon</text>
+</svg>
