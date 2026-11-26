@@ -6,7 +6,7 @@ similarity figures, their input tables and the counts they quote are
 reproducible from [`scripts/chry_composite`](../scripts/chry_composite). The
 reference-swap figure depends on CHM13 alignments that are not committed.
 
-## XX samples still have hundreds of thousands of reads on chrY
+## XX samples have hundreds of thousands of reads on chrY
 
 NA12878, a karyotypically XX female, has 884,578 reads on chrY, 14% as many as
 an XY sample's 6,118,277, and 190,158 of hers pass a `MAPQ >= 30` filter. They

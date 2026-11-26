@@ -259,9 +259,11 @@ they are very common in real data
 The standard splice site is GT on the 5' end (donor) and AG on the 3' end
 (acceptor), processed by the major (U2-type) spliceosome. Non-GT-AG sites exist:
 GC-AG is the most common variant (~1% of introns) and is still handled by the
-major spliceosome. A separate minor (U12-type) spliceosome handles a distinct
-class of introns, originally identified by AT-AC termini but now known to also
-include GT-AG introns with different internal sequences.
+major spliceosome. A separate minor (U12-type) spliceosome handles a rare class
+of introns (fewer than 0.5% of human introns). They were first identified by
+AT-AC termini, but most have GT-AG termini, and the class is defined by its
+conserved 5' splice site and branch point sequences. A few AT-AC introns are
+spliced by the major spliceosome.
 
 https://en.wikipedia.org/wiki/Minor_spliceosome
 
@@ -1383,92 +1385,52 @@ https://academic.oup.com/gpb/article/23/4/qzaf058/8174973
 
 ## Sex chromosomes
 
-### XX samples still have hundreds of thousands of reads on chrY
+### XX samples have hundreds of thousands of reads on chrY
 
-NA12878, a karyotypically XX female, has 884,578 reads on chrY, 14% as many as
-an XY sample's 6,118,277, and 190,158 of hers pass a `MAPQ >= 30` filter. They
-map to sequence that chrY shares with the rest of the genome: the
-pseudoautosomal regions, which are byte-identical to chrX, the X-transposed
-region at ~99% identity to Xq21, and beta satellite arrays. Depth across the
-male-specific region (MSY) separates XX from XY, at 0.48x the autosomal mean for
-XY against 0.015x for XX.
+An XX genome aligned to GRCh38 has reads on chrY. NA12878, a karyotypically XX
+female, has 884,578, 14% as many as an XY sample's 6,118,277, and 190,158 of
+hers pass a `MAPQ >= 30` filter. They map to sequence that chrY shares with the
+rest of the genome:
+
+- **Pseudoautosomal regions (PAR).** PAR1 and PAR2 are byte-identical on chrX
+  and chrY in hg38, so an aligner splits their reads evenly between the two at
+  MAPQ 0. Analysis-set references hard-mask PAR on chrY to avoid this, but a
+  plain `hg38.fa` has both copies.
+- **The X-transposed region**, ~99% identical to Xq21 after a human-specific
+  transposition to Yp11.2. Masking PAR leaves it in place.
+- **Satellite arrays.** Two satellite blocks hold 90% of NA12878's chrY reads,
+  and the mates of those reads map to acrocentric satellite contigs. The arrays
+  the reads came from are missing from GRCh38, so bwa gives the chrY copy a high
+  MAPQ and a MAPQ filter keeps the reads.
 
 ![Per-base chrY depth in three windows, XX vs XY](img/chry_windows.png)
 
-**The pseudoautosomal regions are byte-identical on chrX and chrY.** In hg38,
-2,771,479 bp of PAR1 and 329,513 bp of PAR2 compare with zero mismatching bases.
-Remapped to an hg38 that keeps both copies, NA12878's PAR1 reads split evenly
-between chrX and chrY, with 99.93% at MAPQ 0. Analysis-set references hard-mask
-PAR on chrY to avoid this, but a plain `hg38.fa` has both copies.
+Depth across the male-specific region (MSY) separates XX from XY, at 0.48x the
+autosomal mean for XY against 0.015x for XX. Her coverage comes in short local
+spikes, while a Y gives a continuous single-copy plateau.
 
-**The X-transposed region is ~99% identical to Xq21.** A human-specific
-transposition copied Xq21 to Yp11.2, and masking PAR leaves this region in
-place.
+**Percent identity between chrY read sets measures coverage.** NA12878's sons
+inherited their Y from their father, and across chrY:13-20 Mb her chrY reads are
+99.84% identical to her son's and 99.83% identical to an unrelated man's. Her
+son and his grandfather, who have the same Y, are 99.999% identical. The
+calculation uses only the 7.8% of the window where she has reads, mostly
+X-homologous sequence where any two people match.
 
-**Satellite arrays on chrY attract reads from satellites elsewhere.** Two
-satellite blocks hold 90% of NA12878's chrY reads, and the mates of those reads
-map to acrocentric satellite contigs. The arrays the reads came from are missing
-from GRCh38, so bwa gives the chrY copy a high MAPQ and a MAPQ filter keeps the
-reads.
+**T2T-CHM13 halves the count.** With the same DRAGEN pipeline, NA12878 has
+156,293 chrY reads on GRCh38 and 71,519 on T2T-CHM13v2, while her son goes up
+from 4.9M to 5.9M. GRCh38 writes 30 Mb of Yq12 as N, so satellite reads from
+elsewhere pile onto the short stretch of array it does contain, and CHM13
+assembles those arrays in full.
 
-Her coverage comes in short local spikes, while a Y gives a continuous
-single-copy plateau. [docs/chrY.md](docs/chrY.md) has the commands, coordinates
-and per-region counts.
+[docs/chrY.md](docs/chrY.md) has the family comparison, the percent-identity
+analysis, the reference comparison and the commands behind each number. Family
+data is from the Platinum Pedigree Consortium's DRAGEN alignments of CEPH
+pedigree 1463
+https://github.com/Platinum-Pedigree-Consortium/Platinum-Pedigree-Datasets
 
 https://academic.oup.com/gigascience/article/8/7/giz074/5530326
 
 https://lh3.github.io/2017/11/13/which-human-reference-genome-to-use
-
-### Percent identity between chrY read sets measures coverage, not relatedness
-
-NA12878 is XX, and her sons inherited their Y from their father. Across
-chrY:13-20 Mb her chrY reads are 99.84% identical to her son NA12882's, about
-the same as her 99.83% against an unrelated man. Her son and his grandfather,
-who have the same Y, are 99.999% identical.
-
-| comparison                                  | % identical | differing positions |
-| ------------------------------------------- | ----------- | ------------------- |
-| NA12882 and his grandfather NA12889, same Y | 99.9989%    | 6                   |
-| NA12882 and NA12891, two unrelated Ys       | 99.9864%    | 72                  |
-| NA12878 (XX) and her son NA12882            | 99.8375%    | 887                 |
-| NA12878 (XX) and NA12891, an unrelated Y    | 99.8317%    | 893                 |
-
-![Sources of an XX sample's chrY reads, and her 99.8% match to her son's Y](img/chry_composite.png)
-
-The calculation uses only positions where both samples have reads. NA12878 has
-reads at 7.8% of the window, mostly in X-homologous sequence where any two
-people match, and the 92% where she has no reads is left out, though it is the
-evidence that she has no Y. The sample that defines the sites also changes the
-result. Of the positions where her chrY reads differ from the reference in the
-X-transposed region, her son has 21.6%, and of the positions where his differ,
-she has 96.2%.
-
-The 98.8% identity between humans and chimpanzees is computed the same way, from
-substitutions in sequence that aligns. A percent identity depends on which
-positions were compared.
-
-Data from the Platinum Pedigree Consortium's DRAGEN alignments of CEPH pedigree
-1463 https://github.com/Platinum-Pedigree-Consortium/Platinum-Pedigree-Datasets.
-The figure and every number in it are reproducible from
-[scripts/chry_composite](scripts/chry_composite), and
-[docs/chrY.md](docs/chrY.md) has the full family comparison.
-
-### On a complete Y, an XX sample has fewer chrY reads
-
-With the same DRAGEN pipeline, NA12878 has 156,293 chrY reads on GRCh38 and
-71,519 on T2T-CHM13v2, while her son goes up from 4.9M to 5.9M. GRCh38 writes 30
-Mb of Yq12 as N, so satellite reads from elsewhere pile onto the short stretch
-of array it does contain. CHM13 assembles those arrays in full, and no window on
-its chrY puts her in the male range.
-
-![chrY depth for NA12878, an XX sample, on GRCh38 and on T2T-CHM13v2](img/chry_reference.png)
-
-PAR reads stay unplaced on a complete reference. On a diploid assembly where
-chrX and chrY PAR come from different haplotypes, an aligner splits an XX
-sample's PAR reads about evenly between X and Y and is confident about a fifth
-of them. [docs/chrY.md](docs/chrY.md) has the details.
-
-https://github.com/marbl/HG002
 
 ### Karyotype, SRY and chrY reads can disagree
 
