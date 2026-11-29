@@ -1696,4 +1696,10 @@ including the famous ForRentApartments dot com gene (just kidding but lol
 Musing article: "What is in a (gene) name?"
 [(Tooth and Claw, PLOS Blogs)](https://web.archive.org/web/20180731060319/https://blogs.plos.org/toothandclaw/2012/06/17/whats-in-a-gene-name/)
 
+## See also
+
+- [oddbiology](https://github.com/cmdcolin/oddbiology): weird biology in general
+- [oddbioinformatics](https://github.com/cmdcolin/oddbioinformatics): quirks in
+  file formats, reference genomes and alignment
+
 ## Send PRs for more things!
