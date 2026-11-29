@@ -1114,27 +1114,6 @@ Al-Balool et al. (2011) validated several cases of PTES in human genes that are
 evolutionarily conserved, including _MAN1A2_, _PHC3_, _TLE4_, and _CDK13_:
 https://genome.cshlp.org/content/21/11/1788.short
 
-### X chromosome inactivation
-
-X inactivation is a form of dosage compensation — equalizing X-linked gene
-expression between XX and XY individuals. In mammals, one X in each female cell
-is silenced early in development by Xist, a long non-coding RNA that coats the
-chromosome it was transcribed from and recruits protein complexes that silence
-it. An antisense transcript Tsix represses Xist on the active X.
-
-Not all genes on the inactive X are silenced — about 15-25% of human X-linked
-genes "escape" inactivation and are expressed from both copies. This is relevant
-to bioinformatics because these escapee genes show biallelic expression in
-females where you might expect monoallelic.
-
-https://en.wikipedia.org/wiki/X-inactivation
-
-https://www.youtube.com/watch?v=y3ST0whbA4k (great series from iBiology on X
-chromosome inactivation)
-
-See https://github.com/cmdcolin/oddbiology/ for calico cats, mosaicism, and how
-different organisms solve dosage compensation in completely different ways
-
 ### tmRNA (transfer-messenger RNA)
 
 tmRNA rescues bacterial ribosomes stalled on a truncated mRNA. One molecule
@@ -1453,6 +1432,27 @@ https://academic.oup.com/gpb/article/23/4/qzaf058/8174973
 
 ## Sex chromosomes
 
+### X chromosome inactivation
+
+X inactivation is a form of dosage compensation — equalizing X-linked gene
+expression between XX and XY individuals. In mammals, one X in each female cell
+is silenced early in development by Xist, a long non-coding RNA that coats the
+chromosome it was transcribed from and recruits protein complexes that silence
+it. An antisense transcript Tsix represses Xist on the active X.
+
+Not all genes on the inactive X are silenced — about 15-25% of human X-linked
+genes "escape" inactivation and are expressed from both copies. This is relevant
+to bioinformatics because these escapee genes show biallelic expression in
+females where you might expect monoallelic.
+
+https://en.wikipedia.org/wiki/X-inactivation
+
+https://www.youtube.com/watch?v=y3ST0whbA4k (great series from iBiology on X
+chromosome inactivation)
+
+See https://github.com/cmdcolin/oddbiology/ for calico cats, mosaicism, and how
+different organisms solve dosage compensation in completely different ways
+
 ### XX samples have hundreds of thousands of reads on chrY
 
 An XX genome aligned to GRCh38 has reads on chrY, because chrY shares sequence
@@ -1479,15 +1479,24 @@ mutated in only 10-20% of cases, so the same classifier calls her XY.
 https://en.wikipedia.org/wiki/XX_male_syndrome
 https://en.wikipedia.org/wiki/Swyer_syndrome
 
-### Sex chromosome systems that are not XY
+### Mosaic loss of sex chromosomes
 
-The Transcaucasian mole vole Ellobius lutescens has no Y chromosome and no SRY.
-Both sexes are XO, so something other than an SRY-bearing Y determines sex
-https://en.wikipedia.org/wiki/Ellobius_lutescens
+Older men can have a mosaic loss of the Y chromosome, meaning some of their
+cells have lost the Y and others have kept it
+https://en.wikipedia.org/wiki/Mosaic_loss_of_chromosome_Y
 
-The platypus has ten sex chromosomes, five X and five Y, which pair up into a
-single chain at meiosis and share genes with the bird Z rather than the mammal X
-https://doi.org/10.1038/nature03021
+https://www.karger.com/Article/FullText/508564 (found from
+https://www.biostars.org/p/9482437/)
+
+may be associated with cardiac issues
+https://www.science.org/doi/10.1126/science.abn3100
+
+The same happens with the X in older women
+https://www.cancer.gov/news-events/press-releases/2024/genetic-factors-predict-x-chromosome-loss
+
+See https://github.com/cmdcolin/oddbiology/ for sex chromosome systems that are
+not XY, such as the ten sex chromosomes of the platypus and a mole vole with no
+Y
 
 ## Chromosomal abnormalities
 
@@ -1509,21 +1518,6 @@ advantage as compared to the aneuploid cells. UPD results primarily from one of
 these “rescue” events"
 
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3111049/
-
-### Mosaic loss of sex chromosomes
-
-Older men can have a mosaic loss of the Y chromosome, meaning some of their
-cells have lost the Y and others have kept it
-https://en.wikipedia.org/wiki/Mosaic_loss_of_chromosome_Y
-
-https://www.karger.com/Article/FullText/508564 (found from
-https://www.biostars.org/p/9482437/)
-
-may be associated with cardiac issues
-https://www.science.org/doi/10.1126/science.abn3100
-
-The same happens with the X in older women
-https://www.cancer.gov/news-events/press-releases/2024/genetic-factors-predict-x-chromosome-loss
 
 ### Ring chromosome
 
