@@ -79,366 +79,17 @@ https://www.ncbi.nlm.nih.gov/gene?Db=gene&Cmd=DetailsSearch&Term=7273
 
 ### Small introns
 
-"A 2015 study suggests that the shortest known metazoan intron length is 30 base
-pairs (bp) belonging to the human MST1L gene
-(https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4675715/). The shortest known
-introns belong to the heterotrich ciliates, such as Stentor coeruleus, in which
-most (> 95%) introns are 15 or 16 bp long
-(https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5659724/)"
-https://en.wikipedia.org/wiki/Intron#Distribution
+The shortest known intron in an animal is 30 bp, in the human MST1L gene
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4675715/
+
+The shortest known introns of all are in heterotrich ciliates such as Stentor
+coeruleus, where more than 95% of introns are 15 or 16 bp long
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5659724/
+
+Both from https://en.wikipedia.org/wiki/Intron#Distribution
 
 A novel splicing factor may be involved in small introns
 https://www.news-medical.net/news/20240215/Novel-splicing-mechanism-for-short-introns-discovered.aspx
-
-### Very large proteins
-
-An alga described in 2024 encodes PKZILLA-1, a 4.7 megadalton protein of 45,212
-amino acids with 140 enzyme domains
-https://cen.acs.org/biological-chemistry/PKZILLA-proteins-smash-protein-size/102/web/2024/08
-
-Human titin, the TTN product in muscle, is almost 4 megadaltons and about 35,000
-amino acids
-
-![](https://s7d1.scene7.com/is/image/CENODS/20240808lnp2-titinpkzilla?$responsive$&wid=700&qlt=90,0&resMode=sharp2)
-
-The DMD gene above, despite being one of the largest human genes by genomic span
-(2.4 Mb), encodes a ~427 kDa protein of 3,685 amino acids — large, but nowhere
-near megadalton scale. A shorter isoform Dp71 (~71 kDa) is expressed in
-non-muscle tissues. https://pmc.ncbi.nlm.nih.gov/articles/PMC49288/
-
-### Loop-out exon skipping via inverted Alu repeats
-
-Alu elements are short repeats, about 300 bp long, with over a million copies in
-the human genome. When two Alus sit on either side of an exon in opposite
-orientations, their RNA copies can base-pair with each other. The pairing folds
-the RNA into a hairpin with the exon in the loop, and the spliceosome skips that
-exon. The RNA structure causes the skipping, with no splicing factor involved.
-~707 human exons are affected, including one in TBXT (linked to tail loss in
-hominoids).
-
-https://academic.oup.com/nar/article/54/6/gkag196/8539533
-
-### Backsplicing and circRNAs
-
-Ordinary splicing joins the end of an exon to the start of an exon downstream of
-it. Backsplicing joins the end of an exon to the start of an exon upstream of
-it, which closes the RNA into a circle called a circRNA. A gene can make several
-different circles by backsplicing between different pairs of exons
-
-![Circular RNA biogenesis](img/circrna_biogenesis.jpg)
-
-Figure from Dawoud et al. https://doi.org/10.1016/j.ncrna.2022.09.011
-
-See https://academic.oup.com/nar/article/48/4/1779/5715065
-
-### Very large number of isoforms in Dscam
-
-Dscam is a Drosophila gene in which several exons each come in many alternative
-versions, and each mRNA includes one version of each
-
-"Dscam has 24 exons; exon 4 has 12 variants, exon 6 has 48 variants, exon 9 has
-33 variants, and exon 17 has two variants. The combination of exons 4, 6, and 9
-leads to 19,008 possible isoforms with different extracellular domains (due to
-differences in Ig2, Ig3 and Ig4). With two different transmembrane domains from
-exon 17, the total possible protein products could reach 38,016 isoforms"
-
-Ref https://en.wikipedia.org/wiki/DSCAM
-https://web.archive.org/web/2023/https://www.wikigenes.org/e/gene/e/35652.html
-
-### Translational frameshift/Ribosomal frameshift/Programmed ribosomal frameshift
-
-A ribosome reads mRNA three bases at a time. In a programmed frameshift, the
-ribosome slips one base backward (-1) or forward (+1) at a specific site and
-continues reading in the new frame, so one mRNA can make two different proteins.
-
-Ref https://en.wikipedia.org/wiki/Translational_frameshift
-
-https://www.sciencedirect.com/topics/neuroscience/ribosomal-frameshifting
-
-SARS-CoV-2 uses ribosomal frameshifting and this video shows a 3D animation of
-the process, showing a 'pseudoknot' in the RNA contributes to it
-https://www.youtube.com/watch?v=gLcueW61QMU
-
-Another lecture explaining frameshift in viruses
-https://youtu.be/b5BX5A3dGUQ?t=2980
-
-In retroviruses like HIV, the gag and pol genes overlap in different reading
-frames. A -1 ribosomal frameshift at a "slippery sequence" between them produces
-the Gag-Pol fusion polyprotein at ~5% efficiency, while the other 95% of
-ribosomes terminate at the gag stop codon and produce only Gag. This ratio is
-critical — altering it is lethal to the virus. The Gag-Pol polyprotein is then
-cleaved by the viral protease (which is itself part of the polyprotein) to
-produce reverse transcriptase, integrase, and protease.
-
-https://en.wikipedia.org/wiki/Pol_(HIV)
-
-![Ribosomal frameshift](img/ribosomal_frameshift.jpg)
-
-Figure from Atkins et al. (2016) showing the ribosome encountering a slippery
-sequence (X XXY YYZ) and downstream RNA stimulatory element (pseudoknot) that
-together promote -1 programmed ribosomal frameshifting
-https://pmc.ncbi.nlm.nih.gov/articles/PMC7618472/
-
-### Ribosome hopping
-
-"Ribosome hopping involves ribosomes skipping over large portions of an mRNA
-without translating them" Ref https://pubmed.ncbi.nlm.nih.gov/24711422/
-
-The classic example is bacteriophage T4 gene 60, where the ribosome bypasses a
-50-nucleotide coding gap — about half of ribosomes successfully make the hop
-https://pmc.ncbi.nlm.nih.gov/articles/PMC107096/
-
-### Internal Ribosome Entry Sites (IRES)
-
-A ribosome normally attaches at the cap on the 5' end of an mRNA and scans along
-it to the start codon. An IRES is a folded stretch of RNA that lets a ribosome
-attach in the middle of the mRNA and start translating there, with no cap
-needed. Many viruses use an IRES to get their RNA translated by host ribosomes.
-Some cellular mRNAs also contain IRES elements, allowing them to be translated
-under stress conditions when cap-dependent translation is shut down.
-
-https://en.wikipedia.org/wiki/Internal_ribosome_entry_site
-
-### Stop codon readthrough/translational readthrough
-
-"Stop codon suppression or translational readthrough occurs when in translation
-a stop codon is interpreted as a sense codon, that is, when a (standard) amino
-acid is 'encoded' by the stop codon. Mutated tRNAs can be the cause of
-readthrough, but also certain nucleotide motifs close to the stop codon.
-Translational readthrough is very common in viruses and bacteria, and has also
-been found as a gene regulatory principle in humans, yeasts, bacteria and
-drosophila. This kind of endogenous translational readthrough constitutes a
-variation of the genetic code, because a stop codon codes for an amino acid. In
-the case of human malate dehydrogenase, the stop codon is read through with a
-frequency of about 4%. The amino acid inserted at the stop codon depends on the
-identity of the stop codon itself: Gln, Tyr, and Lys have been found for the UAA
-and UAG codons, while Cys, Trp, and Arg for the UGA codon have been identified
-by mass spectrometry. Readthrough extent in mammals varies widely, and can
-broadly diversify the proteome and affect cancer progression."
-
-https://en.wikipedia.org/wiki/Stop_codon#Translational_readthrough
-
-### Stop codon re-assignment
-
-Two amino acids are encoded by codons that normally stop translation. The "opal"
-(UGA) codon encodes selenocysteine https://en.wikipedia.org/wiki/Selenocysteine
-in all domains of life, humans included: a stem-loop in the mRNA called a SECIS
-element https://en.wikipedia.org/wiki/SECIS_element tells the ribosome to read
-that UGA through, and the products are
-[selenoproteins](https://en.wikipedia.org/wiki/Selenoprotein), of which the
-human selenoproteome has 25 https://www.science.org/doi/10.1126/science.1083516
-
-The "amber" (UAG) codon encodes pyrrolysine
-https://en.wikipedia.org/wiki/Pyrrolysine in some archaea and bacteria but not
-in humans, and needs only two genes to decode it: pylT, an unusual tRNA with a
-CUA anticodon, and pylS, the synthetase that charges it. Three more, pylB, pylC
-and pylD, make the amino acid from lysine.
-
-Several other stop codon modifications are described here
-https://www.nature.com/articles/nrg3963
-
-### Stop codons can be created by RNA editing
-
-In mammalian apolipoprotein B, RNA editing introduces a premature stop codon
-rather than removing one. The default unedited mRNA encodes the full-length B100
-isoform (550 kDa). In the intestine, C-to-U editing at nucleotide 6666 converts
-a glutamine codon (CAA) into a stop codon (UAA), producing the truncated B48
-isoform (265 kDa). This is one of the best-characterized examples of RNA editing
-altering protein output.
-
-https://pubmed.ncbi.nlm.nih.gov/8409768/
-
-### Ciliates with "No stop codons"
-
-"Flexibility in the nuclear genetic code has been demonstrated in ciliates that
-reassign standard stop codons to amino acids...Surprisingly, in two of these
-species, we find efficient translation of all 64 codons as standard amino acids
-and recognition of either one or all three stop codons"
-
-Translation termination is therefore "context dependent" — determined by
-surrounding sequence rather than just the 3-letter codon
-https://pubmed.ncbi.nlm.nih.gov/27426948/
-
-See also how Ciliates perform programmed DNA elimination (see that section) and
-have some of the smallest known introns (see small introns section)
-
-### Readthrough transcription
-
-Transcription normally stops at the end of a gene. Sometimes RNA polymerase
-continues into the next gene, and splicing joins exons of both genes into one
-transcript.
-
-See also this Ensembl blog on annotating readthrough transcription which joins
-multiple genes
-http://www.ensembl.info/2019/02/11/annotating-readthrough-transcription-in-ensembl/
-
-RNA-seq often makes a compelling case that two or more genes are joined by
-splicing
-
-Tools like mikado
-https://academic.oup.com/gigascience/article/7/8/giy093/5057872 treat these as
-artifactual fusions or chimeras, sometimes traceable to tandem duplication, but
-they are very common in real data
-
-### Non-canonical splice sites
-
-Almost every intron begins with GT (the donor site, at its 5' end) and ends with
-AG (the acceptor site, at its 3' end). The major, or U2-type, spliceosome
-removes these introns. About 1% of introns begin with GC instead of GT, and the
-major spliceosome removes those too.
-
-Cells also have a second, minor (U12-type) spliceosome, which removes a rare
-class of introns (fewer than 0.5% of human introns). The first of these to be
-found began with AT and ended with AC, but most begin with GT and end with AG
-like ordinary introns. The class is defined by longer conserved sequences at the
-5' splice site and at the branch point, the A inside the intron that the cut 5'
-end attaches to. A few AT-AC introns are removed by the major spliceosome.
-
-https://en.wikipedia.org/wiki/Minor_spliceosome
-
-### Cryptic splice sites and cryptic exons
-
-A cryptic splice site is a sequence that looks like a splice site but is
-normally not used. It becomes active when a mutation damages the normal site
-nearby or when the levels of splicing factors change. Variants deep inside
-introns are a major source and account for a large fraction of splice-disrupting
-events in genetic disease.
-
-![Cryptic exons, poison exons, exitrons, intron retention and wobble splicing on the same three-exon gene](img/splicing_outcomes.svg)
-
-The figure draws the splicing patterns from this section and the next four on
-the same three-exon gene. A premature termination codon (PTC) is a stop codon
-that comes too early in the mRNA. The cell detects such mRNAs and destroys them,
-a process called nonsense-mediated decay (NMD)
-
-When two cryptic sites on either side of a stretch of intron are used together,
-that stretch is included in the mRNA as a cryptic exon. A cryptic exon usually
-contains a PTC, so NMD destroys the transcript, which makes cryptic exons hard
-to detect in RNA-seq.
-
-TDP-43 is an RNA-binding protein that normally blocks inclusion of nonconserved
-cryptic exons. In the neurodegenerative diseases ALS and FTD, TDP-43 is depleted
-from the nucleus, and cryptic exons appear in neuronal mRNAs like STMN2 and
-UNC13A https://www.science.org/doi/10.1126/science.aab0983
-https://www.nature.com/articles/s41586-022-04424-7
-
-Review article https://academic.oup.com/nar/article/39/14/5837/1382796 and one
-on the cryptic exon side
-https://link.springer.com/article/10.1186/s13024-023-00608-5
-
-Snaptron, from Ben Langmead's group, indexes huge amounts of public RNA-seq and
-surfaces many kinds of cryptic splicing http://snaptron.cs.jhu.edu/, and
-SpliceVault re-analyzes public RNA-seq to predict cryptic activation empirically
-https://www.nature.com/articles/s41588-022-01293-8
-
-See also poison exons
-
-### Poison exons
-
-Poison exons are conserved alternative exons that contain a premature
-termination codon (PTC). When included via alternative splicing, the PTC
-triggers NMD, degrading the transcript. Unlike cryptic exons which are
-aberrantly activated, poison exons are a deliberate gene regulation mechanism:
-cells fine-tune protein levels by adjusting the ratio of productive
-(poison-exon-skipped) vs. NMD-targeted (poison-exon-included) transcripts.
-
-Splicing factors like SR proteins and hnRNPs autoregulate their own levels via
-poison exon inclusion.
-
-Antisense oligonucleotides (ASOs) are short synthetic nucleic acids that bind a
-chosen RNA. An ASO that blocks inclusion of a poison exon raises the amount of
-protein made from that gene, which can be used as a therapy.
-
-Review https://www.sciencedirect.com/science/article/pii/S0165614725000021
-
-Poison exons in neurodevelopment and disease
-https://pmc.ncbi.nlm.nih.gov/articles/PMC8042789/
-
-### Exitrons
-
-Exitrons (exonic introns) are internal regions within protein-coding exons that
-can be spliced out like introns. When an exitron is retained it is translated as
-part of the protein. When it is spliced out, the protein loses those amino acids
-(if the exitron length is a multiple of 3) or the reading frame shifts.
-
-Exitron splicing is dramatically elevated in cancer: one study found 63% of
-human coding genes are affected in tumors vs. 17% in normal tissue, and they can
-generate tumor-specific neoepitopes, new peptides that the immune system can
-recognize https://www.cell.com/molecular-cell/fulltext/S1097-2765(21)00223-9
-
-Original paper defining exitrons https://genome.cshlp.org/content/25/7/995.full
-
-### Wobble splicing
-
-When a splice signal is repeated, as in NAGNAG at an acceptor or GYNGYN at a
-donor, the spliceosome can use either copy. The two choices are 3 bases apart,
-so the resulting proteins differ by one amino acid
-
-"Another mechanism introducing small variations to protein isoforms is wobble
-splicing. Here, a GYN repeat at the donor splice site (5’ splice site; Y stands
-for C or T and N stands for A, C, G, or T) or an NAG repeat at the acceptor
-splice site (3’ splice site) leads to subtle length variations in the spliced
-transcripts and finally to alternative isoforms differing in few amino acids."
-ref https://onlinelibrary.wiley.com/doi/full/10.1002/bies.201900066?af=R
-
-### Intron retention
-
-Intron retention (IR) leaves intron sequence unspliced in the mature RNA. It
-happens in both normal and disease conditions, and retained-intron transcripts
-often undergo nonsense-mediated decay.
-
-https://en.wikipedia.org/wiki/Alternative_splicing
-
-Review: https://pmc.ncbi.nlm.nih.gov/articles/PMC12385487/
-
-### Self-splicing RNA
-
-Normally RNA is spliced by the spliceosome, a complex of proteins and small
-nuclear RNAs (snRNAs) in which the snRNAs perform the chemical reaction. Some
-introns need no spliceosome: the intron RNA folds into a shape that cuts itself
-out and joins the exons
-
-Group I introns use a free guanosine as a cofactor to catalyze their own
-excision https://en.wikipedia.org/wiki/Group_I_catalytic_intron
-
-Group II introns use a different mechanism (the intron is released as a lariat,
-a loop with a tail, as spliceosomal introns are) and are thought to be
-evolutionary ancestors of the spliceosome
-https://en.wikipedia.org/wiki/Group_II_intron
-
-### Bulge helix bulge introns (archaeal tRNA)
-
-Archaea (and some other organisms) splice tRNA introns whose ends fold into a
-"bulge-helix-bulge" motif, cut by a tRNA splicing endonuclease rather than the
-spliceosome
-
-![Bulge-helix-bulge tRNA intron](img/bhb.jpg)
-
-From https://www.embopress.org/doi/full/10.1038/embor.2008.101
-
-The figure above shows that the orange part is excised as an intron for the tRNA
-
-### Twintron
-
-A twintron is an intron-within-an-intron. The internal intron must be spliced
-first before the outer one can be recognized and spliced (if the internal one
-does not need to be spliced first, it is simply called a nested intron).
-
-See https://en.wikipedia.org/wiki/Twintron
-
-![Twintron conformations](img/twintron.png)
-
-Figure from https://doi.org/10.1080/15476286.2015.1103427 showing twintron
-conformations with a) spliceosomal introns b) group I/II self-splicing introns
-and c) tRNA/bulge helix bulge type introns
-
-### Introns in viruses
-
-Introns were first discovered in adenovirus transcripts (1977), not in a
-cellular gene — a finding that won Roberts and Sharp the Nobel Prize
-
-https://en.wikipedia.org/wiki/Intron#Discovery_and_etymology (see also
-https://www.proquest.com/docview/303935681/)
 
 ### Nuclear mitochondrial (NUMT) insertions
 
@@ -581,88 +232,233 @@ has only a short ORF and is degraded by nonsense-mediated decay, so the lasting
 products of the gene are the snoRNAs cut out of its introns
 https://en.wikipedia.org/wiki/GAS5
 
-### Upstream ORFs (uORFs)
+### Readthrough transcription
 
-Many mRNAs contain small open reading frames in their 5' UTR, upstream of the
-main protein-coding ORF. These uORFs are translated by ribosomes before they
-reach the main start codon, and can regulate translation of the downstream
-protein — often by reducing its translation efficiency, but sometimes by
-producing small functional peptides. About 50% of human mRNAs contain uORFs, yet
-they are routinely ignored by gene annotation pipelines.
+Transcription normally stops at the end of a gene. Sometimes RNA polymerase
+continues into the next gene, and splicing joins exons of both genes into one
+transcript.
 
-https://en.wikipedia.org/wiki/Upstream_open_reading_frame
+See also this Ensembl blog on annotating readthrough transcription which joins
+multiple genes
+http://www.ensembl.info/2019/02/11/annotating-readthrough-transcription-in-ensembl/
 
-## New genes
+RNA-seq often makes a compelling case that two or more genes are joined by
+splicing
 
-### Chimeric genes
+Tools like mikado
+https://academic.oup.com/gigascience/article/7/8/giy093/5057872 treat these as
+artifactual fusions or chimeras, sometimes traceable to tandem duplication, but
+they are very common in real data
 
-Chimeric genes (also called gene fusions) are formed when parts of two or more
-previously separate genes combine into a single new gene. This can happen
-through several mechanisms: retrotransposition of an mRNA into or near another
-gene (the mRNA is copied back into DNA and inserted in the genome), tandem
-duplication followed by fusion, unequal crossing-over between paralogs,
-transposon-mediated capture of gene fragments, or even readthrough transcription
-followed by retroposition. While many chimeric genes are nonfunctional, some
-acquire novel functions and are positively selected.
+## Splicing
 
-The gene Jingwei is a chimera (or fusion) of two genes, alcohol dehydrogenase
-and yellow emperor in Drosophila. Many chimeras are damaging but this has been
-selected for. Remarkably, two other chimeric genes (Adh-Finnegan and Adh-Twain)
-also independently derived from Adh via retroposition in different Drosophila
-lineages -- parallel chimeric gene evolution from the same parent gene
-http://www.pnas.org/content/101/46/16246
-https://www.pnas.org/doi/10.1073/pnas.0503528102
+### Non-canonical splice sites
 
-Two Cytochrome P450 genes that don't confer any insecticide resistance on their
-own but a chimeric P450 does https://pubmed.ncbi.nlm.nih.gov/22949643/
+Almost every intron begins with GT (the donor site, at its 5' end) and ends with
+AG (the acceptor site, at its 3' end). The major, or U2-type, spliceosome
+removes these introns. About 1% of introns begin with GC instead of GT, and the
+major spliceosome removes those too.
 
-SDIC in Drosophila melanogaster is a chimera of annexin X and cytoplasmic dynein
-intermediate chain that converted a cytoplasmic motor protein into a sperm-tail
-motor protein by replacing the original functional domain. Present in ~10 tandem
-copies on the X chromosome, it boosts sperm competition
-https://www.nature.com/articles/25126
+Cells also have a second, minor (U12-type) spliceosome, which removes a rare
+class of introns (fewer than 0.5% of human introns). The first of these to be
+found began with AT and ended with AC, but most begin with GT and end with AG
+like ordinary introns. The class is defined by longer conserved sequences at the
+5' splice site and at the branch point, the A inside the intron that the cut 5'
+end attaches to. A few AT-AC introns are removed by the major spliceosome.
 
-Sphinx is a chimeric gene formed by retroposition of an ATP synthase gene that
-accumulated nonsense mutations and became a noncoding RNA. Despite losing all
-coding potential, it regulates male courtship behavior in Drosophila -- knockout
-causes increased male-male courtship
-https://www.pnas.org/doi/10.1073/pnas.072066399
+https://en.wikipedia.org/wiki/Minor_spliceosome
 
-TRIMCyp is a fusion of TRIM5 and cyclophilin A created when L1
-retrotransposition inserted CypA cDNA into TRIM5. The fusion protein restricts
-HIV-1 infection. The same chimeric gene arose independently in both owl monkeys
-and pigtailed macaques via separate retrotransposition events -- convergent
-evolution at the gene-structure level
-https://www.pnas.org/doi/10.1073/pnas.0404640101
+### Cryptic splice sites and cryptic exons
 
-The antifreeze glycoprotein (AFGP) gene in Antarctic notothenioid fish evolved
-from a trypsinogen gene. The entire protein core was replaced by de novo
-amplification of a 9-nucleotide repeat from a tiny element at the boundary of
-trypsinogen's first intron. The resulting protein has zero sequence homology to
-its parent gene https://www.pnas.org/doi/10.1073/pnas.94.8.3811
+A cryptic splice site is a sequence that looks like a splice site but is
+normally not used. It becomes active when a mutation damages the normal site
+nearby or when the levels of splicing factors change. Variants deep inside
+introns are a major source and account for a large fraction of splice-disrupting
+events in genetic disease.
 
-### Transposon-mediated chimeric genes
+![Cryptic exons, poison exons, exitrons, intron retention and wobble splicing on the same three-exon gene](img/splicing_outcomes.svg)
 
-Transposons can capture fragments of host genes during excision or replication
-and carry them to new genomic locations, creating chimeric genes. This
-"transduplication" occurs across multiple transposon superfamilies and is a
-major source of new genes, especially in plants.
+The figure draws the splicing patterns from this section and the next four on
+the same three-exon gene. A premature termination codon (PTC) is a stop codon
+that comes too early in the mRNA. The cell detects such mRNAs and destroys them,
+a process called nonsense-mediated decay (NMD)
 
-Pack-MULEs in rice carry fragments from >1,000 genes, with ~23% fusing fragments
-from multiple loci into chimeric ORFs. Also found in maize and the dicot Lotus
-japonicus, suggesting this predates the monocot-dicot split
-https://www.nature.com/articles/nature02953
+When two cryptic sites on either side of a stretch of intron are used together,
+that stretch is included in the mRNA as a cryptic exon. A cryptic exon usually
+contains a PTC, so NMD destroys the transcript, which makes cryptic exons hard
+to detect in RNA-seq.
 
-Helitrons (rolling-circle transposons) capture genes too, and are found in
-maize, bats, fungi, insects, and nematodes
-https://www.nature.com/articles/ncomms10716
+TDP-43 is an RNA-binding protein that normally blocks inclusion of nonconserved
+cryptic exons. In the neurodegenerative diseases ALS and FTD, TDP-43 is depleted
+from the nucleus, and cryptic exons appear in neuronal mRNAs like STMN2 and
+UNC13A https://www.science.org/doi/10.1126/science.aab0983
+https://www.nature.com/articles/s41586-022-04424-7
 
-Gene capture has been observed in real time with Pack-CACTA elements in
-Arabidopsis https://academic.oup.com/nar/article/47/3/1311/5198529
+Review article https://academic.oup.com/nar/article/39/14/5837/1382796 and one
+on the cryptic exon side
+https://link.springer.com/article/10.1186/s13024-023-00608-5
 
-A broad survey found gene-capturing "Pack-TYPE" elements across all major DNA
-transposon superfamilies (MULEs, CACTAs, Harbingers, hATs)
-https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1010078
+Snaptron, from Ben Langmead's group, indexes huge amounts of public RNA-seq and
+surfaces many kinds of cryptic splicing http://snaptron.cs.jhu.edu/, and
+SpliceVault re-analyzes public RNA-seq to predict cryptic activation empirically
+https://www.nature.com/articles/s41588-022-01293-8
+
+See also poison exons
+
+### Poison exons
+
+Poison exons are conserved alternative exons that contain a premature
+termination codon (PTC). When included via alternative splicing, the PTC
+triggers NMD, degrading the transcript. Unlike cryptic exons which are
+aberrantly activated, poison exons are a deliberate gene regulation mechanism:
+cells fine-tune protein levels by adjusting the ratio of productive
+(poison-exon-skipped) vs. NMD-targeted (poison-exon-included) transcripts.
+
+Splicing factors like SR proteins and hnRNPs autoregulate their own levels via
+poison exon inclusion.
+
+Antisense oligonucleotides (ASOs) are short synthetic nucleic acids that bind a
+chosen RNA. An ASO that blocks inclusion of a poison exon raises the amount of
+protein made from that gene, which can be used as a therapy.
+
+Review https://www.sciencedirect.com/science/article/pii/S0165614725000021
+
+Poison exons in neurodevelopment and disease
+https://pmc.ncbi.nlm.nih.gov/articles/PMC8042789/
+
+### Exitrons
+
+Exitrons (exonic introns) are internal regions within protein-coding exons that
+can be spliced out like introns. When an exitron is retained it is translated as
+part of the protein. When it is spliced out, the protein loses those amino acids
+(if the exitron length is a multiple of 3) or the reading frame shifts.
+
+Exitron splicing is dramatically elevated in cancer: one study found 63% of
+human coding genes are affected in tumors vs. 17% in normal tissue, and they can
+generate tumor-specific neoepitopes, new peptides that the immune system can
+recognize https://www.cell.com/molecular-cell/fulltext/S1097-2765(21)00223-9
+
+Original paper defining exitrons https://genome.cshlp.org/content/25/7/995.full
+
+### Wobble splicing
+
+When a splice signal is repeated, as in NAGNAG at an acceptor or GYNGYN at a
+donor, the spliceosome can use either copy. The two choices are 3 bases apart,
+so the resulting proteins differ by one amino acid
+
+"Another mechanism introducing small variations to protein isoforms is wobble
+splicing. Here, a GYN repeat at the donor splice site (5’ splice site; Y stands
+for C or T and N stands for A, C, G, or T) or an NAG repeat at the acceptor
+splice site (3’ splice site) leads to subtle length variations in the spliced
+transcripts and finally to alternative isoforms differing in few amino acids."
+ref https://onlinelibrary.wiley.com/doi/full/10.1002/bies.201900066?af=R
+
+### Intron retention
+
+Intron retention (IR) leaves intron sequence unspliced in the mature RNA. It
+happens in both normal and disease conditions, and retained-intron transcripts
+often undergo nonsense-mediated decay.
+
+https://en.wikipedia.org/wiki/Alternative_splicing
+
+Review: https://pmc.ncbi.nlm.nih.gov/articles/PMC12385487/
+
+### Loop-out exon skipping via inverted Alu repeats
+
+Alu elements are short repeats, about 300 bp long, with over a million copies in
+the human genome. When two Alus sit on either side of an exon in opposite
+orientations, their RNA copies can base-pair with each other. The pairing folds
+the RNA into a hairpin with the exon in the loop, and the spliceosome skips that
+exon. The RNA structure causes the skipping, with no splicing factor involved.
+~707 human exons are affected, including one in TBXT (linked to tail loss in
+hominoids).
+
+https://academic.oup.com/nar/article/54/6/gkag196/8539533
+
+### Backsplicing and circRNAs
+
+Ordinary splicing joins the end of an exon to the start of an exon downstream of
+it. Backsplicing joins the end of an exon to the start of an exon upstream of
+it, which closes the RNA into a circle called a circRNA. A gene can make several
+different circles by backsplicing between different pairs of exons
+
+![Circular RNA biogenesis](img/circrna_biogenesis.jpg)
+
+Figure from Dawoud et al. https://doi.org/10.1016/j.ncrna.2022.09.011
+
+See https://academic.oup.com/nar/article/48/4/1779/5715065
+
+### Very large number of isoforms in Dscam
+
+Dscam is a Drosophila gene in which several exons each come in many alternative
+versions, and each mRNA includes one version of each
+
+Dscam has 24 exons. Exon 4 has 12 alternative versions, exon 6 has 48, exon 9
+has 33 and exon 17 has two. Exons 4, 6 and 9 give 12 × 48 × 33 = 19,008
+different extracellular domains, and the two versions of exon 17 double that to
+38,016 possible proteins from one gene.
+
+Ref https://en.wikipedia.org/wiki/DSCAM
+https://web.archive.org/web/2023/https://www.wikigenes.org/e/gene/e/35652.html
+
+### Self-splicing RNA
+
+Normally RNA is spliced by the spliceosome, a complex of proteins and small
+nuclear RNAs (snRNAs) in which the snRNAs perform the chemical reaction. Some
+introns need no spliceosome: the intron RNA folds into a shape that cuts itself
+out and joins the exons
+
+Group I introns use a free guanosine as a cofactor to catalyze their own
+excision https://en.wikipedia.org/wiki/Group_I_catalytic_intron
+
+Group II introns use a different mechanism (the intron is released as a lariat,
+a loop with a tail, as spliceosomal introns are) and are thought to be
+evolutionary ancestors of the spliceosome
+https://en.wikipedia.org/wiki/Group_II_intron
+
+### Bulge helix bulge introns (archaeal tRNA)
+
+Archaea (and some other organisms) splice tRNA introns whose ends fold into a
+"bulge-helix-bulge" motif, cut by a tRNA splicing endonuclease rather than the
+spliceosome
+
+![Bulge-helix-bulge tRNA intron](img/bhb.jpg)
+
+From https://www.embopress.org/doi/full/10.1038/embor.2008.101
+
+The figure above shows that the orange part is excised as an intron for the tRNA
+
+### Twintron
+
+A twintron is an intron-within-an-intron. The internal intron must be spliced
+first before the outer one can be recognized and spliced (if the internal one
+does not need to be spliced first, it is simply called a nested intron).
+
+See https://en.wikipedia.org/wiki/Twintron
+
+![Twintron conformations](img/twintron.png)
+
+Figure from https://doi.org/10.1080/15476286.2015.1103427 showing twintron
+conformations with a) spliceosomal introns b) group I/II self-splicing introns
+and c) tRNA/bulge helix bulge type introns
+
+### Introns in viruses
+
+Introns were first discovered in adenovirus transcripts (1977), not in a
+cellular gene — a finding that won Roberts and Sharp the Nobel Prize
+
+https://en.wikipedia.org/wiki/Intron#Discovery_and_etymology (see also
+https://www.proquest.com/docview/303935681/)
+
+### Post-Transcriptional Exon Shuffling (PTES)
+
+While the exon structure of most mRNAs follows the linear sequence of the
+transcribed DNA, there are a few cases where mature mRNAs contain exons in a
+non-linear order.
+
+Al-Balool et al. (2011) validated several cases of PTES in human genes that are
+evolutionarily conserved, including _MAN1A2_, _PHC3_, _TLE4_, and _CDK13_:
+https://genome.cshlp.org/content/21/11/1788.short
 
 ## Trans-splicing, operons, and shared exons
 
@@ -783,6 +579,88 @@ The clustered protocadherins are built the same way. In the α and γ clusters,
 each large variable exon has a separate promoter and is spliced to a shared set
 of constant exons https://en.wikipedia.org/wiki/Protocadherin
 
+## Translation
+
+### Translational frameshift/Ribosomal frameshift/Programmed ribosomal frameshift
+
+A ribosome reads mRNA three bases at a time. In a programmed frameshift, the
+ribosome slips one base backward (-1) or forward (+1) at a specific site and
+continues reading in the new frame, so one mRNA can make two different proteins.
+
+Ref https://en.wikipedia.org/wiki/Translational_frameshift
+
+https://www.sciencedirect.com/topics/neuroscience/ribosomal-frameshifting
+
+SARS-CoV-2 uses ribosomal frameshifting and this video shows a 3D animation of
+the process, showing a 'pseudoknot' in the RNA contributes to it
+https://www.youtube.com/watch?v=gLcueW61QMU
+
+Another lecture explaining frameshift in viruses
+https://youtu.be/b5BX5A3dGUQ?t=2980
+
+In retroviruses like HIV, the gag and pol genes overlap in different reading
+frames. A -1 ribosomal frameshift at a "slippery sequence" between them produces
+the Gag-Pol fusion polyprotein at ~5% efficiency, while the other 95% of
+ribosomes terminate at the gag stop codon and produce only Gag. This ratio is
+critical — altering it is lethal to the virus. The Gag-Pol polyprotein is then
+cleaved by the viral protease (which is itself part of the polyprotein) to
+produce reverse transcriptase, integrase, and protease.
+
+https://en.wikipedia.org/wiki/Pol_(HIV)
+
+![Ribosomal frameshift](img/ribosomal_frameshift.jpg)
+
+Figure from Atkins et al. (2016) showing the ribosome encountering a slippery
+sequence (X XXY YYZ) and downstream RNA stimulatory element (pseudoknot) that
+together promote -1 programmed ribosomal frameshifting
+https://pmc.ncbi.nlm.nih.gov/articles/PMC7618472/
+
+### Ribosome hopping
+
+"Ribosome hopping involves ribosomes skipping over large portions of an mRNA
+without translating them" Ref https://pubmed.ncbi.nlm.nih.gov/24711422/
+
+The classic example is bacteriophage T4 gene 60, where the ribosome bypasses a
+50-nucleotide coding gap — about half of ribosomes successfully make the hop
+https://pmc.ncbi.nlm.nih.gov/articles/PMC107096/
+
+### Internal Ribosome Entry Sites (IRES)
+
+A ribosome normally attaches at the cap on the 5' end of an mRNA and scans along
+it to the start codon. An IRES is a folded stretch of RNA that lets a ribosome
+attach in the middle of the mRNA and start translating there, with no cap
+needed. Many viruses use an IRES to get their RNA translated by host ribosomes.
+Some cellular mRNAs also contain IRES elements, allowing them to be translated
+under stress conditions when cap-dependent translation is shut down.
+
+https://en.wikipedia.org/wiki/Internal_ribosome_entry_site
+
+### Upstream ORFs (uORFs)
+
+Many mRNAs contain small open reading frames in their 5' UTR, upstream of the
+main protein-coding ORF. These uORFs are translated by ribosomes before they
+reach the main start codon, and can regulate translation of the downstream
+protein — often by reducing its translation efficiency, but sometimes by
+producing small functional peptides. About 50% of human mRNAs contain uORFs, yet
+they are routinely ignored by gene annotation pipelines.
+
+https://en.wikipedia.org/wiki/Upstream_open_reading_frame
+
+### Stop codon readthrough/translational readthrough
+
+In translational readthrough, the ribosome reads a stop codon as an amino acid
+and continues translating, which adds extra amino acids to the end of the
+protein. A mutated tRNA can cause it, and so can particular sequences next to
+the stop codon.
+
+Readthrough is very common in viruses and bacteria, and humans, yeast and
+Drosophila use it to regulate genes. In human malate dehydrogenase, about 4% of
+ribosomes read through the stop codon. The amino acid inserted depends on the
+stop codon: Gln, Tyr and Lys have been found at UAA and UAG, and Cys, Trp and
+Arg at UGA.
+
+https://en.wikipedia.org/wiki/Stop_codon#Translational_readthrough
+
 ## Codons
 
 ### Codon tables
@@ -830,7 +708,135 @@ review https://elifesciences.org/articles/78869
 evolving improved 4-base efficiency
 https://www.nature.com/articles/s41467-021-25948-y
 
-## Molecular
+### Stop codon re-assignment
+
+Two amino acids are encoded by codons that normally stop translation. The "opal"
+(UGA) codon encodes selenocysteine https://en.wikipedia.org/wiki/Selenocysteine
+in all domains of life, humans included: a stem-loop in the mRNA called a SECIS
+element https://en.wikipedia.org/wiki/SECIS_element tells the ribosome to read
+that UGA through, and the products are
+[selenoproteins](https://en.wikipedia.org/wiki/Selenoprotein), of which the
+human selenoproteome has 25 https://www.science.org/doi/10.1126/science.1083516
+
+The "amber" (UAG) codon encodes pyrrolysine
+https://en.wikipedia.org/wiki/Pyrrolysine in some archaea and bacteria but not
+in humans, and needs only two genes to decode it: pylT, an unusual tRNA with a
+CUA anticodon, and pylS, the synthetase that charges it. Three more, pylB, pylC
+and pylD, make the amino acid from lysine.
+
+Several other stop codon modifications are described here
+https://www.nature.com/articles/nrg3963
+
+### Stop codons can be created by RNA editing
+
+In mammalian apolipoprotein B, RNA editing introduces a premature stop codon
+rather than removing one. The default unedited mRNA encodes the full-length B100
+isoform (550 kDa). In the intestine, C-to-U editing at nucleotide 6666 converts
+a glutamine codon (CAA) into a stop codon (UAA), producing the truncated B48
+isoform (265 kDa). This is one of the best-characterized examples of RNA editing
+altering protein output.
+
+https://pubmed.ncbi.nlm.nih.gov/8409768/
+
+### Ciliates with "No stop codons"
+
+"Flexibility in the nuclear genetic code has been demonstrated in ciliates that
+reassign standard stop codons to amino acids...Surprisingly, in two of these
+species, we find efficient translation of all 64 codons as standard amino acids
+and recognition of either one or all three stop codons"
+
+Translation termination is therefore "context dependent" — determined by
+surrounding sequence rather than just the 3-letter codon
+https://pubmed.ncbi.nlm.nih.gov/27426948/
+
+See also how Ciliates perform programmed DNA elimination (see that section) and
+have some of the smallest known introns (see small introns section)
+
+## New genes
+
+### Chimeric genes
+
+Chimeric genes (also called gene fusions) are formed when parts of two or more
+previously separate genes combine into a single new gene. This can happen
+through several mechanisms: retrotransposition of an mRNA into or near another
+gene (the mRNA is copied back into DNA and inserted in the genome), tandem
+duplication followed by fusion, unequal crossing-over between paralogs,
+transposon-mediated capture of gene fragments, or even readthrough transcription
+followed by retroposition. While many chimeric genes are nonfunctional, some
+acquire novel functions and are positively selected.
+
+The gene Jingwei is a chimera (or fusion) of two genes, alcohol dehydrogenase
+and yellow emperor in Drosophila. Many chimeras are damaging but this has been
+selected for. Remarkably, two other chimeric genes (Adh-Finnegan and Adh-Twain)
+also independently derived from Adh via retroposition in different Drosophila
+lineages -- parallel chimeric gene evolution from the same parent gene
+http://www.pnas.org/content/101/46/16246
+https://www.pnas.org/doi/10.1073/pnas.0503528102
+
+Two Cytochrome P450 genes that don't confer any insecticide resistance on their
+own but a chimeric P450 does https://pubmed.ncbi.nlm.nih.gov/22949643/
+
+SDIC in Drosophila melanogaster is a chimera of annexin X and cytoplasmic dynein
+intermediate chain that converted a cytoplasmic motor protein into a sperm-tail
+motor protein by replacing the original functional domain. Present in ~10 tandem
+copies on the X chromosome, it boosts sperm competition
+https://www.nature.com/articles/25126
+
+Sphinx is a chimeric gene formed by retroposition of an ATP synthase gene that
+accumulated nonsense mutations and became a noncoding RNA. Despite losing all
+coding potential, it regulates male courtship behavior in Drosophila -- knockout
+causes increased male-male courtship
+https://www.pnas.org/doi/10.1073/pnas.072066399
+
+TRIMCyp is a fusion of TRIM5 and cyclophilin A created when L1
+retrotransposition inserted CypA cDNA into TRIM5. The fusion protein restricts
+HIV-1 infection. The same chimeric gene arose independently in both owl monkeys
+and pigtailed macaques via separate retrotransposition events -- convergent
+evolution at the gene-structure level
+https://www.pnas.org/doi/10.1073/pnas.0404640101
+
+The antifreeze glycoprotein (AFGP) gene in Antarctic notothenioid fish evolved
+from a trypsinogen gene. The entire protein core was replaced by de novo
+amplification of a 9-nucleotide repeat from a tiny element at the boundary of
+trypsinogen's first intron. The resulting protein has zero sequence homology to
+its parent gene https://www.pnas.org/doi/10.1073/pnas.94.8.3811
+
+### Transposon-mediated chimeric genes
+
+Transposons can capture fragments of host genes during excision or replication
+and carry them to new genomic locations, creating chimeric genes. This
+"transduplication" occurs across multiple transposon superfamilies and is a
+major source of new genes, especially in plants.
+
+Pack-MULEs in rice carry fragments from >1,000 genes, with ~23% fusing fragments
+from multiple loci into chimeric ORFs. Also found in maize and the dicot Lotus
+japonicus, suggesting this predates the monocot-dicot split
+https://www.nature.com/articles/nature02953
+
+Helitrons (rolling-circle transposons) capture genes too, and are found in
+maize, bats, fungi, insects, and nematodes
+https://www.nature.com/articles/ncomms10716
+
+Gene capture has been observed in real time with Pack-CACTA elements in
+Arabidopsis https://academic.oup.com/nar/article/47/3/1311/5198529
+
+A broad survey found gene-capturing "Pack-TYPE" elements across all major DNA
+transposon superfamilies (MULEs, CACTAs, Harbingers, hATs)
+https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1010078
+
+### Retrogenes (processed pseudogenes that came back)
+
+When a retrotransposon reverse-transcribes an mRNA and pastes the copy back into
+the genome, that copy has no introns and usually lands nowhere useful — a
+processed pseudogene. Some pick up a promoter and become functional retrogenes
+with an expression pattern of their own. GLUD2 is an intronless retrocopy of
+GLUD1 that landed on the X chromosome in the hominoid lineage and is now
+expressed in brain and testis. Paralogs, in other words, need not share an
+intron-exon structure.
+
+https://doi.org/10.1038/nrg2487 https://doi.org/10.1038/ng1431 (GLUD2)
+
+## DNA structure and genome organization
 
 ### Complex DNA structures
 
@@ -874,13 +880,11 @@ chromosomes https://en.wikipedia.org/wiki/Polytene_chromosome
 
 Figure source https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5768140/
 
-"Polytene chromosomes are produced by endoreplication, in which chromosomal DNA
-undergoes repeated replication without cell division. Ten rounds of
-endoreplication produces 2^10 = 1,024 DNA strands, which when arranged alongside
-of each other produce distinctive banding patterns. Endoreplication occurs in
-cells of the larval salivary glands of many species of Diptera, and increases
-production of mRNA for Glue Protein that the larvae use to anchor themselves to
-the walls of (for example) culture vials." from
+Each round of replication without division doubles the number of DNA strands, so
+ten rounds give 2^10 = 1,024 strands lying side by side, and their alignment
+produces the banding pattern. Polytene chromosomes occur in the larval salivary
+glands of many flies (Diptera), where the extra copies increase production of
+mRNA for the glue protein that larvae use to attach themselves to a surface
 https://www.mun.ca/biology/scarr/Polytene_Chromosomes.html
 
 Endoreplication is not confined to salivary glands. Human liver and placenta
@@ -1044,7 +1048,7 @@ a G). Others include 6mA and oxidized derivatives of 5mC such as 5hmC
 
 Many other modifications exist, see https://dnamod.hoffmanlab.org/
 
-## RNA world
+## RNA
 
 ### RNA editing
 
@@ -1065,16 +1069,6 @@ come from guide RNAs encoded on minicircles in the kinetoplast DNA (see
 maxicircle architecture section).
 https://en.wikipedia.org/wiki/RNA_editing#Kinetoplastids
 
-### Post-Transcriptional Exon Shuffling (PTES)
-
-While the exon structure of most mRNAs follows the linear sequence of the
-transcribed DNA, there are a few cases where mature mRNAs contain exons in a
-non-linear order.
-
-Al-Balool et al. (2011) validated several cases of PTES in human genes that are
-evolutionarily conserved, including _MAN1A2_, _PHC3_, _TLE4_, and _CDK13_:
-https://genome.cshlp.org/content/21/11/1788.short
-
 ### tmRNA (transfer-messenger RNA)
 
 tmRNA rescues bacterial ribosomes stalled on a truncated mRNA. One molecule
@@ -1087,6 +1081,22 @@ an mRNA at once is not what most annotation formats expect.
 https://en.wikipedia.org/wiki/Transfer-messenger_RNA
 
 ## Proteins
+
+### Very large proteins
+
+An alga described in 2024 encodes PKZILLA-1, a 4.7 megadalton protein of 45,212
+amino acids with 140 enzyme domains
+https://cen.acs.org/biological-chemistry/PKZILLA-proteins-smash-protein-size/102/web/2024/08
+
+Human titin, the TTN product in muscle, is almost 4 megadaltons and about 35,000
+amino acids
+
+![](https://s7d1.scene7.com/is/image/CENODS/20240808lnp2-titinpkzilla?$responsive$&wid=700&qlt=90,0&resMode=sharp2)
+
+The DMD gene (see very large introns), despite being one of the largest human
+genes by genomic span (2.4 Mb), encodes a ~427 kDa protein of 3,685 amino acids
+— large, but nowhere near megadalton scale. A shorter isoform Dp71 (~71 kDa) is
+expressed in non-muscle tissues. https://pmc.ncbi.nlm.nih.gov/articles/PMC49288/
 
 ### Removal of start amino acid in proteins
 
@@ -1309,20 +1319,6 @@ duplications:
   rigma (deletions at fragile sites, GI cancers)
   https://www.cell.com/cell/fulltext/S0092-8674(20)30997-1
 
-## Pseudogenes
-
-### Retrogenes (processed pseudogenes that came back)
-
-When a retrotransposon reverse-transcribes an mRNA and pastes the copy back into
-the genome, that copy has no introns and usually lands nowhere useful — a
-processed pseudogene. Some pick up a promoter and become functional retrogenes
-with an expression pattern of their own. GLUD2 is an intronless retrocopy of
-GLUD1 that landed on the X chromosome in the hominoid lineage and is now
-expressed in brain and testis. Paralogs, in other words, need not share an
-intron-exon structure.
-
-https://doi.org/10.1038/nrg2487 https://doi.org/10.1038/ng1431 (GLUD2)
-
 ## Regulation
 
 ### Intron mediated enhancement (IME)
@@ -1434,17 +1430,13 @@ Y
 A child can inherit both copies of a particular chromosome from one parent,
 instead of the "usual" one copy from mom, one from dad
 
-"UPD arises usually from the failure of the two members of a chromosome pair to
-separate properly into two daughter cells during meiosis in the parent’s
-germline (nondisjunction). The resulting abnormal gametes contain either two
-copies of a chromosome (disomic) or no copy of that chromosome (nullisomic),
-instead of the normal single copy of each chromosome (haploid). This leads to a
-conception with either three copies of one chromosome (trisomy) or a single copy
-of a chromosome (monosomy). If a second event occurs by either the loss of one
-of the extra chromosomes in a trisomy or the duplication of the single
-chromosome in a monosomy, the karyotypically normal cell may have a growth
-advantage as compared to the aneuploid cells. UPD results primarily from one of
-these “rescue” events"
+UPD usually starts with nondisjunction: a chromosome pair fails to separate
+during meiosis in a parent, so an egg or sperm ends up with two copies of that
+chromosome or none. The embryo then has three copies (trisomy) or one
+(monosomy). If a cell later loses the extra copy, or duplicates the single one,
+it has the normal two copies and can outgrow the abnormal cells. This is called
+rescue, and when the two remaining copies came from the same parent the result
+is UPD.
 
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3111049/
 
