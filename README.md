@@ -1660,9 +1660,53 @@ different symbols for the same genes
 Sometimes it is not the gene, but the allele that is named
 
 - Bad hair day [(MGI)](http://www.informatics.jax.org/allele/MGI:3764934)
-- Samba, chacha, bossa nova
-  [(MGI)](http://www.informatics.jax.org/allele/MGI:3708457)
-- Yoda [(MGI)](http://www.informatics.jax.org/allele/MGI:3797584)
+- Yoda, an allele of Ankrd11
+  [(MGI)](http://www.informatics.jax.org/allele/MGI:3797584)
+- Dances, from a mouse deafness screen: samba
+  [(MGI)](https://www.informatics.jax.org/allele/MGI:3708447), cha-cha
+  [(MGI)](https://www.informatics.jax.org/allele/MGI:3708453), bossa nova
+  [(MGI)](https://www.informatics.jax.org/allele/MGI:3708457), rumba
+  [(MGI)](https://www.informatics.jax.org/allele/MGI:3708456), mambo
+  [(MGI)](https://www.informatics.jax.org/allele/MGI:3708452), salsa
+  [(MGI)](https://www.informatics.jax.org/allele/MGI:3708379) and salsa rueda
+  [(MGI)](https://www.informatics.jax.org/allele/MGI:3708380)
+- Sleepy (Sik3) and dreamless (Nalcn), from a mouse sleep screen: sleepy mice
+  sleep more and dreamless mice have less REM sleep
+  [(MGI)](https://www.informatics.jax.org/allele/MGI:5800458)
+  [(MGI)](https://www.informatics.jax.org/allele/MGI:5800457)
+- Tottering, leaner and rolling Nagoya - three alleles of the same calcium
+  channel gene, Cacna1a
+  [(MGI)](https://www.informatics.jax.org/allele/MGI:1856209)
+  [(MGI)](https://www.informatics.jax.org/allele/MGI:1856210)
+  [(MGI)](https://www.informatics.jax.org/allele/MGI:1856211)
+- Lurcher and hotfoot - two alleles of Grid2
+  [(MGI)](https://www.informatics.jax.org/allele/MGI:1857337)
+  [(MGI)](https://www.informatics.jax.org/allele/MGI:1856048)
+- Agouti viable yellow (A<sup>vy</sup>) - the coat colour of these mice depends
+  on how methylated a retrotransposon upstream of the agouti gene is
+  [(MGI)](https://www.informatics.jax.org/allele/MGI:1855930)
+- Steel Dickie, steel panda and sooty are alleles of Kitl, and sash and panda
+  white are alleles of its receptor Kit
+  [(MGI)](https://www.informatics.jax.org/allele/MGI:1856164)
+  [(MGI)](https://www.informatics.jax.org/allele/MGI:1856167)
+  [(MGI)](https://www.informatics.jax.org/allele/MGI:1856168)
+  [(MGI)](https://www.informatics.jax.org/allele/MGI:1856265)
+  [(MGI)](https://www.informatics.jax.org/allele/MGI:1856263)
+- Moonwalker (Trpc3)
+  [(MGI)](https://www.informatics.jax.org/allele/MGI:3689326), headbanger
+  (Myo7a) [(MGI)](https://www.informatics.jax.org/allele/MGI:3511858), jitterbug
+  (Clic5) [(MGI)](https://www.informatics.jax.org/allele/MGI:3663254), wasted
+  (Eef1a2) [(MGI)](https://www.informatics.jax.org/allele/MGI:1857093), couch
+  potato (Mia2) [(MGI)](https://www.informatics.jax.org/allele/MGI:5290109),
+  toothless (Tnfsf11)
+  [(MGI)](https://www.informatics.jax.org/allele/MGI:5307891), magoo (Kif20b)
+  [(MGI)](https://www.informatics.jax.org/allele/MGI:4888744), dumbo (Hmx1)
+  [(MGI)](https://www.informatics.jax.org/allele/MGI:3807705), batface (Ctnnb1)
+  [(MGI)](https://www.informatics.jax.org/allele/MGI:2656734) and alien (Ttc21b)
+  [(MGI)](https://www.informatics.jax.org/allele/MGI:2152544)
+- Cheapdate - an allele of the fly gene amnesiac; cheapdate flies are unusually
+  sensitive to ethanol
+  [(Moore et al. 1998)](https://pubmed.ncbi.nlm.nih.gov/9635429/)
 
 [(@hmdc_mgi)](https://twitter.com/hmdc_mgi/status/1242893531779391496)
 
