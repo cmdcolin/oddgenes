@@ -1185,10 +1185,10 @@ and up to 85% of some plant genomes like maize
 The RAG1/RAG2 recombinase behind V(D)J recombination (see Immunity) derives from
 an ancient Transib transposon, which makes the vertebrate adaptive immune system
 a domesticated transposon
-[(source)](https://www.nature.com/articles/nature03564)
+[(Kapitonov & Jurka 2005)](https://doi.org/10.1371/journal.pbio.0030181)
 
 CENPB, which binds centromeric DNA, derives from a pogo-like transposase
-[(source)](https://www.nature.com/articles/384567a0)
+[(Smit & Riggs 1996)](https://doi.org/10.1073/pnas.93.4.1443)
 
 See also [oddbiology](https://github.com/cmdcolin/oddbiology/) for syncytins and
 Arc (retroviral elements co-opted for placental development and neuronal
