@@ -30,9 +30,11 @@ See also cryptic splice sites and exons, poison exons
 
 ### 0bp length exon
 
-The phenomenon of recursive splicing can remove sequences progressively inside
-an intron, so there can exist "0bp exons" that are just the splice-site
-sequences pasted together.
+Recursive splicing removes a long intron in several steps. Each step splices the
+upstream exon to a "ratchet point" inside the intron, where an acceptor site
+(AG) sits directly against a donor site (GT). The ratchet point behaves like an
+exon of zero length: it is joined to the upstream exon and then used as the
+donor for the next step, so it adds no bases to the mRNA.
 
 "To identify potential zero nucleotide exon-type ratchet points, we parsed the
 RNA-Seq alignments to identify novel splice junctions where the reads mapped to
@@ -49,7 +51,7 @@ https://www.biorxiv.org/content/10.1101/2025.08.14.666599v1?med=mas
 Satellite DNA study uncovers megabase scale introns
 https://www.biorxiv.org/content/early/2018/12/11/493254
 
-An example in this paper kl-3 spans 4.3 million bp
+An example in this paper, the Drosophila gene kl-3, spans 4.3 million bp
 
 In human, an example is Dystrophin. "Dystrophin is coded for by the DMD gene –
 the largest known human gene, covering 2.4 megabases (0.08% of the human genome)
@@ -106,17 +108,22 @@ non-muscle tissues. https://pmc.ncbi.nlm.nih.gov/articles/PMC49288/
 
 ### Loop-out exon skipping via inverted Alu repeats
 
-Inverted Alu pairs flanking an exon can fold into an RNA stem-loop hairpin that
-physically loops the exon out, causing skipping through RNA secondary structure
-alone rather than splicing factors. ~707 human exons are affected, including
-TBXT (linked to tail loss in hominoids).
+Alu elements are short repeats, about 300 bp long, with over a million copies in
+the human genome. When two Alus sit on either side of an exon in opposite
+orientations, their RNA copies can base-pair with each other. The pairing folds
+the RNA into a hairpin with the exon in the loop, and the spliceosome skips that
+exon. The RNA structure causes the skipping, with no splicing factor involved.
+~707 human exons are affected, including one in TBXT (linked to tail loss in
+hominoids).
 
 https://academic.oup.com/nar/article/54/6/gkag196/8539533
 
 ### Backsplicing and circRNAs
 
-Backsplicing circularizes RNAs, and alternative backsplicing yields different
-circles from the same gene
+Ordinary splicing joins the end of an exon to the start of an exon downstream of
+it. Backsplicing joins the end of an exon to the start of an exon upstream of
+it, which closes the RNA into a circle called a circRNA. A gene can make several
+different circles by backsplicing between different pairs of exons
 
 ![Circular RNA biogenesis](img/circrna_biogenesis.jpg)
 
@@ -125,6 +132,9 @@ Figure from Dawoud et al. https://doi.org/10.1016/j.ncrna.2022.09.011
 See https://academic.oup.com/nar/article/48/4/1779/5715065
 
 ### Very large number of isoforms in Dscam
+
+Dscam is a Drosophila gene in which several exons each come in many alternative
+versions, and each mRNA includes one version of each
 
 "Dscam has 24 exons; exon 4 has 12 variants, exon 6 has 48 variants, exon 9 has
 33 variants, and exon 17 has two variants. The combination of exons 4, 6, and 9
@@ -136,6 +146,10 @@ Ref https://en.wikipedia.org/wiki/DSCAM
 https://web.archive.org/web/2023/https://www.wikigenes.org/e/gene/e/35652.html
 
 ### Translational frameshift/Ribosomal frameshift/Programmed ribosomal frameshift
+
+A ribosome reads mRNA three bases at a time. In a programmed frameshift, the
+ribosome slips one base backward (-1) or forward (+1) at a specific site and
+continues reading in the new frame, so one mRNA can make two different proteins.
 
 Ref https://en.wikipedia.org/wiki/Translational_frameshift
 
@@ -176,11 +190,12 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC107096/
 
 ### Internal Ribosome Entry Sites (IRES)
 
-An IRES allows ribosomes to initiate translation at an internal position on an
-mRNA without scanning from the 5' cap. This enables cap-independent translation
-and is used by many viruses to hijack host ribosomes. Some cellular mRNAs also
-contain IRES elements, allowing them to be translated under stress conditions
-when cap-dependent translation is shut down.
+A ribosome normally attaches at the cap on the 5' end of an mRNA and scans along
+it to the start codon. An IRES is a folded stretch of RNA that lets a ribosome
+attach in the middle of the mRNA and start translating there, with no cap
+needed. Many viruses use an IRES to get their RNA translated by host ribosomes.
+Some cellular mRNAs also contain IRES elements, allowing them to be translated
+under stress conditions when cap-dependent translation is shut down.
 
 https://en.wikipedia.org/wiki/Internal_ribosome_entry_site
 
@@ -249,6 +264,10 @@ have some of the smallest known introns (see small introns section)
 
 ### Readthrough transcription
 
+Transcription normally stops at the end of a gene. Sometimes RNA polymerase
+continues into the next gene, and splicing joins exons of both genes into one
+transcript.
+
 See also this Ensembl blog on annotating readthrough transcription which joins
 multiple genes
 http://www.ensembl.info/2019/02/11/annotating-readthrough-transcription-in-ensembl/
@@ -263,37 +282,44 @@ they are very common in real data
 
 ### Non-canonical splice sites
 
-The standard splice site is GT on the 5' end (donor) and AG on the 3' end
-(acceptor), processed by the major (U2-type) spliceosome. Non-GT-AG sites exist:
-GC-AG is the most common variant (~1% of introns) and is still handled by the
-major spliceosome. A separate minor (U12-type) spliceosome handles a rare class
-of introns (fewer than 0.5% of human introns). They were first identified by
-AT-AC termini, but most have GT-AG termini, and the class is defined by its
-conserved 5' splice site and branch point sequences. A few AT-AC introns are
-spliced by the major spliceosome.
+Almost every intron begins with GT (the donor site, at its 5' end) and ends with
+AG (the acceptor site, at its 3' end). The major, or U2-type, spliceosome
+removes these introns. About 1% of introns begin with GC instead of GT, and the
+major spliceosome removes those too.
+
+Cells also have a second, minor (U12-type) spliceosome, which removes a rare
+class of introns (fewer than 0.5% of human introns). The first of these to be
+found began with AT and ended with AC, but most begin with GT and end with AG
+like ordinary introns. The class is defined by longer conserved sequences at the
+5' splice site and at the branch point, the A inside the intron that the cut 5'
+end attaches to. A few AT-AC introns are removed by the major spliceosome.
 
 https://en.wikipedia.org/wiki/Minor_spliceosome
 
 ### Cryptic splice sites and cryptic exons
 
-Cryptic splice sites resemble splice sites but go unused, until a mutation
-disrupting the normal site or a shift in splicing factor levels activates them.
-Deep intronic variants are a major source and account for a large fraction of
-splice-disrupting events in genetic disease.
+A cryptic splice site is a sequence that looks like a splice site but is
+normally not used. It becomes active when a mutation damages the normal site
+nearby or when the levels of splicing factors change. Variants deep inside
+introns are a major source and account for a large fraction of splice-disrupting
+events in genetic disease.
 
 ![Cryptic exons, poison exons, exitrons, intron retention and wobble splicing on the same three-exon gene](img/splicing_outcomes.svg)
 
 The figure draws the splicing patterns from this section and the next four on
-the same three-exon gene. A premature stop codon (PTC) sends a transcript to
-nonsense-mediated decay (NMD)
+the same three-exon gene. A premature termination codon (PTC) is a stop codon
+that comes too early in the mRNA. The cell detects such mRNAs and destroys them,
+a process called nonsense-mediated decay (NMD)
 
-When two cryptic sites flanking a stretch of intron fire together, that stretch
-is included as a cryptic exon, usually carrying a premature termination codon
-that sends the transcript to nonsense-mediated decay. The degradation is what
-makes them hard to see. In ALS/FTD, TDP-43 normally represses inclusion of
-nonconserved cryptic exons, so when it is depleted from the nucleus they appear
-in neuronal mRNAs like STMN2 and UNC13A
-https://www.science.org/doi/10.1126/science.aab0983
+When two cryptic sites on either side of a stretch of intron are used together,
+that stretch is included in the mRNA as a cryptic exon. A cryptic exon usually
+contains a PTC, so NMD destroys the transcript, which makes cryptic exons hard
+to detect in RNA-seq.
+
+TDP-43 is an RNA-binding protein that normally blocks inclusion of nonconserved
+cryptic exons. In the neurodegenerative diseases ALS and FTD, TDP-43 is depleted
+from the nucleus, and cryptic exons appear in neuronal mRNAs like STMN2 and
+UNC13A https://www.science.org/doi/10.1126/science.aab0983
 https://www.nature.com/articles/s41586-022-04424-7
 
 Review article https://academic.oup.com/nar/article/39/14/5837/1382796 and one
@@ -317,8 +343,11 @@ cells fine-tune protein levels by adjusting the ratio of productive
 (poison-exon-skipped) vs. NMD-targeted (poison-exon-included) transcripts.
 
 Splicing factors like SR proteins and hnRNPs autoregulate their own levels via
-poison exon inclusion. Therapeutically, ASOs that block poison exon inclusion
-can upregulate expression of disease-relevant genes.
+poison exon inclusion.
+
+Antisense oligonucleotides (ASOs) are short synthetic nucleic acids that bind a
+chosen RNA. An ASO that blocks inclusion of a poison exon raises the amount of
+protein made from that gene, which can be used as a therapy.
 
 Review https://www.sciencedirect.com/science/article/pii/S0165614725000021
 
@@ -371,9 +400,10 @@ spliceosome
 Group I introns use a free guanosine as a cofactor to catalyze their own
 excision https://en.wikipedia.org/wiki/Group_I_catalytic_intron
 
-Group II introns use a different mechanism (lariat formation, similar to
-spliceosomal introns) and are thought to be evolutionary ancestors of the
-spliceosome https://en.wikipedia.org/wiki/Group_II_intron
+Group II introns use a different mechanism (the intron is released as a lariat,
+a loop with a tail, as spliceosomal introns are) and are thought to be
+evolutionary ancestors of the spliceosome
+https://en.wikipedia.org/wiki/Group_II_intron
 
 ### Bulge helix bulge introns (archaeal tRNA)
 
@@ -424,7 +454,8 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC3228813/
 The 5' and 3' UTR (untranslated region) are parts of the mature mRNA that are
 not translated into protein — the 5' UTR is before the start codon, the 3' UTR
 is after the stop codon. Unlike introns, UTRs are retained in the final mRNA.
-They are often targets of miRNA binding which can lead to degradation.
+MicroRNAs (miRNAs), short RNAs that regulate genes, often bind the 3' UTR and
+cause the mRNA to be degraded.
 
 This blog post by Ensembl shows how they annotate UTR and a 19kb 3' UTR in
 Grin2b
@@ -543,9 +574,10 @@ independently of NF1.
 
 https://pmc.ncbi.nlm.nih.gov/articles/PMC359746/
 
-GAS5 hosts a cluster of snoRNAs in its introns. Its spliced mRNA has only a
-short ORF and is degraded by nonsense-mediated decay, so the lasting products of
-the gene are the snoRNAs cut out of its introns
+GAS5 has a cluster of snoRNAs in its introns. snoRNAs (small nucleolar RNAs) are
+short RNAs that guide chemical modification of ribosomal RNA. Its spliced mRNA
+has only a short ORF and is degraded by nonsense-mediated decay, so the lasting
+products of the gene are the snoRNAs cut out of its introns
 https://en.wikipedia.org/wiki/GAS5
 
 ### Upstream ORFs (uORFs)
@@ -566,10 +598,11 @@ https://en.wikipedia.org/wiki/Upstream_open_reading_frame
 Chimeric genes (also called gene fusions) are formed when parts of two or more
 previously separate genes combine into a single new gene. This can happen
 through several mechanisms: retrotransposition of an mRNA into or near another
-gene, tandem duplication followed by fusion, unequal crossing-over between
-paralogs, transposon-mediated capture of gene fragments, or even readthrough
-transcription followed by retroposition. While many chimeric genes are
-nonfunctional, some acquire novel functions and are positively selected.
+gene (the mRNA is copied back into DNA and inserted in the genome), tandem
+duplication followed by fusion, unequal crossing-over between paralogs,
+transposon-mediated capture of gene fragments, or even readthrough transcription
+followed by retroposition. While many chimeric genes are nonfunctional, some
+acquire novel functions and are positively selected.
 
 The gene Jingwei is a chimera (or fusion) of two genes, alcohol dehydrogenase
 and yellow emperor in Drosophila. Many chimeras are damaging but this has been
@@ -634,6 +667,11 @@ https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1010078
 
 ### Adding leader sequence to mRNA
 
+Ordinary splicing joins exons of one RNA molecule (cis-splicing). Trans-splicing
+joins pieces of two separate RNA molecules. In spliced leader trans-splicing, a
+short leader sequence from a small RNA is attached to the 5' end of many
+different mRNAs.
+
 "About 70% of C. elegans mRNAs are trans-spliced to one of two 22 nucleotide
 spliced leaders. SL1 is used to trim off the 5' ends of pre-mRNAs and replace
 them with the SL1 sequence. This processing event is very closely related to
@@ -680,13 +718,14 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC2271357/
 
 ### Polycistronic transcripts/operons
 
-Although prevalent in bacteria, operons are not common in eukaryotes. However,
-they are common in C. elegans specifically. "A characteristic feature of the
-worm genome is the existence of genes organized into operons. These
-polycistronic gene clusters contain two or more closely spaced genes, which are
-oriented in a head-to-tail direction. They are transcribed as a single
-polycistronic mRNA and separated into individual mRNAs by the process of
-trans-splicing"
+An operon is a group of neighbouring genes transcribed together as one RNA,
+called a polycistronic transcript. Operons are prevalent in bacteria but not
+common in eukaryotes. However, they are common in C. elegans specifically. "A
+characteristic feature of the worm genome is the existence of genes organized
+into operons. These polycistronic gene clusters contain two or more closely
+spaced genes, which are oriented in a head-to-tail direction. They are
+transcribed as a single polycistronic mRNA and separated into individual mRNAs
+by the process of trans-splicing"
 
 http://www.wormbook.org/chapters/www_overviewgenestructure.2/genestructure.html
 
@@ -745,10 +784,11 @@ of constant exons https://en.wikipedia.org/wiki/Protocadherin
 
 ## Horizontal gene transfer
 
-A possible adaptive horizontal gene transfer from bacteria to a eukaryote: the
-coffee berry borer beetle appears to have picked up a bacterial gene, and
-domesticating it meant gaining a poly-A tail and losing the Shine-Dalgarno
-sequence
+Horizontal gene transfer moves a gene from one species into another, instead of
+from parent to offspring. In a possible adaptive transfer from bacteria to a
+eukaryote, the coffee berry borer beetle appears to have acquired a bacterial
+gene. To work in the beetle the gene gained a poly-A tail and lost the
+Shine-Dalgarno sequence, the ribosome binding site of bacterial mRNAs
 
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3306691/
 
@@ -813,10 +853,11 @@ https://en.wikipedia.org/wiki/Triple-stranded_DNA
 
 ### Maxicircle architecture
 
-Seen in trypanosomes. The kinetoplast DNA network contains two types of circles:
-maxicircles (~20-40 kb) encode mitochondrial genes, but many of their
-transcripts are "cryptogenes" — essentially unreadable without extensive RNA
-editing. The guide RNAs that direct this editing are encoded on thousands of
+Trypanosomes are single-celled parasites. Their mitochondrial DNA, called
+kinetoplast DNA, is a network of interlocked circles of two types. Maxicircles
+(~20-40 kb) encode the mitochondrial genes, but many of their transcripts are
+"cryptogenes" that cannot be translated until RNA editing inserts and deletes
+many U's. The guide RNAs that direct this editing are encoded on thousands of
 minicircles (~1 kb each) in the same network. See also the RNA editing section.
 
 ![Kinetoplast DNA network](img/maxicircle.png)
@@ -919,8 +960,8 @@ entirely, so a "complete" genome could quietly omit a chunk of the gene catalog.
 
 Supernumerary chromosomes that some individuals of a species carry and others do
 not, known from thousands of plants, animals, and fungi. Most are
-heterochromatic and gene poor, and many encode drive mechanisms that push their
-own transmission above the Mendelian 50%.
+heterochromatic and gene poor, and many are inherited by more than the 50% of
+offspring that Mendel's laws predict, which is called drive.
 
 Variable B counts inside a species are a practical trap for assembly: sequence
 present in one individual and absent in another inflates apparent heterozygosity
@@ -930,6 +971,9 @@ https://en.wikipedia.org/wiki/B_chromosome
 https://doi.org/10.1007/s00018-013-1437-7
 
 ### Range of ploidy
+
+Ploidy is the number of complete chromosome sets in a cell. Humans are diploid,
+with two sets.
 
 Wikipedia's table of ploidy levels runs from haploid (male European fire ants)
 through the familiar triploid seedless watermelons and hexaploid wheat, out to
@@ -956,7 +1000,8 @@ at 2q21 https://en.wikipedia.org/wiki/Chromosome_2
 ### Holocentric chromosomes
 
 C. elegans, many insects including butterflies and moths, and some plants have
-no single centromere: the kinetochore runs the whole length of the chromosome. A
+no single centromere. The kinetochore, the structure that spindle fibres attach
+to during cell division, forms along the whole length of the chromosome. A
 broken fragment still segregates normally, so fissions and fusions survive and
 karyotypes within a genus can vary wildly
 https://en.wikipedia.org/wiki/Holocentric_chromosome
@@ -1039,8 +1084,9 @@ Many other modifications exist, see https://dnamod.hoffmanlab.org/
 ### RNA editing
 
 RNA editing changes the mRNA after transcription, so the sequenced RNA can
-disagree with the genome. A-to-I editing is common in some species and reads out
-as an A->G difference in RNA-seq with no corresponding genomic SNP.
+disagree with the genome. A-to-I editing, in which an enzyme converts adenosine
+to inosine, is common in some species. Sequencers read inosine as G, so RNA-seq
+shows an A->G difference with no corresponding SNP in the genome.
 
 Editing can also be conditional and tissue specific — see apolipoprotein B in
 the stop codons created by RNA editing section
@@ -1068,9 +1114,9 @@ https://genome.cshlp.org/content/21/11/1788.short
 
 X inactivation is a form of dosage compensation — equalizing X-linked gene
 expression between XX and XY individuals. In mammals, one X in each female cell
-is silenced early in development by Xist, a long non-coding RNA that spreads
-along the chromosome in cis, recruiting silencing complexes. An antisense
-transcript Tsix represses Xist on the active X.
+is silenced early in development by Xist, a long non-coding RNA that coats the
+chromosome it was transcribed from and recruits protein complexes that silence
+it. An antisense transcript Tsix represses Xist on the active X.
 
 Not all genes on the inactive X are silenced — about 15-25% of human X-linked
 genes "escape" inactivation and are expressed from both copies. This is relevant
@@ -1106,12 +1152,13 @@ https://en.m.wikipedia.org/wiki/Methionyl_aminopeptidase
 
 ### Micropeptides and small ORF-encoded peptides
 
-Plenty of transcripts annotated as lncRNAs encode functional peptides under 100
-amino acids, missed because annotation pipelines discard ORFs below an arbitrary
-length cutoff. MOTS-c is stranger still: it is encoded inside the mitochondrial
-12S rRNA gene but translated in the cytoplasm, because the mitochondrial genetic
-code reads its ORF as a start codon followed directly by a stop. It then acts in
-the nucleus to regulate the metabolic stress response.
+Plenty of transcripts annotated as long non-coding RNAs (lncRNAs) encode
+functional peptides under 100 amino acids, missed because annotation pipelines
+discard ORFs below an arbitrary length cutoff. MOTS-c is stranger still: it is
+encoded inside the mitochondrial 12S rRNA gene but translated in the cytoplasm,
+because the mitochondrial genetic code reads its ORF as a start codon followed
+directly by a stop. It then acts in the nucleus to regulate the metabolic stress
+response.
 
 https://doi.org/10.1016/j.cmet.2015.02.009 (MOTS-c)
 https://doi.org/10.1038/nrm.2017.58 (review)
@@ -1142,7 +1189,8 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC5438344/
 
 ## Transposons
 
-Transposable elements make up ~45% of the human genome
+Transposable elements (transposons) are DNA sequences that can copy or move
+themselves to new places in the genome. They make up ~45% of the human genome
 (https://www.nature.com/articles/nature01262) and up to 85% of some plant
 genomes like maize (https://www.science.org/doi/10.1126/science.1178534).
 
@@ -1241,8 +1289,10 @@ https://en.wikipedia.org/wiki/Immunoglobulin_class_switching
 
 ### MHC region
 
-The MHC on chr6 is the most polymorphic region of the human genome — diverse
-enough that hg38 ships extra alternative loci/contigs just to represent it
+The MHC (major histocompatibility complex) on chr6 holds the genes for the
+proteins that present peptide fragments to T cells. It is the most polymorphic
+region of the human genome — diverse enough that hg38 ships extra alternative
+loci/contigs just to represent it
 
 - https://en.wikipedia.org/wiki/Major_histocompatibility_complex
 
