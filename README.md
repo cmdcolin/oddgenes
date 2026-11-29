@@ -1670,28 +1670,23 @@ Sometimes it is not the gene, but the allele that is named
   [(MGI)](https://www.informatics.jax.org/allele/MGI:3708452), salsa
   [(MGI)](https://www.informatics.jax.org/allele/MGI:3708379) and salsa rueda
   [(MGI)](https://www.informatics.jax.org/allele/MGI:3708380)
-- Sleepy (Sik3) and dreamless (Nalcn), from a mouse sleep screen: sleepy mice
-  sleep more and dreamless mice have less REM sleep
-  [(MGI)](https://www.informatics.jax.org/allele/MGI:5800458)
-  [(MGI)](https://www.informatics.jax.org/allele/MGI:5800457)
-- Tottering, leaner and rolling Nagoya - three alleles of the same calcium
-  channel gene, Cacna1a
-  [(MGI)](https://www.informatics.jax.org/allele/MGI:1856209)
-  [(MGI)](https://www.informatics.jax.org/allele/MGI:1856210)
-  [(MGI)](https://www.informatics.jax.org/allele/MGI:1856211)
-- Lurcher and hotfoot - two alleles of Grid2
-  [(MGI)](https://www.informatics.jax.org/allele/MGI:1857337)
-  [(MGI)](https://www.informatics.jax.org/allele/MGI:1856048)
-- Agouti viable yellow (A<sup>vy</sup>) - the coat colour of these mice depends
-  on how methylated a retrotransposon upstream of the agouti gene is
-  [(MGI)](https://www.informatics.jax.org/allele/MGI:1855930)
-- Steel Dickie, steel panda and sooty are alleles of Kitl, and sash and panda
-  white are alleles of its receptor Kit
-  [(MGI)](https://www.informatics.jax.org/allele/MGI:1856164)
-  [(MGI)](https://www.informatics.jax.org/allele/MGI:1856167)
-  [(MGI)](https://www.informatics.jax.org/allele/MGI:1856168)
-  [(MGI)](https://www.informatics.jax.org/allele/MGI:1856265)
-  [(MGI)](https://www.informatics.jax.org/allele/MGI:1856263)
+- Sleepy (Sik3) [(MGI)](https://www.informatics.jax.org/allele/MGI:5800458) and
+  dreamless (Nalcn) [(MGI)](https://www.informatics.jax.org/allele/MGI:5800457),
+  from a mouse sleep screen: sleepy mice sleep more and dreamless mice have less
+  REM sleep
+- Tottering [(MGI)](https://www.informatics.jax.org/allele/MGI:1856209), leaner
+  [(MGI)](https://www.informatics.jax.org/allele/MGI:1856210) and rolling Nagoya
+  [(MGI)](https://www.informatics.jax.org/allele/MGI:1856211) - three alleles of
+  the same calcium channel gene, Cacna1a
+- Lurcher [(MGI)](https://www.informatics.jax.org/allele/MGI:1857337) and
+  hotfoot [(MGI)](https://www.informatics.jax.org/allele/MGI:1856048) - two
+  alleles of Grid2
+- Steel Dickie [(MGI)](https://www.informatics.jax.org/allele/MGI:1856164),
+  steel panda [(MGI)](https://www.informatics.jax.org/allele/MGI:1856167) and
+  sooty [(MGI)](https://www.informatics.jax.org/allele/MGI:1856168) are alleles
+  of Kitl, and sash [(MGI)](https://www.informatics.jax.org/allele/MGI:1856265)
+  and panda white [(MGI)](https://www.informatics.jax.org/allele/MGI:1856263)
+  are alleles of its receptor Kit
 - Moonwalker (Trpc3)
   [(MGI)](https://www.informatics.jax.org/allele/MGI:3689326), headbanger
   (Myo7a) [(MGI)](https://www.informatics.jax.org/allele/MGI:3511858), jitterbug
