@@ -783,18 +783,6 @@ The clustered protocadherins are built the same way. In the α and γ clusters,
 each large variable exon has a separate promoter and is spliced to a shared set
 of constant exons https://en.wikipedia.org/wiki/Protocadherin
 
-## Horizontal gene transfer
-
-Horizontal gene transfer moves a gene from one species into another, instead of
-from parent to offspring. In a possible adaptive transfer from bacteria to a
-eukaryote, the coffee berry borer beetle appears to have acquired a bacterial
-gene. To work in the beetle the gene gained a poly-A tail and lost the
-Shine-Dalgarno sequence, the ribosome binding site of bacterial mRNAs
-
-https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3306691/
-
-also https://www.cell.com/cell/fulltext/S0092-8674(19)30097-2
-
 ## Codons
 
 ### Codon tables
@@ -974,33 +962,6 @@ and leaves regions collapsed or duplicated.
 https://en.wikipedia.org/wiki/B_chromosome
 https://doi.org/10.1007/s00018-013-1437-7
 
-### Range of ploidy
-
-Ploidy is the number of complete chromosome sets in a cell. Humans are diploid,
-with two sets.
-
-Wikipedia's table of ploidy levels runs from haploid (male European fire ants)
-through the familiar triploid seedless watermelons and hexaploid wheat, out to
-tetratetracontaploid — forty-four sets — in black mulberry
-https://en.wikipedia.org/wiki/Polyploidy#Types
-
-### Chromosome number
-
-The jack jumper ant Myrmecia pilosula has a single pair of chromosomes, so
-males, being haploid, have one. The Indian muntjac has the fewest of any mammal,
-2n = 6 in females and 7 in males, after repeated chromosome fusions. At the
-other end, the adder's-tongue fern Ophioglossum reticulatum is reported at up to
-n = 720, three orders of magnitude more than the ant
-https://en.wikipedia.org/wiki/List_of_organisms_by_chromosome_count
-
-### Human chromosome 2 is two ape chromosomes fused
-
-Great apes have 24 chromosome pairs and humans have 23, because human chromosome
-2 is a head-to-head fusion of two ancestral chromosomes, chimpanzee 2A and 2B.
-The fusion point at 2q13 still holds inverted telomere repeats in the middle of
-the chromosome, and the ancestral second centromere survives as a vestigial one
-at 2q21 https://en.wikipedia.org/wiki/Chromosome_2
-
 ### Holocentric chromosomes
 
 C. elegans, many insects including butterflies and moths, and some plants have
@@ -1177,28 +1138,6 @@ themselves to new places in the genome. They make up ~45% of the human genome
 (https://www.nature.com/articles/nature01262) and up to 85% of some plant
 genomes like maize (https://www.science.org/doi/10.1126/science.1178534).
 
-### Cross-species BovB transposon transfers
-
-Or "How a quarter of the cow genome came from snakes"
-http://phenomena.nationalgeographic.com/2013/01/01/how-a-quarter-of-the-cow-genome-came-from-snakes/
-
-Source http://www.pnas.org/content/110/3/1012.full
-
-### A transposon in an intron made the peppered moth black
-
-The industrial melanism that turned British peppered moths black during the
-Industrial Revolution traces to a single transposable element inserted into the
-first intron of the cortex gene. The insertion raises cortex expression and
-leaves the protein sequence unchanged
-https://www.nature.com/articles/nature17951
-
-### LINE1 important for embryonic development
-
-The host normally silences LINE1 elements, but LINE1 transcription turns out to
-matter for embryonic development.
-
-https://www.ucsf.edu/news/2018/06/410781/not-junk-jumping-gene-critical-early-embryo
-
 ### Transposon-derived genes
 
 The RAG1/RAG2 recombinase behind V(D)J recombination (see Immunity) derives from
@@ -1371,16 +1310,6 @@ duplications:
   https://www.cell.com/cell/fulltext/S0092-8674(20)30997-1
 
 ## Pseudogenes
-
-### A pseudogene that can protect against cancer in Elephants
-
-Elephants carry many LIF copies, most of them pseudogenes. One of them, LIF6, is
-switched back on by p53 and kills damaged cells — a "zombie gene" that may help
-explain why such a large animal gets so little cancer
-
-https://www.cell.com/cell-reports/fulltext/S2211-1247(18)31145-8
-
-https://www.sciencealert.com/lif6-pseudogene-elephant-tumour-suppression-solution-petos-paradox
 
 ### Retrogenes (processed pseudogenes that came back)
 
