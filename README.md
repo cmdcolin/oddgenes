@@ -357,21 +357,22 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC8042789/
 ### Exitrons
 
 Exitrons (exonic introns) are internal regions within protein-coding exons that
-can be spliced out like introns. When an exitron is retained it contributes to
-the protein sequence; when spliced out it causes an in-frame deletion or
-frameshift.
+can be spliced out like introns. When an exitron is retained it is translated as
+part of the protein. When it is spliced out, the protein loses those amino acids
+(if the exitron length is a multiple of 3) or the reading frame shifts.
 
 Exitron splicing is dramatically elevated in cancer: one study found 63% of
 human coding genes are affected in tumors vs. 17% in normal tissue, and they can
-generate tumor-specific neoepitopes
-https://www.cell.com/molecular-cell/fulltext/S1097-2765(21)00223-9
+generate tumor-specific neoepitopes, new peptides that the immune system can
+recognize https://www.cell.com/molecular-cell/fulltext/S1097-2765(21)00223-9
 
 Original paper defining exitrons https://genome.cshlp.org/content/25/7/995.full
 
 ### Wobble splicing
 
-Repeats of the splice signal itself — NAGNAG at acceptors, GYNGYN at donors —
-shift the chosen splice site by a few nucleotides
+When a splice signal is repeated, as in NAGNAG at an acceptor or GYNGYN at a
+donor, the spliceosome can use either copy. The two choices are 3 bases apart,
+so the resulting proteins differ by one amino acid
 
 "Another mechanism introducing small variations to protein isoforms is wobble
 splicing. Here, a GYN repeat at the donor splice site (5’ splice site; Y stands
@@ -392,10 +393,10 @@ Review: https://pmc.ncbi.nlm.nih.gov/articles/PMC12385487/
 
 ### Self-splicing RNA
 
-Normally RNA is spliced by the spliceosome, a ribonucleoprotein complex where
-the catalysis is actually performed by its RNA components (snRNAs). There is
-also self-splicing RNA where the RNA catalyzes its own splicing without the
-spliceosome
+Normally RNA is spliced by the spliceosome, a complex of proteins and small
+nuclear RNAs (snRNAs) in which the snRNAs perform the chemical reaction. Some
+introns need no spliceosome: the intron RNA folds into a shape that cuts itself
+out and joins the exons
 
 Group I introns use a free guanosine as a cofactor to catalyze their own
 excision https://en.wikipedia.org/wiki/Group_I_catalytic_intron
@@ -916,8 +917,10 @@ elegans!)."
 From ISMB2023 video "Deciphering developmentally programmed DNA elimination in
 Mesorhabditis nematodes" https://www.youtube.com/watch?v=2x6ElKeISRY
 
-Ciliates are the most extreme case — spirotrich ciliates like Oxytricha can
-eliminate over 95% of their germline genome when building the somatic
+Ciliates are the most extreme case. A ciliate cell has two nuclei: a germline
+micronucleus that is passed to offspring, and a somatic macronucleus that is
+built from a copy of it and used for gene expression. Spirotrich ciliates like
+Oxytricha eliminate over 95% of the germline genome when building the
 macronucleus, including virtually all transposons. Even in Tetrahymena and
 Paramecium, 20-30% of the germline genome is discarded
 https://pmc.ncbi.nlm.nih.gov/articles/PMC3839606/
@@ -944,7 +947,7 @@ https://www.nature.com/articles/s41588-025-02230-1
 
 ### Microchromosomes
 
-Birds and most reptiles have a bimodal karyotype: a handful of large
+Birds and most reptiles have chromosomes of two size classes: a handful of large
 macrochromosomes plus 20-30 tiny microchromosomes. Chicken is 2n=78, roughly 10
 macro and 28 micro pairs. Microchromosomes are gene dense and GC rich, and they
 recombine and evolve faster than the macrochromosomes. They look like the
@@ -958,10 +961,11 @@ entirely, so a "complete" genome could quietly omit a chunk of the gene catalog.
 
 ### B chromosomes
 
-Supernumerary chromosomes that some individuals of a species carry and others do
-not, known from thousands of plants, animals, and fungi. Most are
-heterochromatic and gene poor, and many are inherited by more than the 50% of
-offspring that Mendel's laws predict, which is called drive.
+B chromosomes are extra chromosomes that some individuals of a species have and
+others do not, known from thousands of plants, animals, and fungi. Most are
+heterochromatic (tightly packed and mostly silent) and gene poor, and many are
+inherited by more than the 50% of offspring that Mendel's laws predict, which is
+called drive.
 
 Variable B counts inside a species are a practical trap for assembly: sequence
 present in one individual and absent in another inflates apparent heterozygosity
@@ -1333,11 +1337,12 @@ one-third of newly assembled sequence.
 
 https://www.science.org/doi/10.1126/science.abj6965
 
-SDs serve as substrates for generating copy number variants (CNVs) via
-non-allelic homologous recombination (NAHR): meiotic recombination between
-paralogous copies instead of true alleles produces deletions, duplications, or
-inversions. Other CNV mechanisms include NHEJ, FoSTeS/MMBIR (replication-based
-template switching), and BFB cycles.
+SDs cause copy number variants (CNVs), which are deletions or duplications of a
+stretch of DNA. During meiosis, a chromosome can recombine with the wrong copy
+of a duplicated block instead of the matching position on its partner
+chromosome. This non-allelic homologous recombination (NAHR) deletes, duplicates
+or inverts the DNA between the two copies. Other CNV mechanisms include NHEJ,
+FoSTeS/MMBIR (replication-based template switching), and BFB cycles.
 
 https://www.nature.com/articles/nrg2593
 
@@ -1359,24 +1364,28 @@ Medically important examples of NAHR between flanking SDs:
 Cancer genomes harbor catastrophic rearrangements beyond simple deletions and
 duplications:
 
-- **Chromothripsis** — chromosome shattering and random reassembly in a single
-  event, in >50% of some cancer types
+- **Chromothripsis** — one chromosome shatters into many pieces in a single
+  event and is rejoined in random order, in >50% of some cancer types
   https://www.nature.com/articles/s41588-019-0576-7
-- **Chromoplexy** — chains of balanced translocations across up to eight
-  chromosomes, prevalent in prostate cancer (>60%)
+- **Chromoplexy** — several chromosomes break at once and rejoin with each
+  other's pieces, forming chains of balanced translocations (no DNA gained or
+  lost) across up to eight chromosomes, prevalent in prostate cancer (>60%)
   https://pmc.ncbi.nlm.nih.gov/articles/PMC3673705/
-- **Chromoanasynthesis** — replication-based template switching producing
-  localized duplications/triplications https://www.nature.com/articles/nm.2988
-- **Extrachromosomal DNA (ecDNA)** — circular DNA (~1-5 Mb) replicating
-  autonomously, driving oncogene amplification (EGFR, MYC) in ~17% of cancers.
-  Lacks centromeres so segregates unequally
-  https://www.nature.com/articles/s41576-022-00521-5
-- **Breakage-fusion-bridge (BFB) cycles** — telomere loss causes sister
-  chromatid fusion, anaphase bridge, and breakage, repeating to produce
-  staircase amplification. Can trigger chromothripsis and ecDNA
+- **Chromoanasynthesis** — DNA replication stalls and restarts on a nearby
+  template several times, producing localized duplications/triplications
+  https://www.nature.com/articles/nm.2988
+- **Extrachromosomal DNA (ecDNA)** — circles of DNA (~1-5 Mb) outside the
+  chromosomes that replicate on their own, driving oncogene amplification (EGFR,
+  MYC) in ~17% of cancers. They lack centromeres, so daughter cells inherit
+  unequal numbers of them https://www.nature.com/articles/s41576-022-00521-5
+- **Breakage-fusion-bridge (BFB) cycles** — a chromosome that loses its telomere
+  fuses its two sister chromatids end to end. The fused chromosome is pulled
+  toward both poles at cell division and breaks, and the cycle repeats,
+  producing staircase amplification. Can trigger chromothripsis and ecDNA
   https://www.nature.com/articles/s41467-023-41259-w
-- **Kataegis** — localized hypermutation clusters caused by APOBEC deaminases on
-  single-stranded DNA at break sites https://elifesciences.org/articles/00534
+- **Kataegis** — clusters of many point mutations in a small region, caused by
+  APOBEC enzymes that deaminate cytosines on single-stranded DNA at break sites
+  https://elifesciences.org/articles/00534
 - **Tyfonas, Pyrgo, Rigma** — novel complex SV classes: tyfonas (fold-back
   inversions, acral melanoma), pyrgo (tandem duplications, breast/ovarian),
   rigma (deletions at fragile sites, GI cancers)
@@ -1460,11 +1469,12 @@ https://lh3.github.io/2017/11/13/which-human-reference-genome-to-use
 
 ### Karyotype, SRY and chrY reads can disagree
 
-Most 46,XX males have SRY on an X, moved there by an aberrant crossover in the
-father's meiosis. Their reads cover SRY and some of Yp but nothing of the rest
-of the male-specific region, so a classifier built on MSY depth calls them XX. A
-46,XY female with Swyer syndrome has a whole Y at full depth, with SRY deleted
-or mutated in only 10-20% of cases, so the same classifier calls her XY.
+SRY is the gene on the Y chromosome that starts male development. Most 46,XX
+males have SRY on an X, moved there by an aberrant crossover in the father's
+meiosis. Their reads cover SRY and some of Yp but nothing of the rest of the
+male-specific region, so a classifier built on MSY depth calls them XX. A 46,XY
+female with Swyer syndrome has a whole Y at full depth, with SRY deleted or
+mutated in only 10-20% of cases, so the same classifier calls her XY.
 
 https://en.wikipedia.org/wiki/XX_male_syndrome
 https://en.wikipedia.org/wiki/Swyer_syndrome
@@ -1502,7 +1512,8 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3111049/
 
 ### Mosaic loss of sex chromosomes
 
-Older men can have a mosaic loss of the Y chromosome
+Older men can have a mosaic loss of the Y chromosome, meaning some of their
+cells have lost the Y and others have kept it
 https://en.wikipedia.org/wiki/Mosaic_loss_of_chromosome_Y
 
 https://www.karger.com/Article/FullText/508564 (found from
