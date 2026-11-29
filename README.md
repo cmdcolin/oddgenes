@@ -1668,33 +1668,27 @@ Sometimes it is not the gene, but the allele that is named
 
 ## More reading
 
-A long list of RNA types
-[(List of RNAs)](https://en.wikipedia.org/wiki/List_of_RNAs), and circular RNA
-in particular [(Circular RNA)](https://en.wikipedia.org/wiki/Circular_RNA)
-
-Tables of RNA modifications, whose links keep rotting:
-[(Behm-Ansmant et al. 2011)](https://www.hindawi.com/journals/jna/2011/408053/tab1/)
-used to point at
-[(RNA Modification Database)](http://mods.rna.albany.edu/mods/), which is also
-dead, so try [(MODOMICS)](http://genesilico.pl/modomics/modifications)
-
-Maternal RNAs deposited in the egg stay active in the zygote and can have
-transgenerational effects
-[(Maternal to zygotic transition)](https://en.wikipedia.org/wiki/Maternal_to_zygotic_transition)
-
-Interesting PDB entries, from the molstar repo
-[(Mol* docs)](https://molstar.org/docs/v5/misc/interesting-pdb-entries/)
-
-Great illustrations of interesting biology, including information about gene
-names [(@vividbiology)](https://twitter.com/vividbiology)
-
-Many of the stories behind fly gene nomenclature are collected at
-[(FlyNome)](https://web.archive.org/web/20110716201703/http://www.flynome.com/cgi-bin/search?source=browse)
-including the famous ForRentApartments dot com gene (just kidding but lol
-[(FlyNome)](https://web.archive.org/web/20110716202150/http://www.flynome.com/cgi-bin/search?storyID=180))
-
-Musing article: "What is in a (gene) name?"
-[(Tooth and Claw, PLOS Blogs)](https://web.archive.org/web/20180731060319/https://blogs.plos.org/toothandclaw/2012/06/17/whats-in-a-gene-name/)
+- A long list of RNA types
+  [(List of RNAs)](https://en.wikipedia.org/wiki/List_of_RNAs), and circular RNA
+  in particular [(Circular RNA)](https://en.wikipedia.org/wiki/Circular_RNA)
+- Tables of RNA modifications, whose links keep rotting:
+  [(Behm-Ansmant et al. 2011)](https://www.hindawi.com/journals/jna/2011/408053/tab1/)
+  used to point at
+  [(RNA Modification Database)](http://mods.rna.albany.edu/mods/), which is also
+  dead, so try [(MODOMICS)](http://genesilico.pl/modomics/modifications)
+- Maternal RNAs deposited in the egg stay active in the zygote and can have
+  transgenerational effects
+  [(Maternal to zygotic transition)](https://en.wikipedia.org/wiki/Maternal_to_zygotic_transition)
+- Interesting PDB entries, from the molstar repo
+  [(Mol* docs)](https://molstar.org/docs/v5/misc/interesting-pdb-entries/)
+- Great illustrations of interesting biology, including information about gene
+  names [(@vividbiology)](https://twitter.com/vividbiology)
+- Many of the stories behind fly gene nomenclature are collected at
+  [(FlyNome)](https://web.archive.org/web/20110716201703/http://www.flynome.com/cgi-bin/search?source=browse)
+  including the famous ForRentApartments dot com gene (just kidding but lol
+  [(FlyNome)](https://web.archive.org/web/20110716202150/http://www.flynome.com/cgi-bin/search?storyID=180))
+- Musing article: "What is in a (gene) name?"
+  [(Tooth and Claw, PLOS Blogs)](https://web.archive.org/web/20180731060319/https://blogs.plos.org/toothandclaw/2012/06/17/whats-in-a-gene-name/)
 
 ## See also
 
