@@ -57,6 +57,11 @@ at locus Xp21. The primary transcript in muscle measures about 2,100 kilobases
 and takes 16 hours to transcribe; the mature mRNA measures 14.0 kilobases"
 https://en.wikipedia.org/wiki/Dystrophin
 
+"Largest" here means genomic span, and even then some gene tables rank PTPRD
+slightly longer https://www.cshlp.org/ghg5_all/section/gene.shtml. Measured by
+exon count or by amino acid length the largest human gene is TTN (see the next
+section and very large proteins)
+
 Transcribing introns this large is wasteful: the cell synthesizes megabases of
 RNA and then splices nearly all of it back out. Dystrophin's 16-hour
 transcription time also means a rapidly dividing cell cannot finish one
@@ -85,18 +90,19 @@ https://www.news-medical.net/news/20240215/Novel-splicing-mechanism-for-short-in
 
 ### Very large proteins
 
-An alga described in 2024 encodes PKZILLA-1, a 4.7 megadalton protein with 140
-enzyme domains
+An alga described in 2024 encodes PKZILLA-1, a 4.7 megadalton protein of 45,212
+amino acids with 140 enzyme domains
 https://cen.acs.org/biological-chemistry/PKZILLA-proteins-smash-protein-size/102/web/2024/08
 
-Human titin, the TTN product in muscle, is almost 4 megadaltons
+Human titin, the TTN product in muscle, is almost 4 megadaltons and about 35,000
+amino acids
 
 ![](https://s7d1.scene7.com/is/image/CENODS/20240808lnp2-titinpkzilla?$responsive$&wid=700&qlt=90,0&resMode=sharp2)
 
-The DMD gene above, despite being the largest known human gene (2.4 Mb), encodes
-a ~427 kDa protein — large, but nowhere near megadalton scale. A shorter isoform
-Dp71 (~71 kDa) is expressed in non-muscle tissues.
-https://pmc.ncbi.nlm.nih.gov/articles/PMC49288/
+The DMD gene above, despite being one of the largest human genes by genomic span
+(2.4 Mb), encodes a ~427 kDa protein of 3,685 amino acids — large, but nowhere
+near megadalton scale. A shorter isoform Dp71 (~71 kDa) is expressed in
+non-muscle tissues. https://pmc.ncbi.nlm.nih.gov/articles/PMC49288/
 
 ### Loop-out exon skipping via inverted Alu repeats
 
@@ -209,8 +215,9 @@ human selenoproteome has 25 https://www.science.org/doi/10.1126/science.1083516
 
 The "amber" (UAG) codon encodes pyrrolysine
 https://en.wikipedia.org/wiki/Pyrrolysine in some archaea and bacteria but not
-in humans, and needs only two genes to do it: pylT, an unusual tRNA with a CUA
-anticodon, and pylS, the synthetase that charges it.
+in humans, and needs only two genes to decode it: pylT, an unusual tRNA with a
+CUA anticodon, and pylS, the synthetase that charges it. Three more, pylB, pylC
+and pylD, make the amino acid from lysine.
 
 Several other stop codon modifications are described here
 https://www.nature.com/articles/nrg3963
@@ -396,8 +403,8 @@ and c) tRNA/bulge helix bulge type introns
 
 ### Introns in viruses
 
-Introns were first discovered in adenoviruses (1977), not eukaryotes — a finding
-that won Roberts and Sharp the Nobel Prize
+Introns were first discovered in adenovirus transcripts (1977), not in a
+cellular gene — a finding that won Roberts and Sharp the Nobel Prize
 
 https://en.wikipedia.org/wiki/Intron#Discovery_and_etymology (see also
 https://www.proquest.com/docview/303935681/)
@@ -612,8 +619,8 @@ from multiple loci into chimeric ORFs. Also found in maize and the dicot Lotus
 japonicus, suggesting this predates the monocot-dicot split
 https://www.nature.com/articles/nature02953
 
-Helitrons (rolling-circle transposons) are the main gene-capturing transposons
-in animals, found in maize, bats, fungi, insects, and nematodes
+Helitrons (rolling-circle transposons) capture genes too, and are found in
+maize, bats, fungi, insects, and nematodes
 https://www.nature.com/articles/ncomms10716
 
 Gene capture has been observed in real time with Pack-CACTA elements in
@@ -652,8 +659,9 @@ https://royalsocietypublishing.org/doi/10.1098/rsob.190072
 In dinoflagellates, all mRNAs also get a spliced leader
 https://www.pnas.org/doi/10.1073/pnas.0700258104
 
-The tunicate Oikopleura dioica is the only chordate known to use it
-https://pmc.ncbi.nlm.nih.gov/articles/PMC507004/
+Tunicates are the only chordates known to use it, first the ascidian Ciona
+intestinalis https://genesdev.cshlp.org/content/15/3/294.abstract and then
+Oikopleura dioica https://pmc.ncbi.nlm.nih.gov/articles/PMC507004/
 
 Copepod crustaceans use it too (discovered 2015), even though insects and most
 other arthropods do not https://www.nature.com/articles/srep17411
@@ -1101,8 +1109,9 @@ https://en.m.wikipedia.org/wiki/Methionyl_aminopeptidase
 Plenty of transcripts annotated as lncRNAs encode functional peptides under 100
 amino acids, missed because annotation pipelines discard ORFs below an arbitrary
 length cutoff. MOTS-c is stranger still: it is encoded inside the mitochondrial
-12S rRNA gene, translated in the mitochondrion, and acts in the nucleus to
-regulate the metabolic stress response.
+12S rRNA gene but translated in the cytoplasm, because the mitochondrial genetic
+code reads its ORF as a start codon followed directly by a stop. It then acts in
+the nucleus to regulate the metabolic stress response.
 
 https://doi.org/10.1016/j.cmet.2015.02.009 (MOTS-c)
 https://doi.org/10.1038/nrm.2017.58 (review)
@@ -1437,8 +1446,8 @@ https://lh3.github.io/2017/11/13/which-human-reference-genome-to-use
 Most 46,XX males have SRY on an X, moved there by an aberrant crossover in the
 father's meiosis. Their reads cover SRY and some of Yp but nothing of the rest
 of the male-specific region, so a classifier built on MSY depth calls them XX. A
-46,XY female with Swyer syndrome has a whole Y at full depth with SRY deleted or
-mutated, so the same classifier calls her XY.
+46,XY female with Swyer syndrome has a whole Y at full depth, with SRY deleted
+or mutated in only 10-20% of cases, so the same classifier calls her XY.
 
 https://en.wikipedia.org/wiki/XX_male_syndrome
 https://en.wikipedia.org/wiki/Swyer_syndrome
@@ -1664,7 +1673,7 @@ strategy imposes, which is why the CSI index format exists.
 
 The axolotl goes further: individual chromosomes of 3.14 Gbp
 https://genome.cshlp.org/content/29/2/317.long (2019), almost the size of the
-whole human genome, and past the 2^31-1 (~2.14Gbp) limit on chromosome length in
+whole human genome, and past the 2^31-1 (~2.15Gbp) limit on chromosome length in
 BAM and CRAM, so bgzip/tabix SAM gets used instead (discussion
 https://github.com/samtools/hts-specs/issues/655)
 
