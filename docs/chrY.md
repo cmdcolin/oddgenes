@@ -83,9 +83,9 @@ across the MSY, and NA12878 has 0.015x, or 0.0014x after dropping low-quality
 alignments. Her coverage comes in short local spikes, while a Y gives a
 continuous single-copy plateau.
 
-[(source)](https://academic.oup.com/gigascience/article/8/7/giz074/5530326)
+[(OUP)](https://academic.oup.com/gigascience/article/8/7/giz074/5530326)
 
-[(source)](https://lh3.github.io/2017/11/13/which-human-reference-genome-to-use)
+[(lh3 blog)](https://lh3.github.io/2017/11/13/which-human-reference-genome-to-use)
 
 ## A mother's chrY reads look like her daughter's, not her son's
 

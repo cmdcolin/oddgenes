@@ -100,8 +100,8 @@ eukaryotes. The human genome contains over 700 NUMTs. They confound
 mitochondrial studies because PCR primers for mtDNA can accidentally amplify
 NUMTs, and new insertions continue to occur — some are pathogenic.
 
-[(source)](https://en.wikipedia.org/wiki/Nuclear_mitochondrial_DNA_segment)
-[(source)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3228813/)
+[(Wikipedia)](https://en.wikipedia.org/wiki/Nuclear_mitochondrial_DNA_segment)
+[(PMC)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3228813/)
 
 ### Untranslated regions
 
@@ -135,8 +135,8 @@ gets spliced away here, the intron is simply where transcription stops. The
 classic example is immunoglobulin M — naive B cells use a downstream poly-A site
 and make membrane-bound IgM, while activated B cells switch to an intronic site
 and make the secreted form, a key step in the immune response
-[(source)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9715272/)
-[(source)](https://pubmed.ncbi.nlm.nih.gov/9885564/).
+[(PMC)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9715272/)
+[(PubMed)](https://pubmed.ncbi.nlm.nih.gov/9885564/).
 
 ![Intronic polyadenylation producing a shorter isoform](img/ipa.png)
 
@@ -293,8 +293,8 @@ to detect in RNA-seq.
 TDP-43 is an RNA-binding protein that normally blocks inclusion of nonconserved
 cryptic exons. In the neurodegenerative diseases ALS and FTD, TDP-43 is depleted
 from the nucleus, and cryptic exons appear in neuronal mRNAs like STMN2 and
-UNC13A [(source)](https://www.science.org/doi/10.1126/science.aab0983)
-[(source)](https://www.nature.com/articles/s41586-022-04424-7)
+UNC13A [(Science)](https://www.science.org/doi/10.1126/science.aab0983)
+[(Nature)](https://www.nature.com/articles/s41586-022-04424-7)
 
 Review article
 [(source)](https://academic.oup.com/nar/article/39/14/5837/1382796) and one on
@@ -405,8 +405,8 @@ has 33 and exon 17 has two. Exons 4, 6 and 9 give 12 × 48 × 33 = 19,008
 different extracellular domains, and the two versions of exon 17 double that to
 38,016 possible proteins from one gene.
 
-[(source)](https://en.wikipedia.org/wiki/DSCAM)
-[(source)](https://web.archive.org/web/2023/https://www.wikigenes.org/e/gene/e/35652.html)
+[(Wikipedia)](https://en.wikipedia.org/wiki/DSCAM)
+[(archive)](https://web.archive.org/web/2023/https://www.wikigenes.org/e/gene/e/35652.html)
 
 ### Self-splicing RNA
 
@@ -454,8 +454,8 @@ introns and c) tRNA/bulge helix bulge type introns
 Introns were first discovered in adenovirus transcripts (1977), not in a
 cellular gene — a finding that won Roberts and Sharp the Nobel Prize
 
-[(source)](https://en.wikipedia.org/wiki/Intron#Discovery_and_etymology)
-[(source)](https://www.proquest.com/docview/303935681/)
+[(Wikipedia)](https://en.wikipedia.org/wiki/Intron#Discovery_and_etymology)
+[(ProQuest)](https://www.proquest.com/docview/303935681/)
 
 ### Post-Transcriptional Exon Shuffling (PTES)
 
@@ -547,8 +547,8 @@ trans to make the eri-6/7 mRNA
 In land plant chloroplasts, exon 1 of the ribosomal protein gene rps12 sits far
 from exons 2 and 3, and trans-splicing joins the separate transcripts. Genome
 annotation tools regularly get the gene model wrong
-[(source)](https://doi.org/10.1105/tpc.106.046110)
-[(source)](https://doi.org/10.1101/094441)
+[(Plant Cell)](https://doi.org/10.1105/tpc.106.046110)
+[(bioRxiv)](https://doi.org/10.1101/094441)
 
 ### Exon shared across different genes
 
@@ -593,9 +593,9 @@ A ribosome reads mRNA three bases at a time. In a programmed frameshift, the
 ribosome slips one base backward (-1) or forward (+1) at a specific site and
 continues reading in the new frame, so one mRNA can make two different proteins.
 
-[(source)](https://en.wikipedia.org/wiki/Translational_frameshift)
+[(Wikipedia)](https://en.wikipedia.org/wiki/Translational_frameshift)
 
-[(source)](https://www.sciencedirect.com/topics/neuroscience/ribosomal-frameshifting)
+[(ScienceDirect)](https://www.sciencedirect.com/topics/neuroscience/ribosomal-frameshifting)
 
 SARS-CoV-2 uses ribosomal frameshifting and this video shows a 3D animation of
 the process, showing a 'pseudoknot' in the RNA contributes to it
@@ -772,8 +772,8 @@ and yellow emperor in Drosophila. Many chimeras are damaging but this has been
 selected for. Remarkably, two other chimeric genes (Adh-Finnegan and Adh-Twain)
 also independently derived from Adh via retroposition in different Drosophila
 lineages -- parallel chimeric gene evolution from the same parent gene
-[(source)](http://www.pnas.org/content/101/46/16246)
-[(source)](https://www.pnas.org/doi/10.1073/pnas.0503528102)
+[(PNAS)](http://www.pnas.org/content/101/46/16246)
+[(PNAS)](https://www.pnas.org/doi/10.1073/pnas.0503528102)
 
 Two Cytochrome P450 genes that don't confer any insecticide resistance on their
 own but a chimeric P450 does
@@ -837,8 +837,8 @@ GLUD1 that landed on the X chromosome in the hominoid lineage and is now
 expressed in brain and testis. Paralogs, in other words, need not share an
 intron-exon structure.
 
-[(source)](https://doi.org/10.1038/nrg2487)
-[(source)](https://doi.org/10.1038/ng1431) (GLUD2)
+[(Nat Rev Genet)](https://doi.org/10.1038/nrg2487)
+[(Nat Genet)](https://doi.org/10.1038/ng1431) (GLUD2)
 
 ## DNA structure and genome organization
 
@@ -848,8 +848,8 @@ The standard right-handed double helix is B-DNA, but A-DNA and left-handed Z-DNA
 also form. There are also triple-stranded forms and four-stranded forms such as
 the G-quadruplex, which G-rich sequence folds into, and the i-motif. as the
 G-quadruplex and the i-motif."
-[(source)](https://en.wikipedia.org/wiki/Nucleic_acid_double_helix)
-[(source)](https://en.wikipedia.org/wiki/Triple-stranded_DNA)
+[(Nucleic acid double helix)](https://en.wikipedia.org/wiki/Nucleic_acid_double_helix)
+[(Triple-stranded DNA)](https://en.wikipedia.org/wiki/Triple-stranded_DNA)
 
 ### Maxicircle architecture
 
@@ -863,9 +863,9 @@ minicircles (~1 kb each) in the same network. See also the RNA editing section.
 ![Kinetoplast DNA network](img/maxicircle.png)
 
 Figure from
-[(source)](https://www.sciencedirect.com/topics/agricultural-and-biological-sciences/kinetoplast-dna)
+[(ScienceDirect)](https://www.sciencedirect.com/topics/agricultural-and-biological-sciences/kinetoplast-dna)
 
-[(source)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4835692/)
+[(PMC)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4835692/)
 
 ### Fragmented mitochondrial genomes
 
@@ -968,7 +968,7 @@ Variable B counts inside a species are a practical trap for assembly: sequence
 present in one individual and absent in another inflates apparent heterozygosity
 and leaves regions collapsed or duplicated.
 
-[(source)](https://en.wikipedia.org/wiki/B_chromosome)
+[(Wikipedia)](https://en.wikipedia.org/wiki/B_chromosome)
 [(source)](https://doi.org/10.1007/s00018-013-1437-7)
 
 ### Holocentric chromosomes
@@ -991,8 +991,8 @@ Just some honorable mentions for largest genome
 
 - Polychaos dubium (formerly Amoeba dubia) - ~600-1300Gbp (unsequenced, 1968
   back of envelope measurement, needs confirmation)
-  [(source)](https://en.wikipedia.org/wiki/Polychaos_dubium)
-  [(source)](https://bionumbers.hms.harvard.edu/bionumber.aspx?&id=117342)
+  [(Wikipedia)](https://en.wikipedia.org/wiki/Polychaos_dubium)
+  [(BioNumbers)](https://bionumbers.hms.harvard.edu/bionumber.aspx?&id=117342)
 - Dinoflagellates - up to 250Gbp (unsequenced, 1987 book referenced in this
   paper, needs confirmation, has weird chromosome "rod-like" structures)
   [(source)](https://www.nature.com/articles/s41588-021-00841-y)
@@ -1009,11 +1009,11 @@ Just some honorable mentions for largest genome
 - Antarctic krill - ~48Gbp (sequenced)
   [(source)](<https://www.cell.com/cell/pdf/S0092-8674(23)00107-1.pdf>)
 - Neoceratodus forsteri (Australian lungfish) - ~43Gbp (sequenced)
-  [(source)](https://www.smithsonianmag.com/smart-news/australian-lungfish-has-biggest-genome-ever-sequenced-180976837/)
-  [(source)](https://www.ncbi.nlm.nih.gov/genome/?term=Neoceratodus+forsteri)
+  [(Smithsonian)](https://www.smithsonianmag.com/smart-news/australian-lungfish-has-biggest-genome-ever-sequenced-180976837/)
+  [(NCBI)](https://www.ncbi.nlm.nih.gov/genome/?term=Neoceratodus+forsteri)
 - Ambystoma mexicanum (axolotl) - ~32Gbp (sequenced)
-  [(source)](https://en.wikipedia.org/wiki/Axolotl)
-  [(source)](https://www.ncbi.nlm.nih.gov/genome/?term=axolotl)
+  [(Wikipedia)](https://en.wikipedia.org/wiki/Axolotl)
+  [(NCBI)](https://www.ncbi.nlm.nih.gov/genome/?term=axolotl)
 - Allium ursinum (wild garlic) - ~30Gbp (unsequenced, a low-coverage survey of
   its repeats is at [(source)](https://doi.org/10.3390/ijms20030733))
   [(source)](https://en.wikipedia.org/wiki/Onion_Test)
@@ -1133,8 +1133,7 @@ translation, joining the flanking segments (exteins) together. Like introns for
 RNA, but at the protein level. [(source)](https://en.wikipedia.org/wiki/Intein)
 
 The GFF3 specification lists inteins among its pathological cases
-[(source)](https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md#pathological-cases)
-[(source)](https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md#pathological-cases)
+[(GFF3 spec)](https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md#pathological-cases)
 
 ### Polyprotein
 
@@ -1142,8 +1141,8 @@ Many viruses translate one long polyprotein and then cut it into pieces with a
 protease. Coronaviruses reach the second half of theirs by ribosomal
 frameshifting. Dengue and HIV use the same strategy
 
-[(source)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6040172/)
-[(source)](https://www.sciencedirect.com/science/article/abs/pii/S0959440X15000597)
+[(NCBI)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6040172/)
+[(ScienceDirect)](https://www.sciencedirect.com/science/article/abs/pii/S0959440X15000597)
 
 Some viruses use an alternative mechanism: 2A peptides cause the ribosome to
 skip forming a peptide bond during translation, effectively splitting the
@@ -1220,8 +1219,8 @@ pathway — RAG supplies the targeted double-strand breaks and existing repair
 machinery does the rest. Only lymphocytes express RAG, which is why only they
 rearrange.
 
-[(source)](<https://en.wikipedia.org/wiki/V(D)J_recombination>)
-[(source)](https://www.ncbi.nlm.nih.gov/books/NBK27140/)
+[(Wikipedia)](<https://en.wikipedia.org/wiki/V(D)J_recombination>)
+[(NCBI)](https://www.ncbi.nlm.nih.gov/books/NBK27140/)
 
 ### Class switch recombination
 
@@ -1381,9 +1380,9 @@ genes "escape" inactivation and are expressed from both copies. This is relevant
 to bioinformatics because these escapee genes show biallelic expression in
 females where you might expect monoallelic.
 
-[(source)](https://en.wikipedia.org/wiki/X-inactivation)
+[(Wikipedia)](https://en.wikipedia.org/wiki/X-inactivation)
 
-[(source)](https://www.youtube.com/watch?v=y3ST0whbA4k) (great series from
+[(YouTube)](https://www.youtube.com/watch?v=y3ST0whbA4k) (great series from
 iBiology on X chromosome inactivation)
 
 See [oddbiology](https://github.com/cmdcolin/oddbiology/) for calico cats,
@@ -1400,9 +1399,9 @@ female, has 14% as many chrY reads as an XY sample. To tell XX from XY, measure
 depth across the male-specific region instead of counting reads.
 [docs/chrY.md](docs/chrY.md) has the numbers, figures and commands
 
-[(source)](https://academic.oup.com/gigascience/article/8/7/giz074/5530326)
+[(OUP)](https://academic.oup.com/gigascience/article/8/7/giz074/5530326)
 
-[(source)](https://lh3.github.io/2017/11/13/which-human-reference-genome-to-use)
+[(lh3 blog)](https://lh3.github.io/2017/11/13/which-human-reference-genome-to-use)
 
 ### Karyotype, SRY and chrY reads can disagree
 
@@ -1413,16 +1412,16 @@ male-specific region, so a classifier built on MSY depth calls them XX. A 46,XY
 female with Swyer syndrome has a whole Y at full depth, with SRY deleted or
 mutated in only 10-20% of cases, so the same classifier calls her XY.
 
-[(source)](https://en.wikipedia.org/wiki/XX_male_syndrome)
-[(source)](https://en.wikipedia.org/wiki/Swyer_syndrome)
+[(XX male syndrome)](https://en.wikipedia.org/wiki/XX_male_syndrome)
+[(Swyer syndrome)](https://en.wikipedia.org/wiki/Swyer_syndrome)
 
 ### Mosaic loss of sex chromosomes
 
 Older men can have a mosaic loss of the Y chromosome, meaning some of their
 cells have lost the Y and others have kept it
-[(source)](https://en.wikipedia.org/wiki/Mosaic_loss_of_chromosome_Y)
+[(Wikipedia)](https://en.wikipedia.org/wiki/Mosaic_loss_of_chromosome_Y)
 
-[(source)](https://www.karger.com/Article/FullText/508564) (found from
+[(Karger)](https://www.karger.com/Article/FullText/508564) (found from
 [(source)](https://www.biostars.org/p/9482437/))
 
 may be associated with cardiac issues
@@ -1722,8 +1721,8 @@ relevant genes such as KCNE1 and U2AF1 are affected. T2T-CHM13 fixes this, and
 for GRCh38 the FixItFelix reference masks the false copies while keeping the
 coordinates
 
-[(source)](https://doi.org/10.1126/science.abl3533)
-[(source)](https://doi.org/10.1186/s13059-023-02863-7)
+[(Science)](https://doi.org/10.1126/science.abl3533)
+[(Genome Biology)](https://doi.org/10.1186/s13059-023-02863-7)
 
 ### The mitochondrial reference keeps an N for numbering
 
@@ -1770,8 +1769,8 @@ Some highlights from earlier work
   [(source)](https://www.ncbi.nlm.nih.gov/gene?Db=gene&Cmd=DetailsSearch&Term=821807)
 - WTF - "Some alleles of the wtf gene family can increase their chances of
   spreading by using poisons to kill other alleles, and antidotes to save
-  themselves." - [(source)](https://www.ebi.ac.uk/interpro/entry/IPR004982)
-  [(source)](https://www.sciencedaily.com/releases/2017/06/170620093209.htm)
+  themselves." - [(InterPro)](https://www.ebi.ac.uk/interpro/entry/IPR004982)
+  [(ScienceDaily)](https://www.sciencedaily.com/releases/2017/06/170620093209.htm)
 - Mothers against decapentaplegic - "it was found that a mutation in the gene in
   the mother repressed the gene decapentaplegic in the embryo. The phrase
   "Mothers against" was added as a humorous take-off"
@@ -1807,8 +1806,8 @@ Some highlights from earlier work
 - Jockey - [(source)](http://flybase.org/reports/FBgn0015952.html)
 - Tigger - [(source)](https://www.omim.org/entry/612972)
 - Nanog - named for Tír na nÓg, the land of the ever-young in Irish legend
-  [(source)](https://www.sciencedaily.com/releases/2003/06/030602024530.htm)
-  [(source)](https://twitter.com/EpgntxEinstein/status/1057359656220348417)
+  [(ScienceDaily)](https://www.sciencedaily.com/releases/2003/06/030602024530.htm)
+  [(Twitter)](https://twitter.com/EpgntxEinstein/status/1057359656220348417)
 - Jerky (jrk) - "A deficit in the Jerky protein in mice causes recurrent
   seizures" [(source)](https://www.genecards.org/cgi-bin/carddisp.pl?gene=JRK)
 - Hippo (Hpo) -
@@ -1816,22 +1815,22 @@ Some highlights from earlier work
 - Dishevelled (Dsh) - [(source)](https://en.wikipedia.org/wiki/Dishevelled)
 - Glass bottom boat (gbb) - "fruit fly larvae with a faulty glass bottom boat
   gene are transparent"
-  [(source)](https://www.thenakedscientists.com/articles/interviews/gene-month-glass-bottom-boat)
-  [(source)](http://www.sdbonline.org/sites/fly/dbzhnsky/60a-1.htm)
+  [(Naked Scientists)](https://www.thenakedscientists.com/articles/interviews/gene-month-glass-bottom-boat)
+  [(SDB)](http://www.sdbonline.org/sites/fly/dbzhnsky/60a-1.htm)
 - Makes caterpillars floppy (mcf) -
-  [(source)](https://www.pnas.org/content/99/16/10742)
-  [(source)](https://twitter.com/JUNIUS_64/status/1081007886560608256)
+  [(PNAS)](https://www.pnas.org/content/99/16/10742)
+  [(Twitter)](https://twitter.com/JUNIUS_64/status/1081007886560608256)
 - Eyeless [(source)](http://flybase.org/reports/FBgn0005558.html)
 - Straightjacket (stj) - [(source)](http://flybase.org/reports/FBgn0261041.html)
-- Huluwa [(source)](http://science.sciencemag.org/content/362/6417/eaat1045)
-  [(source)](https://twitter.com/zhouwanding/status/1065960714978897921)
+- Huluwa [(Science)](http://science.sciencemag.org/content/362/6417/eaat1045)
+  [(Twitter)](https://twitter.com/zhouwanding/status/1065960714978897921)
 - Bad response to refrigeration (BRR2) - a yeast cold-sensitive mutant whose
   gene turned out to encode a core spliceosomal RNA helicase
   [(source)](https://www.yeastgenome.org/locus/BRR2)
 - Mindbomb (mib1) -
   [(source)](https://www.sdbonline.org/sites/fly/hjmuller/mindbomb1.htm)
-- β'COP [(source)](http://flybase.org/reports/FBgn0025724.html)
-  [(source)](https://twitter.com/DarrenObbard/status/1260613447198412800)
+- β'COP [(FlyBase)](http://flybase.org/reports/FBgn0025724.html)
+  [(Twitter)](https://twitter.com/DarrenObbard/status/1260613447198412800)
 - King-tubby [(source)](https://www.uniprot.org/uniprot/B0XFQ9) see also tubby
   [(source)](https://www.uniprot.org/uniprot/P50586)
 - fucK [(source)](https://www.uniprot.org/uniprot/?query=fuck&sort=score)
@@ -1842,8 +1841,8 @@ Some highlights from earlier work
 - VANDAL21
   [(source)](https://www.arabidopsis.org/servlets/TairObject?type=transposon_family&id=139)
 - HotDog domain - superfamily of genes/proteins
-  [(source)](https://www.wikidata.org/wiki/Q24785143)
-  [(source)](https://www.ebi.ac.uk/interpro/entry/IPR029069)
+  [(Wikidata)](https://www.wikidata.org/wiki/Q24785143)
+  [(InterPro)](https://www.ebi.ac.uk/interpro/entry/IPR029069)
 - Flower/fwe - [(source)](https://flybase.org/reports/FBgn0261722.html)
 - Brahma [(source)](https://www.sdbonline.org/sites/fly/polycomb/brahma.htm)
 - Pokemon gene - "The Pokémon Company threatened MSKCC with legal action in
@@ -1852,8 +1851,8 @@ Some highlights from earlier work
   Zbtb7" - Pokemon/pikachu/zubat (story
   [(source)](https://bsky.app/profile/c0nc0rdance.bsky.social/post/3k6w3gwtell2j))
 - Bring lots of money (blom7α)
-  [(source)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2781463/)
-  [(source)](https://www.uniprot.org/uniprotkb/Q7Z7F0/entry)
+  [(NCBI)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2781463/)
+  [(UniProt)](https://www.uniprot.org/uniprotkb/Q7Z7F0/entry)
 - MAGOH - Drosophila flies produce unfit progeny when they have mutations in
   their mago nashi (Japanese: 孫なし, Hepburn: mago nashi,
   lit. 'grandchildless') gene. The progeny have defects in germplasm assembly
@@ -1861,8 +1860,8 @@ Some highlights from earlier work
   [(source)](https://www.uniprot.org/uniprotkb/P61326/entry)
 - IGL@ - a locus containing many immunoglobulin genes, but why the @ sign?
   [(source)](https://en.wikipedia.org/wiki/IGL@)
-- Spooky toxin - [(source)](https://en.wikipedia.org/wiki/Ssm_spooky_toxin)
-  [(source)](https://twitter.com/depthsofwiki/status/1712555421918245242)
+- Spooky toxin - [(Wikipedia)](https://en.wikipedia.org/wiki/Ssm_spooky_toxin)
+  [(Twitter)](https://twitter.com/depthsofwiki/status/1712555421918245242)
 - Always early (aly) - [(source)](http://flybase.org/reports/FBgn0004372.html)
 - Lonely guy (LOG) -
   [(source)](https://onlinelibrary.wiley.com/doi/full/10.1111/pbi.13783)
@@ -1886,8 +1885,8 @@ Some highlights from earlier work
 - BABY BOOM [(source)](https://pubmed.ncbi.nlm.nih.gov/30298388/)
 - fiz/fezzik - "embryos and adult flies completely lacking CG9509 are unusually
   large - hence renaming it after the gentle giant Fezzik" (from the movie The
-  Princess Bride) [(source)](https://flybase.org/reports/FBgn0030594.html)
-  [(source)](https://www.thenakedscientists.com/articles/science-features/gene-month-fezzik)
+  Princess Bride) [(FlyBase)](https://flybase.org/reports/FBgn0030594.html)
+  [(Naked Scientists)](https://www.thenakedscientists.com/articles/science-features/gene-month-fezzik)
 - Shavenbaby [(source)](https://en.wikipedia.org/wiki/Shavenbaby) see also
   polished rice (pri)
 - DAD - defender against death
@@ -1904,8 +1903,8 @@ papers with supplementary gene lists. In 2020 HGNC renamed the genes instead:
 SEPT1 is now SEPTIN1 and MARCH1 is MARCHF1, so older datasets and newer ones use
 different symbols for the same genes
 
-[(source)](https://doi.org/10.1186/s13059-016-1044-7)
-[(source)](https://doi.org/10.1038/s41588-020-0669-3)
+[(Genome Biology)](https://doi.org/10.1186/s13059-016-1044-7)
+[(Nat Genet)](https://doi.org/10.1038/s41588-020-0669-3)
 
 ### Allele names
 
@@ -1914,9 +1913,9 @@ Sometimes it is not the gene, but the allele that is named
 - Bad hair day [(source)](http://www.informatics.jax.org/allele/MGI:3764934)
 - Samba, chacha, bossa nova
   [(source)](http://www.informatics.jax.org/allele/MGI:3708457)
-- Yoda [(source)](http://www.informatics.jax.org/allele/MGI:3797584)
+- Yoda [(MGI)](http://www.informatics.jax.org/allele/MGI:3797584)
 
-[(source)](https://twitter.com/hmdc_mgi/status/1242893531779391496)
+[(Twitter)](https://twitter.com/hmdc_mgi/status/1242893531779391496)
 
 ## More reading
 
