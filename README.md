@@ -13,15 +13,16 @@ their original licenses; the text of this repo is CC0
 
 ### 1bp length exon
 
-Evidence for a 1bp exon in Arabidopsis, with competing splicing models discussed
+An exon is usually tens to hundreds of bases long. This paper gives evidence for
+an exon of a single base in Arabidopsis, and discusses competing splicing models
 
 http://www.nature.com/articles/srep18087
 
 Another 1bp exon is discussed here
 https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0177959
 
-Microexons in general are an interesting topic and are "involved in important
-biological processes in brain development and human cancers" (ref
+Very short exons, called microexons, are "involved in important biological
+processes in brain development and human cancers" (ref
 https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(23)00013-6)
 yet are commonly misannotated (e.g. in plants
 https://www.nature.com/articles/s41467-022-28449-8)
@@ -454,6 +455,7 @@ https://www.proquest.com/docview/303935681/)
 
 While the exon structure of most mRNAs follows the linear sequence of the
 transcribed DNA, there are a few cases where mature mRNAs contain exons in a
+non-linear order, with an exon placed before one that precedes it in the gene.
 non-linear order.
 
 Al-Balool et al. (2011) validated several cases of PTES in human genes that are
@@ -517,20 +519,14 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC2271357/
 
 An operon is a group of neighbouring genes transcribed together as one RNA,
 called a polycistronic transcript. Operons are prevalent in bacteria but not
-common in eukaryotes. However, they are common in C. elegans specifically. "A
-characteristic feature of the worm genome is the existence of genes organized
-into operons. These polycistronic gene clusters contain two or more closely
-spaced genes, which are oriented in a head-to-tail direction. They are
-transcribed as a single polycistronic mRNA and separated into individual mRNAs
-by the process of trans-splicing"
+common in eukaryotes. They are common in C. elegans, where an operon holds two
+or more closely spaced genes that point the same way. The operon is transcribed
+as one RNA, and trans-splicing cuts it into individual mRNAs
 
 http://www.wormbook.org/chapters/www_overviewgenestructure.2/genestructure.html
 
-Another paper says "Once considered rare in eukaryotes, polycistronic mRNA
-expression has been identified in kinetoplastids and, more recently, green
-algae, red algae, and certain fungi. This study provides comprehensive evidence
-supporting the existence of polycistronic mRNA expression in the apicomplexan
-parasite Cryptosporidium parvum"
+Polycistronic transcripts have also been found in kinetoplastids, green algae,
+red algae, certain fungi and the apicomplexan parasite Cryptosporidium parvum
 
 https://www.biorxiv.org/content/10.1101/2025.01.17.633476v1.full.pdf
 
@@ -685,12 +681,9 @@ adopted https://elifesciences.org/articles/71402
 
 ### Alternative start codons
 
-"The most common start codons for known Escherichia coli genes are AUG (83% of
-genes), GUG (14%) and UUG (3%)"
-
-"Here, we systematically quantified translation initiation of green fluorescent
-protein (GFP) from all 64 codons and nanoluciferase from 12 codons on plasmids
-designed to interrogate a range of translation initiation conditions."
+Not every gene starts with AUG. Among known E. coli genes the start codon is AUG
+in 83%, GUG in 14% and UUG in 3%. One study measured how well translation starts
+in E. coli at each of the 64 codons, using GFP as the reporter
 
 https://www.sciencedaily.com/releases/2017/02/170221080506.htm
 
@@ -699,8 +692,8 @@ https://en.wikipedia.org/wiki/Start_codon#Eukaryotes
 
 ### 4-base/quaternary/quadruplet codons
 
-3-base codon system is assumed by many, but engineered tRNAs can decode 4-base
-codons with potential applications for using amino acids outside the 20
+Codons are three bases long, but engineered tRNAs with a four-base anticodon can
+decode 4-base codons, which could be used to add amino acids outside the 20
 canonical ones
 
 review https://elifesciences.org/articles/78869
@@ -740,13 +733,10 @@ https://pubmed.ncbi.nlm.nih.gov/8409768/
 
 ### Ciliates with "No stop codons"
 
-"Flexibility in the nuclear genetic code has been demonstrated in ciliates that
-reassign standard stop codons to amino acids...Surprisingly, in two of these
-species, we find efficient translation of all 64 codons as standard amino acids
-and recognition of either one or all three stop codons"
-
-Translation termination is therefore "context dependent" — determined by
-surrounding sequence rather than just the 3-letter codon
+Some ciliates have reassigned stop codons to amino acids. In two species all 64
+codons can encode an amino acid, and one or all three of the usual stop codons
+also still end translation. Whether such a codon stops translation depends on
+the sequence around it and not only on its three letters
 https://pubmed.ncbi.nlm.nih.gov/27426948/
 
 See also how Ciliates perform programmed DNA elimination (see that section) and
@@ -841,8 +831,9 @@ https://doi.org/10.1038/nrg2487 https://doi.org/10.1038/ng1431 (GLUD2)
 ### Complex DNA structures
 
 The standard right-handed double helix is B-DNA, but A-DNA and left-handed Z-DNA
-also form. "There are also triple-stranded DNA forms and quadruplex forms such
-as the G-quadruplex and the i-motif."
+also form. There are also triple-stranded forms and four-stranded forms such as
+the G-quadruplex, which G-rich sequence folds into, and the i-motif. as the
+G-quadruplex and the i-motif."
 https://en.wikipedia.org/wiki/Nucleic_acid_double_helix
 https://en.wikipedia.org/wiki/Triple-stranded_DNA
 
@@ -1123,7 +1114,8 @@ An intein is a segment of a protein that catalyzes its own excision after
 translation, joining the flanking segments (exteins) together. Like introns for
 RNA, but at the protein level. https://en.wikipedia.org/wiki/Intein
 
-See section here
+The GFF3 specification lists inteins among its pathological cases
+https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md#pathological-cases
 https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md#pathological-cases
 
 ### Polyprotein
@@ -1343,14 +1335,11 @@ https://en.wikipedia.org/wiki/Genomic_imprinting
 
 ### Bidirectional promoters
 
-Wikipedia
+A bidirectional promoter sits between two genes on opposite strands that point
+away from each other, and drives transcription of both. About 11% of human genes
+are paired this way. The two genes are often functionally related, and the
+shared promoter lets the cell switch them on together
 https://en.wikipedia.org/wiki/Promoter_(genetics)#Bidirectional_(mammalian)
-
-"Bidirectional promoters are a common feature of mammalian genomes. About 11% of
-human genes are bidirectionally paired."
-
-"The two genes are often functionally related, and modification of their shared
-promoter region allows them to be co-regulated and thus co-expressed"
 
 See also 'divergently paired genes'
 https://academic.oup.com/gpb/article/23/4/qzaf058/8174973
@@ -1544,8 +1533,9 @@ The UCSC hg38.fa.gz does not have any non-ACGTN letters.
 
 ### rs SNP identifiers occurring in multiple places
 
-Due to how dbSNP is created (based on alignments), an rs ID can occur in
-multiple places on the genome https://www.biostars.org/p/2323/
+dbSNP places a variant on the genome by aligning the sequence around it. When
+that sequence matches more than one place, as in a repeat or a duplicated gene,
+one rs ID maps to several positions https://www.biostars.org/p/2323/
 
 ### Weird characters in FASTA sequence names
 
