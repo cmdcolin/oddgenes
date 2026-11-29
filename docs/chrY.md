@@ -6,6 +6,21 @@ similarity figures, their input tables and the counts they quote are
 reproducible from [`scripts/chry_composite`](../scripts/chry_composite). The
 reference-swap figure depends on CHM13 alignments that are not committed.
 
+## Terms
+
+- **Depth** is the average number of reads covering a base. This page gives it
+  relative to the autosomal mean, so one copy of a chromosome has 0.5x.
+- **MAPQ** is mapping quality, the aligner's confidence that a read is placed
+  correctly. MAPQ 0 means the read fits equally well in more than one place.
+- **Pseudoautosomal regions (PAR1 and PAR2)** are the two ends of the X and Y
+  that have the same sequence on both, where X and Y pair and recombine in male
+  meiosis.
+- **The male-specific region (MSY)** is the rest of the Y, which does not
+  recombine with the X.
+- **The X-transposed region** is a block of the MSY that was copied from the X
+  in the human lineage.
+- **Satellite arrays** are long runs of a short sequence repeated head to tail.
+
 ## XX samples have hundreds of thousands of reads on chrY
 
 NA12878, a karyotypically XX female, has 884,578 reads on chrY, 14% as many as

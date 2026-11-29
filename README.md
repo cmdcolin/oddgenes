@@ -44,7 +44,7 @@ sequence at the 3' splice site junction was AG/GT"
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4529404/
 
 Aberrant recursive splicing may contribute to disease
-https://www.biorxiv.org/content/10.1101/2025.08.14.666599v1?med=mas
+https://www.biorxiv.org/content/10.1101/2025.08.14.666599v1
 
 ### Very large introns
 
@@ -351,7 +351,7 @@ splicing. Here, a GYN repeat at the donor splice site (5’ splice site; Y stand
 for C or T and N stands for A, C, G, or T) or an NAG repeat at the acceptor
 splice site (3’ splice site) leads to subtle length variations in the spliced
 transcripts and finally to alternative isoforms differing in few amino acids."
-ref https://onlinelibrary.wiley.com/doi/full/10.1002/bies.201900066?af=R
+ref https://onlinelibrary.wiley.com/doi/full/10.1002/bies.201900066
 
 ### Intron retention
 
@@ -1091,7 +1091,7 @@ https://cen.acs.org/biological-chemistry/PKZILLA-proteins-smash-protein-size/102
 Human titin, the TTN product in muscle, is almost 4 megadaltons and about 35,000
 amino acids
 
-![](https://s7d1.scene7.com/is/image/CENODS/20240808lnp2-titinpkzilla?$responsive$&wid=700&qlt=90,0&resMode=sharp2)
+![Size comparison of titin and PKZILLA-1](https://s7d1.scene7.com/is/image/CENODS/20240808lnp2-titinpkzilla?$responsive$&wid=700&qlt=90,0&resMode=sharp2)
 
 The DMD gene (see very large introns), despite being one of the largest human
 genes by genomic span (2.4 Mb), encodes a ~427 kDa protein of 3,685 amino acids
@@ -1488,6 +1488,31 @@ ends up off by one in whichever direction nobody checked.
 
 https://bioconductor.org/packages/release/bioc/html/rtracklayer.html
 
+### chr1 or 1, chrM or MT
+
+The same chromosome has a different name in each source: UCSC calls it `chr1`,
+Ensembl and the GRCh37 "b37" reference call it `1`, and NCBI RefSeq calls it
+`NC_000001.11`. The mitochondrion is `chrM` at UCSC and `MT` at Ensembl. A tool
+that intersects a `chr1` BED file with a `1` BAM file finds no overlaps and
+usually reports zero results with no error.
+
+Tables for converting between the naming schemes
+https://github.com/dpryan79/ChromosomeMappings
+
+### GFF phase is not reading frame
+
+Column 8 of a GFF3 CDS line is the phase: the number of bases to skip at the
+start of that CDS segment to reach the first complete codon. Phase 0 means the
+segment starts on the first base of a codon, phase 1 means one base is left over
+from the previous codon, and phase 2 means two are.
+
+"Frame" in other tools often means the opposite count, the position of the
+segment's first base inside its codon. The two agree at 0 and swap 1 and 2, so a
+converter that copies the number across shifts the translation of every exon
+whose value is not 0.
+
+https://github.com/the-sequence-ontology/specifications/blob/master/gff3.md
+
 ### Non-ACGT letters in fasta files
 
 The human genome as distributed by NCBI contains IUPAC ambiguity codes beyond
@@ -1636,6 +1661,41 @@ such workaround.
 https://samtools.github.io/hts-specs/SAMv1.pdf
 
 ## Reference genome quirks
+
+### PAR genes are annotated twice
+
+The pseudoautosomal regions are the same sequence on chrX and chrY (see sex
+chromosomes), and GENCODE annotates the genes in them on both. In releases 25 to
+43 the chrY copy has the chrX gene ID with `_PAR_Y` appended, so a script that
+strips everything after the dot to remove the version number gets the same gene
+ID twice. From release 44 the chrY copies have separate IDs, so one gene has two
+unrelated IDs. In both cases a quantifier given both copies splits the reads
+between them.
+
+https://www.gencodegenes.org/pages/faq.html
+
+### RefSeq and Ensembl disagree about transcripts
+
+RefSeq and Ensembl annotate the same genes independently, so the same gene can
+have different transcripts, different exon boundaries and a different
+"canonical" transcript in each. A variant can be missense in one annotation and
+intronic in the other. Some RefSeq transcripts also differ in sequence from the
+reference genome, because RefSeq transcripts are built from mRNA sequences and
+not from the assembly.
+
+MANE Select fixes this for human protein-coding genes: one transcript per gene
+that is identical in RefSeq and Ensembl and matches GRCh38 exactly
+https://www.nature.com/articles/s41586-022-04558-8
+
+### Transcripts with an incomplete CDS
+
+Some annotated transcripts are known to be partial. GENCODE marks them with the
+tags `cds_start_NF` and `cds_end_NF` ("not found"), with `mRNA_start_NF` and
+`mRNA_end_NF` for the transcript ends. A CDS tagged `cds_start_NF` need not
+begin with ATG or at the start of a codon, so translating it from its first base
+gives the wrong protein unless the tool reads the phase column (see GFF phase).
+
+https://www.gencodegenes.org/pages/tags.html
 
 ### GRCh38 has false duplications
 
