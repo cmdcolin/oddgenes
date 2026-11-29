@@ -1446,46 +1446,13 @@ https://academic.oup.com/gpb/article/23/4/qzaf058/8174973
 
 ### XX samples have hundreds of thousands of reads on chrY
 
-An XX genome aligned to GRCh38 has reads on chrY. NA12878, a karyotypically XX
-female, has 884,578, 14% as many as an XY sample's 6,118,277, and 190,158 of
-hers pass a `MAPQ >= 30` filter. They map to sequence that chrY shares with the
-rest of the genome:
-
-- **Pseudoautosomal regions (PAR).** PAR1 and PAR2 are byte-identical on chrX
-  and chrY in hg38, so an aligner splits their reads evenly between the two at
-  MAPQ 0. Analysis-set references hard-mask PAR on chrY to avoid this, but a
-  plain `hg38.fa` has both copies.
-- **The X-transposed region**, ~99% identical to Xq21 after a human-specific
-  transposition to Yp11.2. Masking PAR leaves it in place.
-- **Satellite arrays.** Two satellite blocks hold 90% of NA12878's chrY reads,
-  and the mates of those reads map to acrocentric satellite contigs. The arrays
-  the reads came from are missing from GRCh38, so bwa gives the chrY copy a high
-  MAPQ and a MAPQ filter keeps the reads.
-
-![Per-base chrY depth in three windows, XX vs XY](img/chry_windows.png)
-
-Depth across the male-specific region (MSY) separates XX from XY, at 0.48x the
-autosomal mean for XY against 0.015x for XX. Her coverage comes in short local
-spikes, while a Y gives a continuous single-copy plateau.
-
-**Percent identity between chrY read sets measures coverage.** NA12878's sons
-inherited their Y from their father, and across chrY:13-20 Mb her chrY reads are
-99.84% identical to her son's and 99.83% identical to an unrelated man's. Her
-son and his grandfather, who have the same Y, are 99.999% identical. The
-calculation uses only the 7.8% of the window where she has reads, mostly
-X-homologous sequence where any two people match.
-
-**T2T-CHM13 halves the count.** With the same DRAGEN pipeline, NA12878 has
-156,293 chrY reads on GRCh38 and 71,519 on T2T-CHM13v2, while her son goes up
-from 4.9M to 5.9M. GRCh38 writes 30 Mb of Yq12 as N, so satellite reads from
-elsewhere pile onto the short stretch of array it does contain, and CHM13
-assembles those arrays in full.
-
-[docs/chrY.md](docs/chrY.md) has the family comparison, the percent-identity
-analysis, the reference comparison and the commands behind each number. Family
-data is from the Platinum Pedigree Consortium's DRAGEN alignments of CEPH
-pedigree 1463
-https://github.com/Platinum-Pedigree-Consortium/Platinum-Pedigree-Datasets
+An XX genome aligned to GRCh38 has reads on chrY, because chrY shares sequence
+with the rest of the genome: the pseudoautosomal regions are identical on chrX
+and chrY, the X-transposed region is ~99% identical to Xq21, and satellite
+arrays resemble arrays on other chromosomes. NA12878, a karyotypically XX
+female, has 14% as many chrY reads as an XY sample. To tell XX from XY, measure
+depth across the male-specific region instead of counting reads.
+[docs/chrY.md](docs/chrY.md) has the numbers, figures and commands
 
 https://academic.oup.com/gigascience/article/8/7/giz074/5530326
 
