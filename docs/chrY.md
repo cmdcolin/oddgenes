@@ -83,9 +83,9 @@ across the MSY, and NA12878 has 0.015x, or 0.0014x after dropping low-quality
 alignments. Her coverage comes in short local spikes, while a Y gives a
 continuous single-copy plateau.
 
-[(OUP)](https://academic.oup.com/gigascience/article/8/7/giz074/5530326)
+[(Webster et al. 2019)](https://academic.oup.com/gigascience/article/8/7/giz074/5530326)
 
-[(lh3 blog)](https://lh3.github.io/2017/11/13/which-human-reference-genome-to-use)
+[(Heng Li)](https://lh3.github.io/2017/11/13/which-human-reference-genome-to-use)
 
 ## A mother's chrY reads look like her daughter's, not her son's
 
@@ -138,7 +138,7 @@ the MSY, and her son's mismatch at 0.41% in both. An X-derived read differs from
 a Y-derived one at about one base in a hundred, which is why no per-read quality
 filter removes hers.
 
-[(source)](https://github.com/Platinum-Pedigree-Consortium/Platinum-Pedigree-Datasets)
+[(Platinum Pedigree Consortium)](https://github.com/Platinum-Pedigree-Consortium/Platinum-Pedigree-Datasets)
 
 ## An XX sample's chrY reads match her son's Y at 99.8%
 
@@ -203,7 +203,7 @@ quadruples the divergence, and on the Y the two species cannot be compared this
 way, because large parts of each male-specific region have no counterpart in the
 other. A percent identity depends on which positions were compared.
 
-[(source)](https://www.nature.com/articles/nature08700)
+[(Hughes et al. 2010)](https://www.nature.com/articles/nature08700)
 
 ## On a complete Y, an XX sample has fewer chrY reads and an XY sample more
 
@@ -239,4 +239,4 @@ two PARs are unmasked and come from different haplotypes, 267,848 go to chrX and
 293,756 to chrY, and 17.5% and 18.9% reach MAPQ 30. The reads still split about
 evenly between X and Y, and the aligner is confident about a fifth of them.
 
-[(source)](https://github.com/marbl/HG002)
+[(marbl/HG002)](https://github.com/marbl/HG002)
