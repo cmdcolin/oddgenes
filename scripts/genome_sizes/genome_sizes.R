@@ -31,8 +31,10 @@ Human                                 | 3.1e9   | NA      | NA      | for scale
 E. coli                               | 4.6e6   | NA      | NA      | for scale
 Pandoravirus                          | 2.5e6   | NA      | NA      | sequenced
 Mycoplasma genitalium                 | 5.8e5   | NA      | NA      | sequenced
+Sukunaarchaeum mirabile               | 2.38e5  | NA      | NA      | sequenced
 Carsonella ruddii                     | 1.6e5   | NA      | NA      | sequenced
 Nasuia deltocephalinicola             | 1.12e5  | NA      | NA      | sequenced
+Vidania (planthopper symbiont)        | 5.0e4   | NA      | NA      | sequenced
 ")
 genomes$name <- factor(genomes$name, levels = rev(genomes$name))
 genomes$status <- factor(genomes$status, levels = names(STATUS_COLOURS))

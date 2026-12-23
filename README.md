@@ -204,6 +204,14 @@ one gene
 Figure from
 [(Wikimedia Commons)](https://commons.wikimedia.org/wiki/File:HBV_Genome.svg)
 
+In the human tumor suppressor gene CDKN2A, two transcripts start from different
+first exons and share exon 2, but they read exon 2 in different frames. The
+products, p16INK4a and p14ARF, have unrelated amino acid sequences, and both can
+stop the cell cycle. A variant in exon 2 can therefore be synonymous in one
+protein and missense in the other
+[(Quelle et al. 1995)](https://doi.org/10.1016/0092-8674%2895%2990214-7)
+[(CDKN2A)](https://en.wikipedia.org/wiki/CDKN2A)
+
 ### Antisense transcription
 
 Many genes produce transcripts from both strands of DNA at the same locus. Up to
@@ -473,7 +481,6 @@ cellular gene — a finding that won Roberts and Sharp the Nobel Prize
 While the exon structure of most mRNAs follows the linear sequence of the
 transcribed DNA, there are a few cases where mature mRNAs contain exons in a
 non-linear order, with an exon placed before one that precedes it in the gene.
-non-linear order.
 
 Al-Balool et al. (2011) validated several cases of PTES in human genes that are
 evolutionarily conserved, including _MAN1A2_, _PHC3_, _TLE4_, and _CDK13_:
@@ -499,7 +506,7 @@ The region that is spliced out is called an outron
 
 ![Spliced leader trans-splicing mechanism](img/spliced_leader.jpg)
 
-Figure from Lasda & Bhatt (2013)
+Figure from
 [(Bitar et al. 2013)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3795323/)
 
 The leader sequence only affects the untranslated region of the mRNA, so it does
@@ -563,6 +570,16 @@ annotation tools regularly get the gene model wrong
 [(Schmitz-Linneweber et al. 2006)](https://doi.org/10.1105/tpc.106.046110)
 [(Chakraborty 2016)](https://doi.org/10.1101/094441)
 
+### Genes in pieces on separate chromosomes
+
+In the mitochondria of Diplonema, a single-celled relative of the trypanosomes,
+genes are split into as many as 12 short fragments, and the fragments are
+scattered across many small circular chromosomes. Each fragment is transcribed
+separately and the pieces are then joined into one mRNA. The cox1 mRNA also
+contains six U's that are not encoded in the DNA
+[(Marande & Burger 2007)](https://doi.org/10.1126/science.1148033)
+[(Kiethega et al. 2013)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3594288/)
+
 ### Exon shared across different genes
 
 An example from drosophila, C. elegans, and rat shows a gene with a 5' exon
@@ -586,7 +603,6 @@ conserved in mouse.
 ![ANG and RNASE4 sharing a non-coding first exon](img/ang.png)
 
 [(Dyer & Rosenberg 2005)](https://academic.oup.com/nar/article/33/3/1077/1064173)
-(Dyer & Rosenberg 2005)
 
 The UGT1A locus has thirteen alternative first exons, four of them pseudogenes,
 each with a separate promoter and each spliced to the same four downstream
@@ -629,7 +645,7 @@ produce reverse transcriptase, integrase, and protease.
 
 ![Ribosomal frameshift](img/ribosomal_frameshift.jpg)
 
-Figure from Atkins et al. (2016) showing the ribosome encountering a slippery
+Figure from Hill & Brierley (2023) showing the ribosome encountering a slippery
 sequence (X XXY YYZ) and downstream RNA stimulatory element (pseudoknot) that
 together promote -1 programmed ribosomal frameshifting
 [(Hill & Brierley 2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC7618472/)
@@ -733,9 +749,9 @@ Two amino acids are encoded by codons that normally stop translation. The "opal"
 [(Selenocysteine)](https://en.wikipedia.org/wiki/Selenocysteine) in all domains
 of life, humans included: a stem-loop in the mRNA called a SECIS element
 [(SECIS element)](https://en.wikipedia.org/wiki/SECIS_element) tells the
-ribosome to read that UGA through, and the products are
-[selenoproteins][(Selenoprotein)](https://en.wikipedia.org/wiki/Selenoprotein),
-of which the human selenoproteome has 25
+ribosome to read that UGA through, and the products are selenoproteins
+[(Selenoprotein)](https://en.wikipedia.org/wiki/Selenoprotein), of which the
+human selenoproteome has 25
 [(Kryukov et al. 2003)](https://www.science.org/doi/10.1126/science.1083516)
 
 The "amber" (UAG) codon encodes pyrrolysine
@@ -807,11 +823,13 @@ causes increased male-male courtship
 [(Wang et al. 2002)](https://www.pnas.org/doi/10.1073/pnas.072066399)
 
 TRIMCyp is a fusion of TRIM5 and cyclophilin A created when L1
-retrotransposition inserted CypA cDNA into TRIM5. The fusion protein restricts
-HIV-1 infection. The same chimeric gene arose independently in both owl monkeys
-and pigtailed macaques via separate retrotransposition events -- convergent
-evolution at the gene-structure level
-[(Nisole et al. 2004)](https://www.pnas.org/doi/10.1073/pnas.0404640101)
+retrotransposition inserted CypA cDNA into TRIM5. In owl monkeys the fusion
+protein restricts HIV-1 infection
+[(Nisole et al. 2004)](https://www.pnas.org/doi/10.1073/pnas.0404640101). A
+separate retrotransposition event produced a TRIMCyp in macaques, and that one
+restricts other lentiviruses but not HIV-1
+[(Virgen et al. 2008)](https://doi.org/10.1073/pnas.0709258105)
+[(Wilson et al. 2008)](https://doi.org/10.1073/pnas.0709003105)
 
 The antifreeze glycoprotein (AFGP) gene in Antarctic notothenioid fish evolved
 from a trypsinogen gene. The entire protein core was replaced by de novo
@@ -857,14 +875,27 @@ intron-exon structure.
 [(Kaessmann et al. 2009)](https://doi.org/10.1038/nrg2487)
 [(Burki & Kaessmann 2004)](https://doi.org/10.1038/ng1431) (GLUD2)
 
+### A gene that is not in the genome
+
+Some bacteria defend themselves from phages with a gene that they build on
+demand. The DRT2 system has a reverse transcriptase and a noncoding RNA. The
+enzyme copies part of the RNA over and over into a long DNA of tandem repeats,
+which reconstitute a promoter and an ORF. The ORF, named neo, is nearly endless
+because the repeats have no stop codon in its reading frame. The protein made
+from it stops the cell from growing, which stops the phage from spreading. A
+gene finder run on the bacterial genome would not find neo, because the genome
+contains only the template for one repeat, inside a noncoding RNA gene
+[(Tang et al. 2024)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11758365/)
+[(Wilkinson et al. 2024)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12039810/)
+
 ## DNA structure and genome organization
 
 ### Complex DNA structures
 
 The standard right-handed double helix is B-DNA, but A-DNA and left-handed Z-DNA
 also form. There are also triple-stranded forms and four-stranded forms such as
-the G-quadruplex, which G-rich sequence folds into, and the i-motif. as the
-G-quadruplex and the i-motif."
+the G-quadruplex, which G-rich sequence folds into, and the i-motif, which
+C-rich sequence folds into
 [(Nucleic acid double helix)](https://en.wikipedia.org/wiki/Nucleic_acid_double_helix)
 [(Triple-stranded DNA)](https://en.wikipedia.org/wiki/Triple-stranded_DNA)
 
@@ -891,6 +922,19 @@ dinoflagellates they are broken into multiple small linear chromosomes (~6-10 kb
 each). Only 3 protein-coding genes remain (cox1, cox3, cob), and even those are
 split into fragments that must be separately transcribed and pieced together
 [(Nash et al. 2007)](https://academic.oup.com/mbe/article/24/7/1528/987488)
+
+The human body louse has its 37 mitochondrial genes on 18 circular
+minichromosomes, each 3-4 kb long with one to three genes
+[(Shao et al. 2009)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2675979/)
+
+### Telomeres made of retrotransposons
+
+Most eukaryotes extend their chromosome ends with telomerase, which adds a short
+repeat such as TTAGGG. Drosophila has no telomerase. Three retrotransposons,
+HeT-A, TART and TAHRE, copy themselves onto the chromosome ends instead, so a
+fly telomere is a long array of transposons and a search for a short telomere
+repeat does not find it
+[(Pardue & DeBaryshe 2008)](https://doi.org/10.4161/fly.6393)
 
 ### Polytene chromosomes and endoreplication
 
@@ -949,6 +993,14 @@ Figure from Noto & Mochizuki (2017)
 
 See also the term "internal eliminated sequences" (IES)
 
+Oxytricha also reorders what it keeps. More than 3,500 of its genes are
+scrambled in the germline genome, with their pieces out of order or inverted,
+and the cell sorts them into working genes while building the macronucleus
+[(Chen et al. 2014)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4199391/). The
+finished macronucleus has about 16,000 different "nanochromosomes" averaging 3.2
+kb, most with a single gene
+[(Swart et al. 2013)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3558436/)
+
 Germline-restricted chromosomes (GRCs) are the same trick applied to a whole
 chromosome: accessory chromosomes that occur only in germ cells and are
 eliminated from somatic cells during embryo development, seen in several
@@ -1002,7 +1054,7 @@ karyotypes within a genus can vary wildly
 
 ### Largest genomes
 
-![Genome sizes from 112 kb to about 1 Tb on a log scale](img/genome_sizes.png)
+![Genome sizes from 50 kb to about 1 Tb on a log scale](img/genome_sizes.png)
 
 [scripts/genome_sizes/genome_sizes.R](scripts/genome_sizes/genome_sizes.R) draws
 the plot from the two lists below, plus human and E. coli for scale
@@ -1051,13 +1103,21 @@ amount, in picograms, of DNA contained within a haploid nucleus")
 
 ### Smallest genomes
 
-On the other end of the scale, some obligate endosymbionts have extremely
-reduced genomes:
+On the other end of the scale, some microbes that depend on a host have
+extremely reduced genomes:
 
-- Nasuia deltocephalinicola — ~112 kb, the smallest known cellular genome
+- Vidania, a symbiont of planthoppers — ~50 kb, the smallest known bacterial
+  genome outside of organelles. It still makes one amino acid, phenylalanine,
+  for its host
+  [(Michalik et al. 2026)](https://doi.org/10.1038/s41467-026-69238-x)
+- Nasuia deltocephalinicola — ~112 kb
   [(Bennett & Moran 2013)](https://academic.oup.com/gbe/article/5/9/1675/555845)
 - Carsonella ruddii — ~160 kb
   [(Nakabachi et al. 2006)](https://www.science.org/doi/10.1126/science.1134196)
+- Sukunaarchaeum mirabile — ~238 kb, less than half the size of any other known
+  archaeal genome. It has almost no recognizable metabolic genes and was found
+  by sequencing a single dinoflagellate cell
+  [(Harada et al. 2026)](https://doi.org/10.1016/j.cub.2026.09.042)
 - Mycoplasma genitalium — ~580 kb, used as the basis for "minimal genome"
   studies
   [(Fraser et al. 1995)](https://www.science.org/doi/10.1126/science.270.5235.397)
@@ -1076,6 +1136,13 @@ The most common is 5mC, a methylated cytosine, usually in a CpG (a C followed by
 a G). Others include 6mA and oxidized derivatives of 5mC such as 5hmC
 
 Many other modifications exist, see [(DNAmod)](https://dnamod.hoffmanlab.org/)
+
+Some phages replace a base entirely. In the genome of cyanophage S-2L, every A
+is replaced by diaminopurine (Z), which pairs with T using three hydrogen bonds
+instead of two. The swap protects the phage from host restriction enzymes, and
+dozens of other phages have the genes to make it. This "Z genome" is unrelated
+to left-handed Z-DNA
+[(Zhou et al. 2021)](https://doi.org/10.1126/science.abe4882)
 
 ## RNA
 
@@ -1110,6 +1177,28 @@ an mRNA at once is not what most annotation formats expect.
 
 [(Transfer-messenger RNA)](https://en.wikipedia.org/wiki/Transfer-messenger_RNA)
 
+### Split and permuted tRNA genes
+
+The archaeon Nanoarchaeum equitans appeared to be missing four tRNA genes. They
+turned out to be split in two, with the 5' half and the 3' half encoded in
+different parts of the genome and joined at the RNA level
+[(Randau et al. 2005)](https://doi.org/10.1038/nature03233)
+
+In the red alga Cyanidioschyzon merolae, 11 tRNA genes have the 3' half upstream
+of the 5' half. The transcript is closed into a circle and then cut at a
+different place, which puts the halves in the right order
+[(Soma et al. 2007)](https://doi.org/10.1126/science.1145718)
+
+### Obelisks
+
+Obelisks are RNAs of about 1 kb, apparently circular, that are predicted to fold
+into a rod. They encode proteins, called Oblins, that resemble no known protein.
+They were described in 2024 from public RNA-seq data, and about half of the
+human mouth samples tested had them. One host is the mouth bacterium
+Streptococcus sanguinis, which grows without its obelisk too. What obelisks do
+is unknown
+[(Zheludev et al. 2024)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11949080/)
+
 ## Proteins
 
 ### Very large proteins
@@ -1121,8 +1210,9 @@ amino acids with 140 enzyme domains
 Human titin, the TTN product in muscle, is almost 4 megadaltons and about 35,000
 amino acids
 
-![Size comparison of titin and
-PKZILLA-1][(C&EN)](https://s7d1.scene7.com/is/image/CENODS/20240808lnp2-titinpkzilla?$responsive$&wid=700&qlt=90,0&resMode=sharp2)
+![Size comparison of titin and PKZILLA-1](https://s7d1.scene7.com/is/image/CENODS/20240808lnp2-titinpkzilla?$responsive$&wid=700&qlt=90,0&resMode=sharp2)
+
+Figure from C&EN, linked above
 
 The DMD gene (see very large introns), despite being one of the largest human
 genes by genomic span (2.4 Mb), encodes a ~427 kDa protein of 3,685 amino acids
@@ -1157,6 +1247,15 @@ RNA, but at the protein level. [(Intein)](https://en.wikipedia.org/wiki/Intein)
 
 The GFF3 specification lists inteins among its pathological cases
 [(GFF3 spec)](https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md#pathological-cases)
+
+### Circularly permuted proteins
+
+Concanavalin A, a protein from jack beans, is cut in the middle after
+translation, and its original ends are joined together. The mature protein
+starts partway through the coding sequence, runs to the end and continues from
+the beginning, so its sequence is not collinear with its gene
+[(Min et al. 1992)](https://pmc.ncbi.nlm.nih.gov/articles/PMC556578/)
+[(Nonis et al. 2021)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8106488/)
 
 ### Polyprotein
 
@@ -1418,7 +1517,7 @@ SRY is the gene on the Y chromosome that starts male development. Most 46,XX
 males have SRY on an X, moved there by an aberrant crossover in the father's
 meiosis. Their reads cover SRY and some of Yp but nothing of the rest of the
 male-specific region (MSY), so a classifier built on MSY depth
-[(oddbioinformatics)](https://github.com/cmdcolin/oddbioinformatics#xx-samples-have-hundreds-of-thousands-of-reads-on-chry)
+[(oddbioinformatics)](https://github.com/cmdcolin/oddbioinformatics#xx-samples-get-reads-aligned-to-chry)
 calls them XX. A 46,XY female with Swyer syndrome has a whole Y at full depth,
 with SRY deleted or mutated in only 10-20% of cases, so the same classifier
 calls her XY.
@@ -1643,6 +1742,12 @@ Some highlights from earlier work
 - Hang (hangover) -
   [(Alliance of Genome Resources)](https://www.alliancegenome.org/gene/FB:FBgn0026575)
 - pickpocket (ppk) - [(FlyBase)](https://flybase.org/reports/FBgn0020258.html)
+- Indy - "I'm not dead yet"; mutations in it nearly double the average lifespan
+  of adult flies
+  [(Rogina et al. 2000)](https://doi.org/10.1126/science.290.5499.2137)
+- Ken and barbie (ken) - in some mutant flies the external genitalia are missing
+  or stay inside the body
+  [(The Interactive Fly)](https://www.sdbonline.org/fly/genebrief/ken&barbie.htm)
 
 ### Genes renamed because of Excel
 
